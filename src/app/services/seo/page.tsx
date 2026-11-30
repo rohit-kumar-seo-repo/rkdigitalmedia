@@ -19,7 +19,7 @@ const data: ServicePillarData = {
   "label": "SEO SERVICES",
   "title": "SEO Company in Noida for Search Growth and Local Visibility",
   "intro": "SEO services in Noida covering technical SEO, on-page optimisation, content strategy and local search work designed to earn visibility for searches that can matter to the business.",
-  "intent": "SEO connects technical accessibility, search intent, useful content, internal linking, local relevance and authority. For businesses in Noida, Greater Noida and Delhi NCR, the work also needs clear service and location architecture so important commercial pages can earn visibility without competing with one another. We start with what customers search for, which page should satisfy each intent and what is preventing that page from performing.",
+  "intent": "SEO connects technical accessibility, search intent, useful content, internal linking, local relevance and authority. For businesses in Noida, Greater Noida, Ghaziabad, Delhi, Faridabad and Gurugram, the work also needs clear service and location architecture so important commercial pages can earn visibility without competing with one another. We start with what customers search for, which page should satisfy each intent and what is preventing that page from performing.",
   "outcomes": [
     "Cleaner technical foundations for crawling and indexing.",
     "Pages mapped to distinct search intent instead of overlapping each other.",
@@ -175,7 +175,7 @@ const serviceSchema = {
       {'@type':'ListItem','position':2,'name':'Services','item':'https://rkdigitalmedia.in/services'},
       {'@type':'ListItem','position':3,'name':"SEO Company in Noida for Search Growth and Local Visibility",'item':"https://rkdigitalmedia.in/services/seo"}
     ]},
-    {'@type':'Service','name':"SEO Company in Noida",'serviceType':"SEO Services",'provider':{'@type':'LocalBusiness','name':'R.K Digital Media','url':'https://rkdigitalmedia.in/'},'areaServed':[{'@type':'City','name':'Noida'},{'@type':'City','name':'Greater Noida'},{'@type':'City','name':'Ghaziabad'},{'@type':'City','name':'Delhi'}],'url':"https://rkdigitalmedia.in/services/seo"}
+    {'@type':'Service','name':"SEO Company in Noida",'serviceType':"SEO Services",'provider':{'@type':'LocalBusiness','name':'R.K Digital Media','url':'https://rkdigitalmedia.in/'},'areaServed':[{'@type':'City','name':'Noida'},{'@type':'City','name':'Greater Noida'},{'@type':'City','name':'Ghaziabad'},{'@type':'City','name':'Delhi'},{'@type':'City','name':'Faridabad'},{'@type':'City','name':'Gurugram'}],'url':"https://rkdigitalmedia.in/services/seo"}
   ]
 };
 

@@ -18,7 +18,7 @@ const data: ServicePillarData = {
   "number": "05",
   "label": "GOOGLE BUSINESS PROFILE MANAGEMENT",
   "title": "Google Business Profile Management in Noida for Stronger Local Visibility",
-  "intro": "Google Business Profile optimisation and ongoing management for businesses in Noida, Greater Noida and Delhi NCR that depend on Google Maps, local discovery, calls, directions and enquiries.",
+  "intro": "Google Business Profile optimisation and ongoing management for businesses in Noida, Greater Noida, Ghaziabad, Delhi, Faridabad and Gurugram that depend on Google Maps, local discovery, calls, directions and enquiries.",
   "intent": "Google Business Profile management is one part of local SEO, but an important one. A strong profile needs accurate information, appropriate categories, useful services, legitimate reviews and alignment with the website and real-world business.",
   "outcomes": [
     "A more complete and accurately positioned Business Profile.",
@@ -117,7 +117,7 @@ const data: ServicePillarData = {
     ],
     [
       "Do you provide Google Business Profile management outside Noida?",
-      "Yes. The service can be delivered remotely, while Noida, Greater Noida and Delhi NCR are important local markets."
+      "Yes. The service can be delivered remotely for businesses in Noida, Greater Noida, Ghaziabad, Delhi, Faridabad and Gurugram."
     ],
     [
       "Is GBP management enough for local SEO?",
@@ -163,7 +163,7 @@ const serviceSchema = {
       {'@type':'ListItem','position':2,'name':'Services','item':'https://rkdigitalmedia.in/services'},
       {'@type':'ListItem','position':3,'name':"Google Business Profile Management in Noida for Stronger Local Visibility",'item':"https://rkdigitalmedia.in/services/gmb"}
     ]},
-    {'@type':'Service','name':"Google Business Profile Management for stronger local visibility",'serviceType':"Google Business Profile Management",'provider':{'@type':'LocalBusiness','name':'R.K Digital Media','url':'https://rkdigitalmedia.in/'},'areaServed':[{'@type':'City','name':'Noida'},{'@type':'City','name':'Greater Noida'},{'@type':'City','name':'Ghaziabad'},{'@type':'City','name':'Delhi'}],'url':"https://rkdigitalmedia.in/services/gmb"}
+    {'@type':'Service','name':"Google Business Profile Management for stronger local visibility",'serviceType':"Google Business Profile Management",'provider':{'@type':'LocalBusiness','name':'R.K Digital Media','url':'https://rkdigitalmedia.in/'},'areaServed':[{'@type':'City','name':'Noida'},{'@type':'City','name':'Greater Noida'},{'@type':'City','name':'Ghaziabad'},{'@type':'City','name':'Delhi'},{'@type':'City','name':'Faridabad'},{'@type':'City','name':'Gurugram'}],'url':"https://rkdigitalmedia.in/services/gmb"}
   ]
 };
 

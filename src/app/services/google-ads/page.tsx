@@ -19,7 +19,7 @@ const data: ServicePillarData = {
   "label": "GOOGLE ADS SERVICES",
   "title": "Google Ads Services in Noida for measurable customer acquisition",
   "intro": "Google Ads management in Noida for Search, Shopping, Performance Max and YouTube campaigns, built around qualified demand, conversion tracking and disciplined optimisation — not simply higher click volume.",
-  "intent": "Google Ads services work best when account structure, search intent, offer, landing page and conversion tracking are treated as one system. We manage the paid-search journey from keyword and query selection through landing-page alignment and conversion measurement for businesses in Noida, Greater Noida and Delhi NCR.",
+  "intent": "Google Ads services work best when account structure, search intent, offer, landing page and conversion tracking are treated as one system. We manage the paid-search journey from keyword and query selection through landing-page alignment and conversion measurement for businesses in Noida, Greater Noida, Ghaziabad, Delhi, Faridabad and Gurugram.",
   "outcomes": [
     "Clearer separation between high-intent and exploratory traffic.",
     "Better visibility into which campaigns, queries and landing pages generate meaningful conversions.",
@@ -170,7 +170,7 @@ const serviceSchema = {
       {'@type':'ListItem','position':2,'name':'Services','item':'https://rkdigitalmedia.in/services'},
       {'@type':'ListItem','position':3,'name':"Google Ads Services in Noida",'item':"https://rkdigitalmedia.in/services/google-ads"}
     ]},
-    {'@type':'Service','name':"Google Ads Services in Noida",'serviceType':"Google Ads Management Services",'provider':{'@type':'LocalBusiness','name':'R.K Digital Media','url':'https://rkdigitalmedia.in/'},'areaServed':[{'@type':'City','name':'Noida'},{'@type':'City','name':'Greater Noida'},{'@type':'City','name':'Ghaziabad'},{'@type':'City','name':'Delhi'}],'url':"https://rkdigitalmedia.in/services/google-ads"}
+    {'@type':'Service','name':"Google Ads Services in Noida",'serviceType':"Google Ads Management Services",'provider':{'@type':'LocalBusiness','name':'R.K Digital Media','url':'https://rkdigitalmedia.in/'},'areaServed':[{'@type':'City','name':'Noida'},{'@type':'City','name':'Greater Noida'},{'@type':'City','name':'Ghaziabad'},{'@type':'City','name':'Delhi'},{'@type':'City','name':'Faridabad'},{'@type':'City','name':'Gurugram'}],'url':"https://rkdigitalmedia.in/services/google-ads"}
   ]
 };
 
