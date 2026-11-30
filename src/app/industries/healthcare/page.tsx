@@ -27,7 +27,7 @@ export default function HealthcareIndustryPage() {
               Digital Marketing for <span className="text-red-italic">Doctors &amp; Clinics</span>
             </h1>
             <p className="text-body-lg text-[var(--rkd-fg-muted)] max-w-2xl mx-auto" style={{ lineHeight: '1.7' }}>
-              Clinics, hospitals, and specialty practices. Patient acquisition systems that are compliant, ethical, and measurable.
+              Clinics, hospitals, and specialty practices. Help nearby patients find accurate service information and contact the right location, with enquiry tracking planned around your clinic's privacy practices.
             </p>
           </div>
         </section>
@@ -41,14 +41,15 @@ export default function HealthcareIndustryPage() {
                 What We Deliver for Healthcare
               </h2>
               <div className="space-y-6 text-body text-[var(--rkd-fg-muted)]" style={{ lineHeight: '1.8' }}>
-                <p>Multi-location GMB optimization for "dentist near me," "skin clinic," "physiotherapy" — map pack domination across NCR.</p>
-                <p>Google Ads for high-intent treatments (implants, aligners, laser, IVF) with call tracking and appointment attribution.</p>
-                <p>Location-specific landing pages with provider bios, treatment menus, online booking, and medical schema markup.</p>
-                <p>Review generation systems compliant with medical advertising guidelines. Reputation management across Google, Practo, Justdial.</p>
-                <p>HIPAA-aware analytics and lead handling. CRM integration for patient journey tracking.</p>
+                <p>Keep each Google Business Profile accurate for its real clinic location, services, hours, contact details and appointment options. Avoid creating profiles or location pages for places where the clinic does not operate.</p>
+                <p>Organise Google Ads around the treatments and locations the clinic actually serves. Track calls, forms and booking actions, and review whether enquiries become attended appointments.</p>
+                <p>Give each genuine clinic location a useful page with provider information, available treatments, directions, accessibility details and a clear way to request an appointment.</p>
+                <p>Make review requests neutral and open to all patients. Do not offer incentives, suppress negative feedback or promise a particular rating.</p>
+                <p>Plan analytics and CRM fields with the clinic's privacy requirements in mind. Avoid sending sensitive health details to advertising or analytics platforms.</p>
+                <p>For multi-location clinics, compare calls and appointment enquiries by location and treatment. This helps identify where the journey breaks without treating every form fill as a successful patient acquisition.</p>
               </div>
               <div className="mt-8 pt-8 border-t border-[var(--rkd-border)] grid grid-cols-2 md:grid-cols-4 gap-4">
-                {['Multi-location GMB', 'Treatment Landing Pages', 'Call Tracking', 'Review Engine'].map((tech) => (
+                {['Google Business Profiles', 'Clinic Location Pages', 'Call & Form Tracking', 'Review Workflow'].map((tech) => (
                   <div key={tech} className="text-center p-4 bg-[var(--rkd-bg)] rounded-xl">
                     <p className="font-montserrat font-semibold text-[var(--rkd-fg)] text-sm">{tech}</p>
                   </div>

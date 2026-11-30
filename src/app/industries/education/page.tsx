@@ -27,7 +27,7 @@ export default function EducationIndustryPage() {
               Education <span className="text-red-italic">Student Acquisition</span>
             </h1>
             <p className="text-body-lg text-[var(--rkd-fg-muted)] max-w-2xl mx-auto" style={{ lineHeight: '1.7' }}>
-              Coaching centers, ed-tech, schools, and colleges. Student acquisition, local SEO, Google Ads, and admission funnel automation.
+              Coaching centres, ed-tech companies, schools and colleges. Help prospective students and parents compare the right course, campus or batch and make a clear enquiry.
             </p>
           </div>
         </section>
@@ -41,13 +41,14 @@ export default function EducationIndustryPage() {
                 What We Deliver for Education
               </h2>
               <div className="space-y-6 text-body text-[var(--rkd-fg-muted)]" style={{ lineHeight: '1.8' }}>
-                <p>Local SEO for "JEE coaching Greater Noida," "CBSE school Sector 50" — map pack + organic for high-intent parent searches.</p>
-                <p>Google Ads & Meta Ads for course enrollments. Lead forms, WhatsApp integration, demo class booking automation.</p>
-                <p>Landing pages per course/batch with curriculum, faculty, results, testimonials, and instant enrollment.</p>
-                <p>CRM + WhatsApp automation: inquiry → demo → enrollment → fee reminders → batch communication.</p>
+                <p>Keep school, college and coaching profiles accurate for their real campus locations, programmes, hours and admissions contact details. Build local pages only for campuses that actually exist.</p>
+                <p>Separate campaigns by course, age group, campus and admissions period. Make the ad and landing page answer the same questions about eligibility, fees, schedule and next steps.</p>
+                <p>Use course pages to explain the curriculum, faculty, delivery format and verified outcomes. Offer an enquiry, counselling call or demo booking rather than implying admission is instant.</p>
+                <p>Route enquiries to the right admissions team and track meaningful stages such as qualified enquiry, counselling attended and application submitted, subject to the institution's consent and data practices.</p>
+                <p>Compare lead quality by course, campus and intake period. This helps teams focus on enquiries that match capacity instead of optimising only for form volume.</p>
               </div>
               <div className="mt-8 pt-8 border-t border-[var(--rkd-border)] grid grid-cols-2 md:grid-cols-4 gap-4">
-                {['Local SEO', 'Course Landing Pages', 'Demo Booking Automation', 'Fee/CRM Systems'].map((tech) => (
+                {['Campus Local SEO', 'Course Landing Pages', 'Counselling Enquiries', 'Admissions Tracking'].map((tech) => (
                   <div key={tech} className="text-center p-4 bg-[var(--rkd-bg)] rounded-xl">
                     <p className="font-montserrat font-semibold text-[var(--rkd-fg)] text-sm">{tech}</p>
                   </div>

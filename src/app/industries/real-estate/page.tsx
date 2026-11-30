@@ -27,7 +27,7 @@ export default function RealEstateIndustryPage() {
               Real Estate <span className="text-red-italic">Lead Generation</span>
             </h1>
             <p className="text-body-lg text-[var(--rkd-fg-muted)] max-w-2xl mx-auto" style={{ lineHeight: '1.7' }}>
-              Builders, developers, and brokers. Lead generation for residential & commercial projects. Local SEO, Google Ads, portal optimization, and CRM.
+              Builders, developers, and brokers. Connect project discovery, relevant search campaigns and enquiry follow-up for residential and commercial developments.
             </p>
           </div>
         </section>
@@ -41,13 +41,14 @@ export default function RealEstateIndustryPage() {
                 What We Deliver for Real Estate
               </h2>
               <div className="space-y-6 text-body text-[var(--rkd-fg-muted)]" style={{ lineHeight: '1.8' }}>
-                <p>Project-specific landing pages with unit mix, pricing, floor plans, virtual tours, and booking forms.</p>
-                <p>Google Ads targeting "2 BHK in Greater Noida West," "commercial space Sector 62" — high-intent, geo-fenced.</p>
-                <p>99acres, MagicBricks, Housing.com optimization: listing SEO, lead capture, response time automation.</p>
-                <p>GoHighLevel CRM: lead scoring (budget, timeline, BHK preference), auto-nurture, site visit scheduling.</p>
+                <p>Build a project page around verified details: location, configuration, current availability, amenities, pricing information where approved, RERA details and a clear enquiry path.</p>
+                <p>Structure search campaigns around project, property type and location intent. Review actual search terms and exclude queries that do not match the development or buyer's eligibility.</p>
+                <p>Use portal listings only where the developer has access and the listing details can be kept accurate. Keep enquiries and campaign source information organised in the CRM the sales team already uses.</p>
+                <p>Route enquiries by project and location, record response and site-visit outcomes, and feed qualified outcomes back into reporting where the team can reliably capture them.</p>
+                <p>Keep advertising claims consistent with approved project material. Availability, pricing, possession dates and amenities should be checked with the developer before publishing.</p>
               </div>
               <div className="mt-8 pt-8 border-t border-[var(--rkd-border)] grid grid-cols-2 md:grid-cols-4 gap-4">
-                {['Project Landing Pages', 'Geo-targeted Ads', 'Portal Optimization', 'Lead Scoring CRM'].map((tech) => (
+                {['Project Landing Pages', 'Location-led Campaigns', 'Accurate Listings', 'Lead & Visit Tracking'].map((tech) => (
                   <div key={tech} className="text-center p-4 bg-[var(--rkd-bg)] rounded-xl">
                     <p className="font-montserrat font-semibold text-[var(--rkd-fg)] text-sm">{tech}</p>
                   </div>

@@ -27,7 +27,7 @@ export default function HospitalityIndustryPage() {
               Hospitality <span className="text-red-italic">Local Discovery</span>
             </h1>
             <p className="text-body-lg text-[var(--rkd-fg-muted)] max-w-2xl mx-auto" style={{ lineHeight: '1.7' }}>
-              Restaurants, cafes, cloud kitchens, and hotels. Local discovery, Google Maps domination, online ordering, and review management.
+              Restaurants, cafes, cloud kitchens and hotels. Make location, menu, booking and ordering information easier to discover across search and maps.
             </p>
           </div>
         </section>
@@ -41,13 +41,14 @@ export default function HospitalityIndustryPage() {
                 What We Deliver for Hospitality
               </h2>
               <div className="space-y-6 text-body text-[var(--rkd-fg-muted)]" style={{ lineHeight: '1.8' }}>
-                <p>GMB optimization for "best biryani Greater Noida," "cafe near me," "fine dining Noida" — map pack + photos + menu + ordering.</p>
-                <p>Swiggy/Zomato optimization: menu photography, description SEO, rating management, promotional campaigns.</p>
-                <p>Google Ads & Meta Ads for dine-in, takeaway, catering, events. Geo-fenced to 3-5km radius. UGC creative.</p>
-                <p>Review engine: QR on tables, SMS follow-up, response templates. 4.5★+ maintenance across platforms.</p>
+                <p>Keep Google Business Profile details current, including the correct address, hours, phone, menu and reservation or ordering link for each real location.</p>
+                <p>Where the business has access, keep third-party menu and listing information consistent. Use clear photos and descriptions that reflect the actual offer, prices and availability.</p>
+                <p>Plan Google Ads and Meta campaigns around service type, opening hours, delivery or dine-in needs and realistic travel areas. Set the geographic targeting from customer and delivery data rather than a fixed radius for every venue.</p>
+                <p>Invite customers to leave honest reviews without incentives or review filtering. Respond helpfully and use recurring feedback to improve the guest experience.</p>
+                <p>Measure useful actions such as calls, direction requests, reservations, orders or catering enquiries. Compare them with capacity, average order value and service area before changing budgets.</p>
               </div>
               <div className="mt-8 pt-8 border-t border-[var(--rkd-border)] grid grid-cols-2 md:grid-cols-4 gap-4">
-                {['Maps Pack Domination', 'Swiggy/Zomato SEO', 'Geo-targeted Ads', 'Review Engine'].map((tech) => (
+                {['Google Business Profile', 'Listing Accuracy', 'Local Campaigns', 'Review Workflow'].map((tech) => (
                   <div key={tech} className="text-center p-4 bg-[var(--rkd-bg)] rounded-xl">
                     <p className="font-montserrat font-semibold text-[var(--rkd-fg)] text-sm">{tech}</p>
                   </div>

@@ -2,11 +2,11 @@ import type { Metadata } from 'next';
 import { ServicePillarPage, type ServicePillarData } from '@/components/ServicePillarPage';
 
 export const metadata: Metadata = {
-  title: "Google Business Profile Management in Noida | R.K Digital Media",
+  title: "Google Business Profile Management | Noida",
   description: "Google Business Profile management for Noida businesses: categories, services, photos, posts, review replies and steady calls from Google Maps.",
   alternates: { canonical: "https://rkdigitalmedia.in/services/gmb" },
   openGraph: {
-    title: "Google Business Profile Management in Noida | R.K Digital Media",
+    title: "Google Business Profile Management | Noida",
     description: "Google Business Profile management for Noida businesses: categories, services, photos, posts, review replies and steady calls from Google Maps.",
     type: 'website',
     url: "https://rkdigitalmedia.in/services/gmb",

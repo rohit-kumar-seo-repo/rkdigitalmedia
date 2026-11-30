@@ -27,7 +27,7 @@ export default function EcommerceIndustryPage() {
               E-commerce <span className="text-red-italic">Growth</span>
             </h1>
             <p className="text-body-lg text-[var(--rkd-fg-muted)] max-w-2xl mx-auto" style={{ lineHeight: '1.7' }}>
-              D2C brands and online stores. Shopping Ads, PMax, SEO for product pages, CRO, and retention systems. Scale profitably.
+              D2C brands and online stores. Shopping Ads, Performance Max, product-page SEO and conversion improvements guided by margin, stock and order-quality data.
             </p>
           </div>
         </section>
@@ -41,13 +41,14 @@ export default function EcommerceIndustryPage() {
                 What We Deliver for E-commerce
               </h2>
               <div className="space-y-6 text-body text-[var(--rkd-fg-muted)]" style={{ lineHeight: '1.8' }}>
-                <p>Google Shopping & PMax campaigns optimized for profit, not just revenue. Product feed optimization, merchant center health.</p>
-                <p>SEO for 1,000+ product pages: technical foundation, schema markup, internal linking, content at scale.</p>
-                <p>CRO: checkout optimization, upsell/cross-sell funnels, email/SMS automation (Klaviyo), retention cohorts.</p>
-                <p>Creative testing at scale: UGC, product demos, lifestyle. AI pipeline for rapid iteration.</p>
+                <p>Check Merchant Center diagnostics, product titles, attributes, availability and landing-page consistency before scaling Shopping or Performance Max campaigns.</p>
+                <p>Prioritise product and category pages with useful search demand. Improve crawl paths, internal links, product details and structured data where the page content supports it.</p>
+                <p>Review mobile product pages, delivery and returns information, checkout friction and customer questions. Recommend retention tools only when they fit the store's existing stack and consent practices.</p>
+                <p>Test product demonstrations, customer-approved UGC and lifestyle creative against a clear hypothesis. Use order value, margin, cancellations and returns alongside ad-platform revenue.</p>
+                <p>For a growing catalogue, segment by product margin, stock status and seasonality so budget decisions account for operational constraints as well as clicks.</p>
               </div>
               <div className="mt-8 pt-8 border-t border-[var(--rkd-border)] grid grid-cols-2 md:grid-cols-4 gap-4">
-                {['Shopping Ads / PMax', 'Product SEO', 'CRO & Retention', 'Creative Testing'].map((tech) => (
+                {['Shopping Ads / PMax', 'Product & Category SEO', 'Checkout Review', 'Creative Testing'].map((tech) => (
                   <div key={tech} className="text-center p-4 bg-[var(--rkd-bg)] rounded-xl">
                     <p className="font-montserrat font-semibold text-[var(--rkd-fg)] text-sm">{tech}</p>
                   </div>

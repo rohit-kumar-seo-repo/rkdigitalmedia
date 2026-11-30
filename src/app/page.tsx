@@ -7,7 +7,7 @@ import About from '@/components/About';
 import { GoogleReviews } from '@/components/GoogleReviews';
 import Contact from '@/components/Contact';
 
-const title = 'Digital Marketing Agency in Noida & Greater Noida | R.K Digital Media';
+const title = 'Digital Marketing Agency in Noida | R.K Digital Media';
 const description = 'Google Ads, SEO, Google Business Profile, websites and automation for businesses in Noida, Greater Noida and Delhi NCR. Talk to R.K Digital Media.';
 
 export const metadata: Metadata = {
