@@ -9,7 +9,8 @@
     /* Neogen Design System - New Color Palette */
     --background: #0d0d0d;
     --foreground: #f0eeee;
-    --primary: #e8282b;
+    --primary: #bd1c20;
+    --primary-hover: #d02225;
     --card: #141414;
     --border: #1f1f1f;
     --muted-foreground: #6b6b6b;
@@ -17,13 +18,13 @@
     /* Alias with rkd- prefix for component compatibility */
     --rkd-bg: #0d0d0d;
     --rkd-fg: #f0eeee;
-    --rkd-primary: #e8282b;
+    --rkd-primary: #f24446;
     --rkd-card: #141414;
     --rkd-border: #1f1f1f;
     --rkd-muted: #6b6b6b;
     --rkd-fg-muted: #a0a0a0;   /* was #6b6b6b — too dark for nav links and body text */
     --rkd-bg-secondary: #111111;
-    --rkd-primary-hover: #d02225;
+    --rkd-primary-hover: #ff666a;
     --rkd-fg-subtle: #ffffff;
 
     /* Derived colors */
@@ -92,7 +93,7 @@
   /* Section label (// LABEL) */
   .section-label {
     font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-    color: var(--primary);
+    color: var(--rkd-primary);
     font-size: 0.6875rem;
     line-height: 1.5;
     letter-spacing: 0.15em;
@@ -263,10 +264,10 @@
   /* Links */
   .link-primary {
     @apply inline-flex items-center gap-1 font-medium transition-colors duration-250;
-    color: var(--primary);
+    color: var(--rkd-primary);
   }
   .link-primary:hover {
-    color: var(--primary);
+    color: var(--rkd-primary-hover);
     text-decoration: underline;
   }
 
@@ -280,8 +281,8 @@
   }
 
   .badge-red {
-    color: var(--primary);
-    border-color: var(--primary);
+    color: var(--rkd-primary);
+    border-color: var(--rkd-primary);
     background-color: var(--primary-muted);
   }
 
@@ -294,14 +295,14 @@
   }
 
   .gradient-text-accent {
-    background: linear-gradient(to right, var(--primary), var(--primary));
+    background: linear-gradient(to right, var(--rkd-primary), var(--rkd-primary));
     -webkit-background-clip: text;
     background-clip: text;
     -webkit-text-fill-color: transparent;
   }
 
   .text-red-italic {
-    color: var(--primary);
+    color: var(--rkd-primary);
     font-style: italic;
     font-family: 'Montserrat', system-ui, sans-serif;
     font-weight: 900;
@@ -310,7 +311,7 @@
   /* Section label */
   .section-label {
     font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-    color: var(--primary);
+    color: var(--rkd-primary);
     font-size: 0.6875rem;
     line-height: 1.5;
     letter-spacing: 0.15em;
@@ -468,7 +469,7 @@
   /* Section label utility */
   .section-label {
     font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-    color: var(--primary);
+    color: var(--rkd-primary);
     font-size: 0.6875rem;
     line-height: 1.5;
     letter-spacing: 0.15em;

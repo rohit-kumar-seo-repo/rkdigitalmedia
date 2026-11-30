@@ -78,7 +78,7 @@ export function Footer() {
 
           {/* Services */}
           <nav className="col-span-1" aria-label="Services">
-            <h4 className="font-montserrat font-semibold text-[var(--rkd-fg)] mb-6" style={{ fontSize: 'clamp(1rem, 1.2vw, 1.125rem)', lineHeight: '1.4' }}>Services</h4>
+            <h3 className="font-montserrat font-semibold text-[var(--rkd-fg)] mb-6" style={{ fontSize: 'clamp(1rem, 1.2vw, 1.125rem)', lineHeight: '1.4' }}>Services</h3>
             <ul className="space-y-3">
               {footerNav.Services.map((item) => (
                 <li key={item.href}>
@@ -96,7 +96,7 @@ export function Footer() {
           {/* Company */}
           <div className="col-span-1">
             <nav aria-label="Company">
-              <h4 className="font-montserrat font-semibold text-[var(--rkd-fg)] mb-6" style={{ fontSize: 'clamp(1rem, 1.2vw, 1.125rem)', lineHeight: '1.4' }}>Company</h4>
+              <h3 className="font-montserrat font-semibold text-[var(--rkd-fg)] mb-6" style={{ fontSize: 'clamp(1rem, 1.2vw, 1.125rem)', lineHeight: '1.4' }}>Company</h3>
               <ul className="space-y-3">
                 {footerNav.Company.map((item) => (
                   <li key={item.href}>
@@ -112,7 +112,7 @@ export function Footer() {
             </nav>
 
             <nav aria-label="Legal" className="mt-8">
-              <h4 className="font-montserrat font-semibold text-[var(--rkd-fg)] mb-4" style={{ fontSize: 'clamp(1rem, 1.2vw, 1.125rem)', lineHeight: '1.4' }}>Legal</h4>
+              <h3 className="font-montserrat font-semibold text-[var(--rkd-fg)] mb-4" style={{ fontSize: 'clamp(1rem, 1.2vw, 1.125rem)', lineHeight: '1.4' }}>Legal</h3>
               <ul className="space-y-3">
                 {footerNav.Legal.map((item) => (
                   <li key={item.href}>
@@ -130,7 +130,7 @@ export function Footer() {
 
           {/* Industries */}
           <nav className="col-span-2 md:col-span-2 xl:col-span-1" aria-label="Industries">
-            <h4 className="font-montserrat font-semibold text-[var(--rkd-fg)] mb-6" style={{ fontSize: 'clamp(1rem, 1.2vw, 1.125rem)', lineHeight: '1.4' }}>Industries</h4>
+            <h3 className="font-montserrat font-semibold text-[var(--rkd-fg)] mb-6" style={{ fontSize: 'clamp(1rem, 1.2vw, 1.125rem)', lineHeight: '1.4' }}>Industries</h3>
             <ul className="space-y-3">
               {footerNav.Industries.map((item) => (
                 <li key={item.href}>
@@ -147,7 +147,7 @@ export function Footer() {
 
           {/* Contact */}
           <div className="col-span-2 md:col-span-2 xl:col-span-1">
-            <h4 className="font-montserrat font-semibold text-[var(--rkd-fg)] mb-6" style={{ fontSize: 'clamp(1rem, 1.2vw, 1.125rem)', lineHeight: '1.4' }}>Contact</h4>
+            <h3 className="font-montserrat font-semibold text-[var(--rkd-fg)] mb-6" style={{ fontSize: 'clamp(1rem, 1.2vw, 1.125rem)', lineHeight: '1.4' }}>Contact</h3>
             <address className="not-italic text-body-sm text-[var(--rkd-fg-muted)] space-y-4">
               <div className="flex items-start gap-3">
                 <MapPin className="w-4 h-4 mt-1 text-[var(--rkd-primary)] flex-shrink-0" aria-hidden="true" />

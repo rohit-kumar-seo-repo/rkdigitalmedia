@@ -177,6 +177,7 @@ export function CaseStudies() {
                     <a
                       href={study.link}
                       className="btn-primary w-full lg:w-auto group"
+                      aria-label={`Read case study: ${study.title}`}
                       data-cursor-text="Read Case Study"
                     >
                       <span>Read Full Case Study</span>

@@ -29,7 +29,7 @@ export function Services() {
             <Link key={s.slug} href={`/services/${s.slug}`}
               className="group bg-[var(--rkd-bg)] p-5 md:p-8 flex flex-col justify-between min-h-[200px] hover:bg-[var(--rkd-card)] transition-colors duration-300">
               <div>
-                <span className="font-montserrat font-black text-5xl text-[var(--rkd-primary)] opacity-20 group-hover:opacity-40 transition-opacity">
+                <span aria-hidden="true" className="font-montserrat font-black text-5xl text-[var(--rkd-primary)] opacity-75 group-hover:opacity-100 transition-opacity">
                   {String(i+1).padStart(2,'0')}
                 </span>
                 <h3 className="font-montserrat font-bold text-[var(--rkd-fg)] text-xl mt-4 mb-3 group-hover:text-white transition-colors">

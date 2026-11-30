@@ -97,7 +97,7 @@ export function About({ embedded = false }: { embedded?: boolean }) {
                   className="object-contain p-3 md:p-5"
                 />
               </div>
-              <div className="absolute -bottom-4 -right-2 md:right-4 bg-[var(--rkd-primary)] text-white px-4 py-3 rounded-lg shadow-[0_10px_40px_rgba(232,40,43,0.25)]">
+              <div className="absolute -bottom-4 -right-2 md:right-4 bg-[var(--primary)] text-white px-4 py-3 rounded-lg shadow-[0_10px_40px_rgba(232,40,43,0.25)]">
                 <div className="font-mono text-[9px] uppercase tracking-widest">Credential</div>
                 <div className="font-montserrat font-bold text-sm mt-1">Google Ads Certified</div>
               </div>

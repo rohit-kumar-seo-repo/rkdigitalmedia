@@ -6,11 +6,12 @@ function readParam(value: string | string[] | undefined): string {
   return Array.isArray(value) ? (value[0] || '') : (value || '');
 }
 
-export default function BuildersThanksPage({ searchParams }: { searchParams: SearchParams }) {
-  const id = readParam(searchParams.id);
-  const ref = readParam(searchParams.l);
-  const city = readParam(searchParams.city);
-  const request = ['map', 'call', 'both'].includes(readParam(searchParams.request)) ? readParam(searchParams.request) : 'call';
+export default async function BuildersThanksPage({ searchParams }: { searchParams: Promise<SearchParams> }) {
+  const params = await searchParams;
+  const id = readParam(params.id);
+  const ref = readParam(params.l);
+  const city = readParam(params.city);
+  const request = ['map', 'call', 'both'].includes(readParam(params.request)) ? readParam(params.request) : 'call';
 
   return (
     <BuildersThanksClient

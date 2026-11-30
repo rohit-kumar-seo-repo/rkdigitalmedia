@@ -139,7 +139,7 @@ export function Hero() {
 
         {/* CTA Buttons */}
         <div className="mt-5 sm:mt-8 md:mt-10 flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-3 sm:gap-4 w-full sm:w-auto max-w-md sm:max-w-none">
-          <a href="/contact" className="btn-primary inline-flex w-full sm:w-auto justify-center items-center gap-2 px-8 py-4 rounded-full font-montserrat font-bold text-white bg-[var(--rkd-primary)]">
+          <a href="/contact" className="btn-primary inline-flex w-full sm:w-auto justify-center items-center gap-2 px-8 py-4 rounded-full font-montserrat font-bold text-white bg-[var(--primary)]">
             Book a Strategy Call
             <svg className="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
           </a>
@@ -179,7 +179,7 @@ export function Hero() {
       {/* Two-row marquee banner */}
       <div className="absolute bottom-0 left-0 right-0 overflow-hidden" style={{zIndex: 2}}>
         {/* Row 1 — Red background, services */}
-        <div className="bg-[#e8282b] py-2.5 md:py-3 overflow-hidden">
+        <div className="bg-[var(--primary)] py-2.5 md:py-3 overflow-hidden">
           <div className="flex animate-marquee whitespace-nowrap">
             {[...Array(3)].map((_, i) => (
               <span key={i} className="flex items-center shrink-0">

@@ -12,7 +12,7 @@ const Button = forwardRef<HTMLButtonElement, ButtonProps>(
     const baseStyles = 'inline-flex items-center justify-center font-outfit font-semibold rounded-full transition-all duration-300 ease-expo focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--rkd-primary)] focus-visible:ring-offset-2 focus-visible:ring-offset-[var(--rkd-bg)] disabled:opacity-50 disabled:pointer-events-none';
 
     const variants = {
-      primary: 'bg-[var(--rkd-primary)] text-[var(--rkd-fg)] hover:bg-[var(--rkd-primary-hover)] hover:shadow-[0_0_20px_rgba(232,40,43,0.3)] active:scale-[0.98]',
+      primary: 'bg-[var(--primary)] text-[var(--rkd-fg)] hover:bg-[var(--primary-hover)] hover:shadow-[0_0_20px_rgba(232,40,43,0.3)] active:scale-[0.98]',
       secondary: 'bg-transparent text-[var(--rkd-fg)] border border-[var(--rkd-border)] hover:border-[var(--rkd-primary)] hover:bg-[var(--rkd-primary)]/10 active:scale-[0.98]',
       ghost: 'bg-transparent text-[var(--rkd-fg)] hover:bg-[var(--rkd-primary)]/10 active:scale-[0.98]',
       link: 'bg-transparent text-[var(--rkd-primary)] hover:text-[var(--rkd-primary-hover)] underline-offset-4 hover:underline',

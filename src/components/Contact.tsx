@@ -39,12 +39,14 @@ export function Contact({ embedded = false }: { embedded?: boolean }) {
       const data = await res.json().catch(() => null);
       if (res.ok && data?.success === true) {
         // Count a lead only after the contact API confirms the enquiry was sent.
-        trackEvent('generate_lead', {
-          form_name: 'homepage_enquiry',
-          form_location: window.location.pathname === '/' ? 'homepage' : 'contact_page',
-          lead_type: 'contact_form',
-          service: String(fd.get('service') || ''),
-        });
+        if (data?.leadTracked !== false) {
+          trackEvent('generate_lead', {
+            form_name: 'contact_form',
+            form_location: window.location.pathname === '/' ? 'homepage' : 'contact_page',
+            lead_type: 'contact_form',
+            service: String(fd.get('service') || ''),
+          });
+        }
         setStatus('sent');
       } else {
         setStatus('error');
@@ -96,7 +98,7 @@ export function Contact({ embedded = false }: { embedded?: boolean }) {
               <p className="section-label mb-4">// 01. START A PROJECT</p>
               <h2 className="section-heading section-heading-h2 mb-6">Give us the <span className="text-red-italic">details.</span></h2>
               <p className="text-[var(--rkd-fg-muted)] leading-relaxed max-w-md">The more useful the context, the less time we spend guessing. You do not need a polished brief.</p>
-              <div className="mt-8 p-5 border border-[var(--rkd-border)] bg-[var(--rkd-card)]"><p className="font-mono text-[9px] uppercase tracking-widest text-[var(--rkd-fg-muted)] mb-2">DIRECT WHATSAPP</p><a href="https://wa.me/919871530594" target="_blank" rel="noopener noreferrer" className="font-montserrat font-bold text-[var(--rkd-fg)] hover:text-[var(--rkd-primary)] transition-colors" onClick={() => trackEvent('phone_click', { location: 'contact_page' })}>+91 98715 30594</a></div>
+              <div className="mt-8 p-5 border border-[var(--rkd-border)] bg-[var(--rkd-card)]"><p className="font-mono text-[9px] uppercase tracking-widest text-[var(--rkd-fg-muted)] mb-2">DIRECT WHATSAPP</p><a href="https://wa.me/919871530594" target="_blank" rel="noopener noreferrer" className="font-montserrat font-bold text-[var(--rkd-fg)] hover:text-[var(--rkd-primary)] transition-colors" onClick={() => trackEvent('whatsapp_click', { location: 'contact_page' })}>+91 98715 30594</a></div>
             </div>
 
             <div className="border border-[var(--rkd-border)] bg-[var(--rkd-card)] p-5 md:p-10">
@@ -118,12 +120,12 @@ export function Contact({ embedded = false }: { embedded?: boolean }) {
                     <Field label="Company / Business" name="company" placeholder="Your business" />
                   </div>
                   <div>
-                    <label className="block font-montserrat text-xs tracking-widest uppercase text-[var(--rkd-fg-muted)] mb-2">Service Interested In</label>
-                    <select name="service" className="contact-field appearance-none cursor-pointer">{services.map(s=><option key={s} value={s}>{s}</option>)}</select>
+                    <label htmlFor="contact-service" className="block font-montserrat text-xs tracking-widest uppercase text-[var(--rkd-fg-muted)] mb-2">Service Interested In</label>
+                    <select id="contact-service" name="service" className="contact-field appearance-none cursor-pointer">{services.map(s=><option key={s} value={s}>{s}</option>)}</select>
                   </div>
                   <div>
-                    <label className="block font-montserrat text-xs tracking-widest uppercase text-[var(--rkd-fg-muted)] mb-2">What is happening?</label>
-                    <textarea required name="message" rows={7} placeholder="Tell us what you are trying to improve, what you have already tried, and what is blocking you." className="contact-field resize-y" />
+                    <label htmlFor="contact-message" className="block font-montserrat text-xs tracking-widest uppercase text-[var(--rkd-fg-muted)] mb-2">What is happening?</label>
+                    <textarea id="contact-message" required name="message" rows={7} placeholder="Tell us what you are trying to improve, what you have already tried, and what is blocking you." className="contact-field resize-y" />
                   </div>
                   <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-5 pt-2">
                     <p className="text-xs text-[var(--rkd-fg-muted)] leading-relaxed max-w-md">Your enquiry is reviewed directly. We do not need a perfect brief to start the conversation.</p>
@@ -142,7 +144,7 @@ export function Contact({ embedded = false }: { embedded?: boolean }) {
 }
 
 function Field({label,name,placeholder,type='text',required=false}:{label:string;name:string;placeholder:string;type?:string;required?:boolean}) {
-  return <div><label className="block font-montserrat text-xs tracking-widest uppercase text-[var(--rkd-fg-muted)] mb-2">{label}</label><input name={name} type={type} required={required} placeholder={placeholder} className="contact-field" /></div>;
+  return <div><label htmlFor={`contact-${name}`} className="block font-montserrat text-xs tracking-widest uppercase text-[var(--rkd-fg-muted)] mb-2">{label}</label><input id={`contact-${name}`} name={name} type={type} required={required} placeholder={placeholder} className="contact-field" /></div>;
 }
 
 export default Contact;

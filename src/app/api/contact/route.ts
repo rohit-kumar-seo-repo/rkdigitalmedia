@@ -33,7 +33,7 @@ export async function POST(req: Request) {
 
   // Bots fill the hidden field; answer like a success without forwarding anything.
   if (clean(fd.get('hp'), 200)) {
-    return NextResponse.json({ success: true });
+    return NextResponse.json({ success: true, leadTracked: false });
   }
 
   // Send to both the lead sheet/alerts webhook and the inbox; the enquiry counts as sent if either works.
