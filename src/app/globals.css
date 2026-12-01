@@ -20,12 +20,12 @@
     --rkd-fg: #f0eeee;
     --rkd-primary: #f24446;
     --rkd-card: #141414;
-    --rkd-border: #1f1f1f;
+    --rkd-border: #383532;
     --rkd-muted: #a0a0a0;
-    --rkd-fg-muted: #a0a0a0;   /* was #6b6b6b — too dark for nav links and body text */
+    --rkd-fg-muted: #bcb7b1;   /* was #6b6b6b — too dark for nav links and body text */
     --rkd-bg-secondary: #111111;
     --rkd-primary-hover: #ff666a;
-    --rkd-fg-subtle: #ffffff;
+    --rkd-fg-subtle: #c8c0b8;
 
     /* Derived colors */
     --foreground-muted: #a0a0a0;
@@ -69,11 +69,8 @@
 
   /* Focus visible */
   :focus-visible {
-    outline: none;
-    ring: 2px;
-    ring-color: var(--primary);
-    ring-offset: 2px;
-    ring-offset-color: var(--background);
+    outline: 3px solid #de654a;
+    outline-offset: 3px;
   }
 
   /* Reduced motion */
@@ -229,7 +226,7 @@
     border-radius: 0.75rem;
     padding: 2rem;
   }
-  .card-base:hover {
+  a.card-base:hover, button.card-base:hover {
     background-color: var(--card-hover);
     border-color: var(--border-hover);
     transform: translateY(-2px);

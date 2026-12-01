@@ -9,16 +9,16 @@ export const metadata: Metadata = {
 export default function TermsPage() {
   return (
     <main id="terms-main">
-      <section className="relative min-h-[60vh] flex items-center justify-center bg-[var(--rkd-bg)] grid-pattern fade-in-up">
-        <div className="max-w-[80rem] mx-auto px-4 md:px-6 text-center">
-          <p className="section-label mb-4">// LEGAL</p>
+      <section className="studio-service-hero">
+        <div className="max-w-3xl mx-auto px-4 md:px-6">
+          <p className="section-label mb-4">LEGAL</p>
           <h1 className="font-montserrat font-black text-[var(--rkd-fg)] mb-6" style={{ fontSize: 'clamp(2.5rem, 6vw, 5rem)', lineHeight: '1.1' }}>
             Terms of <span className="text-red-italic">Service</span>
           </h1>
         </div>
       </section>
 
-      <section className="py-20 md:py-32 bg-[var(--rkd-bg-secondary)] border-y border-[var(--rkd-border)]">
+      <section className="py-10 md:py-16 bg-[var(--rkd-bg-secondary)] border-y border-[var(--rkd-border)]">
         <div className="max-w-3xl mx-auto px-4 md:px-6">
           <div className="card-base p-8 md:p-12">
             <div className="space-y-8 text-body text-[var(--rkd-fg-muted)]" style={{ lineHeight: '1.8' }}>
@@ -72,7 +72,7 @@ export default function TermsPage() {
                 <h2 className="font-montserrat font-semibold text-[var(--rkd-fg)] mb-4" style={{ fontSize: 'clamp(1.25rem, 2vw, 1.5rem)', lineHeight: '1.3' }}>
                   7. Termination
                 </h2>
-                <p>Either party may terminate with 30 days' written notice. Outstanding fees for work completed are due immediately.</p>
+                <p>Either party may terminate with 30 days&apos; written notice. Outstanding fees for work completed are due immediately.</p>
                 <p>We reserve the right to decline or terminate engagements where we cannot ethically or effectively deliver results.</p>
               </div>
 

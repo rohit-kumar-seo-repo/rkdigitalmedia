@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { ArrowRight, ArrowUpRight } from 'lucide-react';
 import { GoogleReviews } from '@/components/GoogleReviews';
-import VisualFramework from '@/components/VisualFramework';
+import ServiceFinder from '@/components/ServiceFinder';
 
 export const metadata: Metadata = {
   title: 'Digital Marketing Services in Noida | R.K Digital Media',
@@ -219,7 +219,7 @@ export default function ServicesPage() {
         <div className="max-w-[80rem] mx-auto px-4 md:px-6 pt-24 md:pt-32 pb-12">
           <div className="text-xs text-[var(--rkd-fg-muted)] mb-10">Home / Services</div>
           <div className="max-w-5xl">
-            <p className="section-label mb-5">// SERVICES · GROWTH SYSTEMS</p>
+            <p className="section-label mb-5">SERVICES · GROWTH SYSTEMS</p>
             <h1 className="hero-headline text-[var(--rkd-fg)] mb-7">
               Digital marketing services built around <span className="text-red-italic">business outcomes.</span>
             </h1>
@@ -232,22 +232,12 @@ export default function ServicesPage() {
             </div>
           </div>
         </div>
-        <div className="max-w-[80rem] mx-auto px-4 md:px-6 pb-14 md:pb-20"><VisualFramework kind="services" /></div>
-        <div className="border-y border-[var(--rkd-border)] bg-[var(--rkd-card)]">
-          <div className="max-w-[80rem] mx-auto px-4 md:px-6 grid grid-cols-2 md:grid-cols-4">
-            {[['06','Core services'],['8+','Years experience'],['NCR','Primary market'],['7','Published reviews']].map(([value,label]) => (
-              <div key={label} className="p-6 md:p-8 border-r border-[var(--rkd-border)] last:border-r-0">
-                <div className="stat-value text-3xl md:text-4xl">{value}</div>
-                <div className="stat-label mt-2">{label}</div>
-              </div>
-            ))}
-          </div>
-        </div>
+        <div className="studio-wrap pb-10"><ServiceFinder /></div>
       </section>
 
       <section className="py-20 md:py-28 bg-[var(--rkd-bg)]">
         <div className="max-w-[80rem] mx-auto px-4 md:px-6">
-          <p className="section-label mb-4">// 01. OVERVIEW</p>
+          <p className="section-label mb-4">01. OVERVIEW</p>
           <div className="grid lg:grid-cols-[0.8fr_1.2fr] gap-12 lg:gap-20">
             <h2 className="section-heading section-heading-h2">One services hub. <span className="text-red-italic">Six clear jobs to be done.</span></h2>
             <div>
@@ -264,7 +254,7 @@ export default function ServicesPage() {
 
       <section id="services" className="py-20 md:py-28 bg-[var(--rkd-bg-secondary)] border-y border-[var(--rkd-border)] scroll-mt-20">
         <div className="max-w-[80rem] mx-auto px-4 md:px-6">
-          <p className="section-label mb-4">// 02. SERVICES</p>
+          <p className="section-label mb-4">02. SERVICES</p>
           <h2 className="section-heading section-heading-h2 max-w-4xl mb-12">Six capabilities. <span className="text-red-italic">No filler.</span></h2>
           <div className="divide-y divide-[var(--rkd-border)] border-y border-[var(--rkd-border)]">
             {services.map((service) => (
@@ -289,7 +279,7 @@ export default function ServicesPage() {
 
       <section className="py-20 md:py-28 bg-[var(--rkd-bg)]">
         <div className="max-w-[80rem] mx-auto px-4 md:px-6">
-          <p className="section-label mb-4">// 03. OUTCOMES</p>
+          <p className="section-label mb-4">03. OUTCOMES</p>
           <h2 className="section-heading section-heading-h2 max-w-4xl mb-12">What these services are designed to <span className="text-red-italic">unlock.</span></h2>
           <div className="grid md:grid-cols-2 gap-px bg-[var(--rkd-border)]">
             {[
@@ -309,7 +299,7 @@ export default function ServicesPage() {
 
       <section className="py-20 md:py-28 bg-[var(--rkd-bg-secondary)] border-y border-[var(--rkd-border)]">
         <div className="max-w-[80rem] mx-auto px-4 md:px-6">
-          <p className="section-label mb-4">// 04. HOW IT WORKS</p>
+          <p className="section-label mb-4">04. HOW IT WORKS</p>
           <h2 className="section-heading section-heading-h2 max-w-4xl mb-12">A straightforward engagement from <span className="text-red-italic">audit to execution.</span></h2>
           <div className="grid md:grid-cols-5 gap-px bg-[var(--rkd-border)]">
             {[
@@ -325,7 +315,7 @@ export default function ServicesPage() {
 
       <section className="py-20 md:py-28 bg-[var(--rkd-bg)]">
         <div className="max-w-[80rem] mx-auto px-4 md:px-6">
-          <p className="section-label mb-4">// 05. USE CASES</p>
+          <p className="section-label mb-4">05. USE CASES</p>
           <h2 className="section-heading section-heading-h2 max-w-4xl mb-12">Where different businesses <span className="text-red-italic">start.</span></h2>
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-5">
             {[
@@ -342,7 +332,7 @@ export default function ServicesPage() {
 
       <section className="py-20 md:py-28 bg-[var(--rkd-bg-secondary)] border-y border-[var(--rkd-border)]">
         <div className="max-w-[80rem] mx-auto px-4 md:px-6">
-          <p className="section-label mb-4">// 06. PROOF</p>
+          <p className="section-label mb-4">06. PROOF</p>
           <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-12">
             <h2 className="section-heading section-heading-h2 max-w-4xl">Real case studies. <span className="text-red-italic">Not hypothetical results.</span></h2>
             <Link href="/case-studies" className="btn-secondary">View all work <ArrowRight className="w-4 h-4" /></Link>
@@ -362,7 +352,7 @@ export default function ServicesPage() {
 
       <section className="py-20 md:py-28 bg-[var(--rkd-bg)]">
         <div className="max-w-[80rem] mx-auto px-4 md:px-6">
-          <p className="section-label mb-4">// 07. WHAT WE BRING TO THE TABLE</p>
+          <p className="section-label mb-4">07. WHAT WE BRING TO THE TABLE</p>
           <h2 className="section-heading section-heading-h2 max-w-4xl mb-12">A practical stack for <span className="text-red-italic">search, acquisition and follow-up.</span></h2>
           <div className="grid md:grid-cols-3 gap-5">
             {[
@@ -376,7 +366,7 @@ export default function ServicesPage() {
 
       <section className="py-20 md:py-28 bg-[var(--rkd-bg-secondary)] border-y border-[var(--rkd-border)]">
         <div className="max-w-[80rem] mx-auto px-4 md:px-6">
-          <p className="section-label mb-4">// 08. CLIENT FEEDBACK</p>
+          <p className="section-label mb-4">08. CLIENT FEEDBACK</p>
           <h2 className="section-heading section-heading-h2 max-w-4xl mb-10">What businesses say about <span className="text-red-italic">working with us.</span></h2>
           <GoogleReviews />
         </div>
@@ -384,7 +374,7 @@ export default function ServicesPage() {
 
       <section className="py-16 md:py-20 bg-[var(--rkd-bg-secondary)] border-y border-[var(--rkd-border)]">
         <div className="max-w-5xl mx-auto px-4 md:px-6">
-          <p className="section-label mb-4">// SPECIALIST SUPPORT</p>
+          <p className="section-label mb-4">SPECIALIST SUPPORT</p>
           <div className="grid md:grid-cols-[1fr_auto] gap-6 md:items-center">
             <div>
               <h2 className="section-heading section-heading-h2 mb-4">Need help with a suspended Google Ads account?</h2>
@@ -397,7 +387,7 @@ export default function ServicesPage() {
 
       <section className="py-20 md:py-28 bg-[var(--rkd-bg)]">
         <div className="max-w-4xl mx-auto px-4 md:px-6">
-          <p className="section-label mb-4">// 09. FAQ</p>
+          <p className="section-label mb-4">09. FAQ</p>
           <h2 className="section-heading section-heading-h2 mb-10">Questions businesses ask <span className="text-red-italic">before starting.</span></h2>
           <div className="space-y-4">
             {faqs.map((faq,index) => <details key={faq.question} className="group border-b border-[var(--rkd-border)] py-5"><summary className="cursor-pointer list-none flex justify-between gap-6 font-montserrat font-semibold text-[var(--rkd-fg)]"><span><span className="font-mono text-xs text-[var(--rkd-primary)] mr-4">0{index+1}</span>{faq.question}</span><span className="text-[var(--rkd-primary)]">+</span></summary><p className="mt-4 pl-9 text-sm text-[var(--rkd-fg-muted)] leading-relaxed max-w-3xl">{faq.answer}</p></details>)}
@@ -407,7 +397,7 @@ export default function ServicesPage() {
 
       <section className="py-24 md:py-36 bg-[var(--rkd-bg-secondary)] border-y border-[var(--rkd-border)] text-center">
         <div className="max-w-4xl mx-auto px-4 md:px-6">
-          <p className="section-label mb-4">// NEXT STEP</p>
+          <p className="section-label mb-4">NEXT STEP</p>
           <h2 className="hero-headline text-[var(--rkd-fg)] mb-7">Know the problem. <span className="text-red-italic">Start with the right service.</span></h2>
           <p className="hero-subheadline mx-auto mb-9">Tell us what is holding growth back. We can start with the relevant audit and define the next step before you commit to a larger engagement.</p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center"><Link href="/contact" className="btn-primary">Book a Strategy Call <ArrowRight className="w-5 h-5" /></Link><Link href="/case-studies" className="btn-secondary">See Client Work</Link></div>

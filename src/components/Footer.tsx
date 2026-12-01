@@ -1,4 +1,5 @@
 'use client';
+import Image from 'next/image';
 
 import Link from 'next/link';
 import { MapPin, Phone, Mail, Facebook, Instagram, Twitter, Youtube, ArrowRight, ArrowUp } from 'lucide-react';
@@ -53,12 +54,12 @@ export function Footer() {
           <div className="col-span-2 md:col-span-2 xl:col-span-1">
             <Link href="/" className="flex items-center gap-3 text-[var(--rkd-fg)] hover:opacity-80 transition-opacity duration-300 mb-6">
               <div className="flex items-center justify-center w-11 h-11 shrink-0">
-                <img src="/logo-mark.svg" alt="" className="w-full h-full object-contain" />
+                <Image src="/logo-mark.svg" width={44} height={44} alt="" className="w-full h-full object-contain" />
               </div>
               <span className="font-montserrat font-semibold tracking-wide">R.K DIGITAL MEDIA</span>
             </Link>
             <p className="text-body text-[var(--rkd-fg-muted)] leading-relaxed mb-6 max-w-xs">
-              Google Ads, SEO, Google Business Profile management, websites, suspension recovery and automation — built for Greater Noida, NCR and businesses beyond the region. Founder Rohit Kumar is a Google-certified digital marketing professional.
+              Google Ads, SEO, websites and automation for businesses in Greater Noida and across Delhi NCR.
             </p>
             <div className="flex gap-4">
               {socialLinks.map((social) => (
@@ -169,9 +170,6 @@ export function Footer() {
         <div className="pt-8 border-t border-[var(--rkd-border)] flex flex-col md:flex-row items-center justify-between gap-4">
           <p className="text-body-sm text-[var(--rkd-fg-subtle)]">
             © 2026 R.K Digital Media. All rights reserved.
-          </p>
-          <p className="text-body-sm text-[var(--rkd-fg-subtle)]">
-            Built by R.K Digital Media
           </p>
           <a
             href="#"

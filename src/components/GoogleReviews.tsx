@@ -1,5 +1,3 @@
-'use client';
-
 import TestimonialsSection from '@/components/ui/community-testimonial';
 import type { TestimonialsData } from '@/components/ui/community-testimonial';
 

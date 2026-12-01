@@ -1,6 +1,5 @@
 import Link from 'next/link';
 import { ArrowLeft, ArrowRight, ArrowUpRight } from 'lucide-react';
-import { Reveal } from '@/components/motion/MotionReveal';
 
 export type CaseStudyMetric = { value: string; label: string };
 export type CaseStudy = {
@@ -57,20 +56,15 @@ export function CaseStudyPage({ study }: { study: CaseStudy }) {
         </div>
       </section>
 
-      <section className="py-10 md:py-14 bg-[var(--rkd-bg)]">
-        <div className="max-w-[80rem] mx-auto px-4 md:px-6">
-          <Reveal y={30} className="overflow-hidden rounded-2xl border border-[var(--rkd-border)] bg-[var(--rkd-card)] shadow-2xl">
-            <img src="/images/case-study-proof.svg" alt="Case study evidence framework showing problem, intervention and documented outcome." width="1600" height="760" loading="lazy" className="block w-full h-auto" />
-            <figcaption className="px-4 py-3 border-t border-[var(--rkd-border)] font-mono text-[10px] uppercase tracking-[0.14em] text-[var(--rkd-fg-muted)]">Evidence framework · R.K Digital Media</figcaption>
-          </Reveal>
-        </div>
-      </section>
+      <nav aria-label="Case study sections" className="study-jumps studio-wrap">
+        <a href="#problem">The problem ↓</a><a href="#intervention">Our work ↓</a><a href="#outcome">The outcome ↓</a>
+      </nav>
 
-      <section className="py-20 md:py-28 bg-[var(--rkd-bg)]">
+      <section id="problem" className="py-20 md:py-28 bg-[var(--rkd-bg)]">
         <div className="max-w-[80rem] mx-auto px-4 md:px-6">
           <div className="grid lg:grid-cols-[0.7fr_1.3fr] gap-12 lg:gap-24">
             <div className="lg:sticky lg:top-28 self-start">
-              <p className="section-label mb-4">// 01. THE PROBLEM</p>
+              <p className="section-label mb-4">01. THE PROBLEM</p>
               <h2 className="section-heading section-heading-h2">{study.problemTitle}</h2>
             </div>
             <div className="space-y-6 text-[var(--rkd-fg-muted)] text-body leading-relaxed">
@@ -80,11 +74,11 @@ export function CaseStudyPage({ study }: { study: CaseStudy }) {
         </div>
       </section>
 
-      <section className="py-20 md:py-28 bg-[var(--rkd-bg-secondary)] border-y border-[var(--rkd-border)]">
+      <section id="intervention" className="py-20 md:py-28 bg-[var(--rkd-bg-secondary)] border-y border-[var(--rkd-border)]">
         <div className="max-w-[80rem] mx-auto px-4 md:px-6">
           <div className="grid lg:grid-cols-[0.7fr_1.3fr] gap-12 lg:gap-24">
             <div className="lg:sticky lg:top-28 self-start">
-              <p className="section-label mb-4">// 02. THE INTERVENTION</p>
+              <p className="section-label mb-4">02. THE INTERVENTION</p>
               <h2 className="section-heading section-heading-h2">{study.solutionTitle}</h2>
             </div>
             <div className="space-y-6">
@@ -94,11 +88,11 @@ export function CaseStudyPage({ study }: { study: CaseStudy }) {
         </div>
       </section>
 
-      <section className="py-20 md:py-28 bg-[var(--rkd-bg)]">
+      <section id="outcome" className="py-20 md:py-28 bg-[var(--rkd-bg)]">
         <div className="max-w-[80rem] mx-auto px-4 md:px-6">
           <div className="grid lg:grid-cols-[0.7fr_1.3fr] gap-12 lg:gap-24">
             <div className="lg:sticky lg:top-28 self-start">
-              <p className="section-label mb-4">// 03. THE OUTCOME</p>
+              <p className="section-label mb-4">03. THE OUTCOME</p>
               <h2 className="section-heading section-heading-h2">{study.resultsTitle}</h2>
             </div>
             <div className="space-y-6 text-[var(--rkd-fg-muted)] text-body leading-relaxed">
@@ -111,7 +105,7 @@ export function CaseStudyPage({ study }: { study: CaseStudy }) {
       <section className="py-16 md:py-20 bg-[var(--rkd-bg-secondary)] border-y border-[var(--rkd-border)]">
         <div className="max-w-[80rem] mx-auto px-4 md:px-6">
           <div className="flex flex-col md:flex-row md:items-center justify-between gap-6">
-            <div><p className="section-label mb-3">// IMPLEMENTATION</p><p className="text-sm text-[var(--rkd-fg-muted)]">Platforms, systems and disciplines used in this project.</p></div>
+            <div><p className="section-label mb-3">IMPLEMENTATION</p><p className="text-sm text-[var(--rkd-fg-muted)]">Platforms, systems and disciplines used in this project.</p></div>
             <div className="flex flex-wrap gap-2">{study.stack.map(item => <span key={item} className="px-3 py-1.5 border border-[var(--rkd-border)] rounded-full font-mono text-[10px] uppercase tracking-wider text-[var(--rkd-fg-muted)]">{item}</span>)}</div>
           </div>
         </div>
@@ -120,7 +114,7 @@ export function CaseStudyPage({ study }: { study: CaseStudy }) {
       <section className="py-20 md:py-32 bg-[var(--rkd-bg-secondary)]">
         <div className="max-w-[80rem] mx-auto px-4 md:px-6">
           <div className="max-w-4xl">
-            <p className="section-label mb-5">// NEXT STEP</p>
+            <p className="section-label mb-5">NEXT STEP</p>
             <h2 className="section-heading section-heading-h2 mb-6">{study.ctaTitle}</h2>
             <p className="text-body-lg text-[var(--rkd-fg-muted)] leading-relaxed max-w-2xl mb-8">{study.ctaText}</p>
             <div className="flex flex-col sm:flex-row gap-4">

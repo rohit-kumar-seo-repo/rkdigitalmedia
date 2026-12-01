@@ -1,6 +1,3 @@
-'use client';
-
-import { motion } from 'framer-motion';
 import { Search, Lightbulb, Rocket, BarChart3, ArrowRight } from 'lucide-react';
 
 const steps = [
@@ -39,33 +36,25 @@ export function Process({ embedded = false }: { embedded?: boolean }) {
   return (
     <section id="process" className="relative py-20 md:py-32 lg:py-36 bg-[var(--rkd-bg)] grid-pattern">
       <div className="max-w-[80rem] mx-auto px-4 md:px-6 lg:px-8">
-        <motion.div
-          className="mb-16 md:mb-24 max-w-3xl text-center mx-auto"
-          initial={{ opacity: 0, y: 30 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, margin: '-100px' }}
-          transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
+        <div
+          className="mb-10 md:mb-14 max-w-4xl"
         >
           <p className="section-label mb-4">HOW WE WORK</p>
           <Heading className="section-heading section-heading-h2 mb-6">
-            Our Digital Marketing Process: Audit, Strategy, Build and Optimization
+            How our digital marketing projects work
           </Heading>
-          <p className="section-subhead mx-auto">
-            No black boxes. No "we'll be in touch" and silence. Four steps between your inbound and a system that compounds.
+          <p className="section-subhead">
+            See what we review, how we choose priorities, what gets built and how we measure progress.
           </p>
-        </motion.div>
+        </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 md:gap-8 mb-20 md:mb-28">
-          {steps.map((step, index) => (
-            <motion.article
+          {steps.map((step) => (
+            <article
               id={`step-${step.number}`}
               key={step.number}
-              initial={{ opacity: 0, y: 30 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, margin: '-100px' }}
-              transition={{ duration: 0.6, delay: index * 0.15, ease: [0.16, 1, 0.3, 1] }}
             >
-              <div className="card-interactive relative group h-full flex flex-col" data-cursor-text="View Details">
+              <div className="card-base relative group h-full flex flex-col">
                 <div className="mb-6">
                   <span className="font-montserrat font-black text-5xl md:text-6xl text-[var(--rkd-fg-subtle)] opacity-20">{step.number}</span>
                 </div>
@@ -82,14 +71,9 @@ export function Process({ embedded = false }: { embedded?: boolean }) {
                     </li>
                   ))}
                 </ul>
-                <div className="pt-4 border-t border-[var(--rkd-border)]">
-                  <a href={`/process#step-${step.number}`} className="link-primary group">
-                    View This Step
-                    <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" aria-hidden="true" />
-                  </a>
-                </div>
+
               </div>
-            </motion.article>
+            </article>
           ))}
         </div>
 
@@ -97,14 +81,10 @@ export function Process({ embedded = false }: { embedded?: boolean }) {
           <div className="absolute top-14 left-1/2 -translate-x-1/2 w-[1px] h-full max-h-[300px] bg-gradient-to-b from-[var(--rkd-primary)]/30 via-[var(--rkd-primary)]/10 to-transparent" />
         </div>
 
-        <motion.div
+        <div
           className="mt-20 md:mt-28"
-          initial={{ opacity: 0, y: 30 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, margin: '-100px' }}
-          transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
         >
-          <p className="section-label mb-4 text-center">// OPERATING PRINCIPLES</p>
+          <p className="section-label mb-4 text-center">OPERATING PRINCIPLES</p>
           <h2 className="section-heading section-heading-h2 text-center mb-12 md:mb-16">
             What We Refuse to <span className="text-red-italic">Compromise On</span>
           </h2>
@@ -116,21 +96,21 @@ export function Process({ embedded = false }: { embedded?: boolean }) {
               { title: 'Transparent Partnership', desc: 'Honest communication on progress and ROI. If the campaign isn\'t working, you hear it from us before you notice it in the dashboard.' },
               { title: 'Local Intelligence', desc: 'We know Noida, Greater Noida, and NCR like locals — because we are. Every strategy accounts for ground reality, not just search volume.' },
               { title: 'Relentless Improvement', desc: 'Compounding systems that improve monthly. Every retrospective ships at least one process upgrade into the next sprint.' },
-            ].map((value, index) => (
-              <motion.div
+            ].map((value) => (
+              <div
                 key={value.title}
-                initial={{ opacity: 0, y: 20 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true, margin: '-100px' }}
-                transition={{ duration: 0.5, delay: index * 0.1, ease: [0.16, 1, 0.3, 1] }}
+
+
+
+
                 className="card-base"
               >
                 <h3 className="font-montserrat font-semibold text-[var(--rkd-fg)] mb-3" style={{ fontSize: 'clamp(1.125rem, 1.5vw, 1.25rem)', lineHeight: '1.4' }}>{value.title}</h3>
                 <p className="text-body-sm text-[var(--rkd-fg-muted)]" style={{ lineHeight: '1.6' }}>{value.desc}</p>
-              </motion.div>
+              </div>
             ))}
           </div>
-        </motion.div>
+        </div>
       </div>
     </section>
   );

@@ -3,7 +3,6 @@
 import { usePathname } from 'next/navigation';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
-import CustomCursor from '@/components/ui/CustomCursor';
 import WhatsAppFloat from '@/components/WhatsAppFloat';
 
 function isBuildersFlow(pathname: string | null) {
@@ -17,12 +16,7 @@ export function SiteHeaderChrome() {
   const pathname = usePathname();
   if (isBuildersFlow(pathname)) return null;
 
-  return (
-    <>
-      <CustomCursor />
-      <Header />
-    </>
-  );
+  return <Header key={pathname} />;
 }
 
 export function SiteFooterChrome() {

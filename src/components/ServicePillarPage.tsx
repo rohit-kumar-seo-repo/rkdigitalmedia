@@ -2,7 +2,6 @@
 
 import Link from 'next/link';
 import { ArrowRight, ArrowUpRight, CheckCircle2 } from 'lucide-react';
-import { Reveal } from '@/components/motion/MotionReveal';
 
 export type ServicePillarData = {
   number: string;
@@ -36,15 +35,6 @@ export type ServicePillarData = {
 };
 
 
-const serviceVisual = (label: string) => {
-  const value = label.toLowerCase();
-  if (value.includes('google ads')) return { src: '/images/insight-google-ads.svg', alt: 'Google Ads funnel from search intent to qualified lead.' };
-  if (value.includes('seo') || value.includes('google business profile')) return { src: '/images/insight-local-seo.svg', alt: 'Local search system connecting profile, website relevance, reviews and local authority.' };
-  if (value.includes('website')) return { src: '/images/insight-web-development.svg', alt: 'Website growth system connecting structure, performance, SEO and conversion.' };
-  if (value.includes('automation')) return { src: '/images/insight-ai-automation.svg', alt: 'Lead automation workflow from trigger through qualification, CRM, follow-up and human handoff.' };
-  return { src: '/images/service-system.svg', alt: 'R.K Digital Media service system connecting business growth capabilities to measurable outcomes.' };
-};
-
 const defaultRelatedService = (label: string): ServicePillarData['relatedService'] => {
   if (label.includes('SEO')) return {
     eyebrow: 'LOCAL SEARCH SUPPORT',
@@ -73,57 +63,23 @@ const defaultRelatedService = (label: string): ServicePillarData['relatedService
 export function ServicePillarPage({ data }: { data: ServicePillarData }) {
   return (
     <main id="top">
-      <section className="relative overflow-hidden bg-[var(--rkd-bg)] grid-pattern">
-        <div className="max-w-[80rem] mx-auto px-4 md:px-6 pt-20 md:pt-28 pb-16 md:pb-24">
-          <div className="text-xs text-[var(--rkd-fg-muted)] mb-10">Home / Services / {data.title}</div>
-          <div className="max-w-5xl">
-            <p className="section-label mb-5">// {data.label}</p>
-            <h1 className="hero-headline text-[var(--rkd-fg)] mb-7">
-              {data.title}
-            </h1>
-            <p className="hero-subheadline max-w-3xl">{data.intro}</p>
-            <div className="flex flex-col sm:flex-row gap-4 mt-9">
-              <Link href="/contact" className="btn-primary group">
-                Discuss Your Requirements <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
-              </Link>
-              <Link href="/case-studies" className="btn-secondary">
-                See Case Studies <ArrowUpRight className="w-4 h-4" />
-              </Link>
-            </div>
+      <section className="studio-service-hero">
+        <div className="studio-wrap">
+          <nav aria-label="Breadcrumb" className="studio-crumb"><Link href="/">Home</Link> / <Link href="/services">Services</Link></nav>
+          <div className="pillar-intro"><div>
+            <p className="studio-kicker"><span /> {data.label}</p>
+            <h1>{data.title}</h1><p className="studio-intro">{data.intro}</p>
+            <div className="studio-actions"><Link href="/contact" className="studio-primary">Discuss your project <ArrowUpRight /></Link><Link href="/case-studies" className="studio-text-link">See client work <ArrowRight /></Link></div>
           </div>
-        </div>
-        <div className="border-y border-[var(--rkd-border)] bg-[var(--rkd-card)]">
-          <div className="max-w-[80rem] mx-auto px-4 md:px-6 grid md:grid-cols-3">
-            <div className="p-6 md:p-8 border-b md:border-b-0 md:border-r border-[var(--rkd-border)]">
-              <div className="stat-value text-2xl md:text-3xl">{data.number}</div>
-              <div className="stat-label mt-2">Core service</div>
-            </div>
-            <div className="p-6 md:p-8 border-b md:border-b-0 md:border-r border-[var(--rkd-border)]">
-              <div className="stat-value text-2xl md:text-3xl">NCR +</div>
-              <div className="stat-label mt-2">Primary market and remote delivery</div>
-            </div>
-            <div className="p-6 md:p-8">
-              <div className="stat-value text-2xl md:text-3xl">Audit → Execute</div>
-              <div className="stat-label mt-2">How engagements are structured</div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section className="py-10 md:py-14 bg-[var(--rkd-bg)]">
-        <div className="max-w-[80rem] mx-auto px-4 md:px-6">
-          <Reveal y={30} className="overflow-hidden rounded-2xl border border-[var(--rkd-border)] bg-[var(--rkd-card)] shadow-2xl">
-            <figure>
-              <img src={serviceVisual(data.label).src} alt={serviceVisual(data.label).alt} width="1600" height="900" loading="lazy" className="block w-full h-auto" />
-              <figcaption className="px-4 py-3 border-t border-[var(--rkd-border)] font-mono text-[10px] uppercase tracking-[0.14em] text-[var(--rkd-fg-muted)]">Service framework · R.K Digital Media</figcaption>
-            </figure>
-          </Reveal>
+          <aside className="scope-sheet"><h2>What’s included</h2>
+            <ul>{data.included.map(item => <li key={item}><CheckCircle2 size={17} aria-hidden="true" />{item}</li>)}</ul>
+          </aside></div>
         </div>
       </section>
 
       <section className="py-20 md:py-28 bg-[var(--rkd-bg)]">
         <div className="max-w-[80rem] mx-auto px-4 md:px-6">
-          <p className="section-label mb-4">// 01. OVERVIEW</p>
+          <p className="section-label mb-4">01. OVERVIEW</p>
           <div className="grid lg:grid-cols-[0.8fr_1.2fr] gap-12 lg:gap-20">
             <h2 className="section-heading section-heading-h2">
               Built around the <span className="text-red-italic">actual job.</span>
@@ -140,7 +96,7 @@ export function ServicePillarPage({ data }: { data: ServicePillarData }) {
 
       <section className="py-20 md:py-28 bg-[var(--rkd-bg-secondary)] border-y border-[var(--rkd-border)]">
         <div className="max-w-[80rem] mx-auto px-4 md:px-6">
-          <p className="section-label mb-4">// 02. CAPABILITIES</p>
+          <p className="section-label mb-4">02. CAPABILITIES</p>
           <h2 className="section-heading section-heading-h2 max-w-4xl mb-12">
             What the service <span className="text-red-italic">covers.</span>
           </h2>
@@ -158,7 +114,7 @@ export function ServicePillarPage({ data }: { data: ServicePillarData }) {
 
       <section className="py-20 md:py-28 bg-[var(--rkd-bg)]">
         <div className="max-w-[80rem] mx-auto px-4 md:px-6">
-          <p className="section-label mb-4">// 03. OUTCOMES</p>
+          <p className="section-label mb-4">03. OUTCOMES</p>
           <h2 className="section-heading section-heading-h2 max-w-4xl mb-12">
             What this work is designed to <span className="text-red-italic">improve.</span>
           </h2>
@@ -175,7 +131,7 @@ export function ServicePillarPage({ data }: { data: ServicePillarData }) {
 
       <section className="py-20 md:py-28 bg-[var(--rkd-bg-secondary)] border-y border-[var(--rkd-border)]">
         <div className="max-w-[80rem] mx-auto px-4 md:px-6">
-          <p className="section-label mb-4">// 04. HOW IT WORKS</p>
+          <p className="section-label mb-4">04. HOW IT WORKS</p>
           <h2 className="section-heading section-heading-h2 max-w-4xl mb-12">
             A practical process from <span className="text-red-italic">audit to optimisation.</span>
           </h2>
@@ -193,7 +149,7 @@ export function ServicePillarPage({ data }: { data: ServicePillarData }) {
 
       <section className="py-20 md:py-28 bg-[var(--rkd-bg)]">
         <div className="max-w-[80rem] mx-auto px-4 md:px-6">
-          <p className="section-label mb-4">// 05. USE CASES</p>
+          <p className="section-label mb-4">05. USE CASES</p>
           <h2 className="section-heading section-heading-h2 max-w-4xl mb-12">
             Where this service <span className="text-red-italic">fits.</span>
           </h2>
@@ -208,27 +164,10 @@ export function ServicePillarPage({ data }: { data: ServicePillarData }) {
         </div>
       </section>
 
-      <section className="py-20 md:py-28 bg-[var(--rkd-bg-secondary)] border-y border-[var(--rkd-border)]">
-        <div className="max-w-[80rem] mx-auto px-4 md:px-6">
-          <p className="section-label mb-4">// 06. WHAT YOU GET</p>
-          <h2 className="section-heading section-heading-h2 max-w-4xl mb-12">
-            The engagement <span className="text-red-italic">includes.</span>
-          </h2>
-          <div className="grid md:grid-cols-2 gap-4">
-            {data.included.map((item) => (
-              <div key={item} className="flex gap-3 p-5 bg-[var(--rkd-card)] border border-[var(--rkd-border)] rounded-xl">
-                <CheckCircle2 className="w-5 h-5 shrink-0 text-[var(--rkd-primary)] mt-0.5" />
-                <span className="text-sm text-[var(--rkd-fg-muted)] leading-relaxed">{item}</span>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
       {data.relatedResources && data.relatedResources.length > 0 && (
         <section className="py-16 md:py-20 bg-[var(--rkd-bg)]">
           <div className="max-w-[80rem] mx-auto px-4 md:px-6">
-            <p className="section-label mb-4">// RELATED RESOURCES</p>
+            <p className="section-label mb-4">RELATED RESOURCES</p>
             <div className="grid md:grid-cols-3 gap-5">
               {data.relatedResources.map((resource) => (
                 <article key={resource.href} className="card-base p-7">
@@ -250,7 +189,7 @@ export function ServicePillarPage({ data }: { data: ServicePillarData }) {
           <div className="max-w-[80rem] mx-auto px-4 md:px-6">
             <div className="card-base p-7 md:p-9 flex flex-col md:flex-row md:items-end md:justify-between gap-8">
               <div className="max-w-3xl">
-                <p className="section-label mb-3">// {(data.relatedService ?? defaultRelatedService(data.label))!.eyebrow}</p>
+                <p className="section-label mb-3">{(data.relatedService ?? defaultRelatedService(data.label))!.eyebrow}</p>
                 <h2 className="section-heading section-heading-h3 mb-3">{(data.relatedService ?? defaultRelatedService(data.label))!.title}</h2>
                 <p className="text-sm md:text-base text-[var(--rkd-fg-muted)] leading-relaxed">{(data.relatedService ?? defaultRelatedService(data.label))!.text}</p>
               </div>
@@ -265,7 +204,7 @@ export function ServicePillarPage({ data }: { data: ServicePillarData }) {
       {data.policyHub && (
         <section className="py-20 md:py-28 bg-[var(--rkd-bg-secondary)] border-y border-[var(--rkd-border)]">
           <div className="max-w-[80rem] mx-auto px-4 md:px-6">
-            <p className="section-label mb-4">// {data.caseStudy ? '07' : '06'}. POLICY REFERENCE</p>
+            <p className="section-label mb-4">{data.caseStudy ? '07' : '06'}. POLICY REFERENCE</p>
             <div className="max-w-4xl mb-12">
               <h2 className="section-heading section-heading-h2 mb-5">
                 {data.policyHub.title}
@@ -341,7 +280,7 @@ export function ServicePillarPage({ data }: { data: ServicePillarData }) {
       {data.caseStudy && (
         <section className="py-20 md:py-28 bg-[var(--rkd-bg)]">
           <div className="max-w-[80rem] mx-auto px-4 md:px-6">
-            <p className="section-label mb-4">// 08. DOCUMENTED WORK</p>
+            <p className="section-label mb-4">08. DOCUMENTED WORK</p>
             <div className="grid lg:grid-cols-[1fr_auto] gap-10 items-end">
               <div>
                 <p className="text-xs uppercase tracking-wider text-[var(--rkd-primary)] mb-4">{data.caseStudy.eyebrow}</p>
@@ -358,7 +297,7 @@ export function ServicePillarPage({ data }: { data: ServicePillarData }) {
 
       <section className="py-20 md:py-28 bg-[var(--rkd-bg-secondary)] border-y border-[var(--rkd-border)]">
         <div className="max-w-4xl mx-auto px-4 md:px-6">
-          <p className="section-label mb-4">// {data.caseStudy ? '09' : '08'}. FAQ</p>
+          <p className="section-label mb-4">{data.caseStudy ? '09' : '08'}. FAQ</p>
           <h2 className="section-heading section-heading-h2 mb-12">
             Common questions about <span className="text-red-italic">{data.label.toLowerCase()}.</span>
           </h2>
@@ -378,7 +317,7 @@ export function ServicePillarPage({ data }: { data: ServicePillarData }) {
 
       <section className="py-24 md:py-36 bg-[var(--rkd-bg)] text-center">
         <div className="max-w-3xl mx-auto px-4 md:px-6">
-          <p className="section-label mb-4">// NEXT STEP</p>
+          <p className="section-label mb-4">NEXT STEP</p>
           <h2 className="section-heading section-heading-h2 mb-6">
             Know the bottleneck. <span className="text-red-italic">Fix the right one.</span>
           </h2>

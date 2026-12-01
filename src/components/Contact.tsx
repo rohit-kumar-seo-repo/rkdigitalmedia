@@ -60,11 +60,12 @@ export function Contact({ embedded = false }: { embedded?: boolean }) {
 
   return (
     <Wrapper className="rkd-contact bg-[var(--rkd-bg)]">
+      {!embedded && <>
       <section className="relative overflow-hidden border-b border-[var(--rkd-border)]">
         <div className="absolute inset-0 pointer-events-none bg-[radial-gradient(circle_at_76%_35%,rgba(232,40,43,0.13),transparent_34%)]" />
         <div className="max-w-[80rem] mx-auto px-4 md:px-6 pt-20 md:pt-28 pb-16 md:pb-24 relative">
           <div className="flex items-center justify-between gap-4 mb-8 md:mb-14">
-            <p className="section-label">// CONTACT</p>
+            <p className="section-label">CONTACT</p>
             <span className="font-mono text-[10px] uppercase tracking-widest text-[var(--rkd-fg-muted)]">DIRECT ENQUIRIES</span>
           </div>
           <div className="grid lg:grid-cols-[1fr_0.75fr] gap-12 lg:gap-20 items-end">
@@ -73,6 +74,7 @@ export function Contact({ embedded = false }: { embedded?: boolean }) {
             </div>
             <div>
               <p className="text-body-lg text-[var(--rkd-fg-muted)] leading-relaxed">Give us the context, the current constraint and what you are trying to achieve. We’ll review the enquiry and tell you what we would investigate first.</p>
+              <a href="#contact" className="studio-primary mt-6 mr-5">Start your enquiry ↓</a>
               <a href="https://wa.me/919871530594?text=Hi%20R.K.%20Digital%20Media%2C%20I%27d%20like%20to%20discuss%20my%20business." target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 mt-7 font-mono text-[10px] uppercase tracking-widest text-[var(--rkd-primary)] hover:text-[var(--rkd-fg)] transition-colors" onClick={() => trackEvent('whatsapp_click', { location: 'contact_intro' })}><MessageCircle className="w-4 h-4" /> WhatsApp directly</a>
             </div>
           </div>
@@ -82,7 +84,7 @@ export function Contact({ embedded = false }: { embedded?: boolean }) {
       <section className="py-14 md:py-24 border-b border-[var(--rkd-border)]">
         <div className="max-w-[80rem] mx-auto px-4 md:px-6 grid lg:grid-cols-[0.7fr_1.3fr] gap-12 lg:gap-20">
           <div>
-            <p className="section-label mb-4">// BEFORE YOU SEND</p>
+            <p className="section-label mb-4">BEFORE YOU SEND</p>
             <h2 className="section-heading section-heading-h2">Useful context <span className="text-red-italic">helps.</span></h2>
           </div>
           <div className="grid md:grid-cols-2 gap-x-10 gap-y-5">
@@ -91,13 +93,14 @@ export function Contact({ embedded = false }: { embedded?: boolean }) {
         </div>
       </section>
 
+      </>}
       <section id="contact" className="py-16 md:py-28 bg-[var(--rkd-bg-secondary)]">
         <div className="max-w-[80rem] mx-auto px-4 md:px-6">
           <div className="grid lg:grid-cols-[0.7fr_1.3fr] gap-12 lg:gap-20">
             <div className="lg:sticky lg:top-28 self-start">
-              <p className="section-label mb-4">// 01. START A PROJECT</p>
-              <h2 className="section-heading section-heading-h2 mb-6">Give us the <span className="text-red-italic">details.</span></h2>
-              <p className="text-[var(--rkd-fg-muted)] leading-relaxed max-w-md">The more useful the context, the less time we spend guessing. You do not need a polished brief.</p>
+              <p className="section-label mb-4">Start a project</p>
+              <h2 className="section-heading section-heading-h2 mb-6">Tell us about <span className="text-red-italic">your project.</span></h2>
+              <p className="text-[var(--rkd-fg-muted)] leading-relaxed max-w-md">Tell us where your business operates, which customers you want to reach and what you’ve tried so far.</p>
               <div className="mt-8 p-5 border border-[var(--rkd-border)] bg-[var(--rkd-card)]"><p className="font-mono text-[9px] uppercase tracking-widest text-[var(--rkd-fg-muted)] mb-2">DIRECT WHATSAPP</p><a href="https://wa.me/919871530594" target="_blank" rel="noopener noreferrer" className="font-montserrat font-bold text-[var(--rkd-fg)] hover:text-[var(--rkd-primary)] transition-colors" onClick={() => trackEvent('whatsapp_click', { location: 'contact_page' })}>+91 98715 30594</a></div>
             </div>
 

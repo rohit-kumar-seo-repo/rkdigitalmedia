@@ -3,6 +3,7 @@ import { Montserrat, Outfit } from 'next/font/google';
 import { SiteHeaderChrome, SiteFooterChrome } from '@/components/SiteChrome';
 import GoogleAnalytics from '@/components/GoogleAnalytics';
 import './globals.css';
+import './studio.css';
 
 const montserrat = Montserrat({
   subsets: ['latin'],
@@ -260,7 +261,7 @@ export default function RootLayout({
       <body className="bg-[var(--rkd-bg)] text-[var(--rkd-fg)] font-outfit antialiased">
         <GoogleAnalytics />
         <SiteHeaderChrome />
-        <div id="main-content">{children}</div>
+        <div id="main-content" tabIndex={-1}>{children}</div>
         <SiteFooterChrome />
         <script
           type="application/ld+json"
