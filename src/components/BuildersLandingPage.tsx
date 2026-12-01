@@ -1,5 +1,7 @@
 'use client';
 
+import { credentialDate, googleCredentials, skillshopWallet } from '@/data/google-credentials';
+
 import { useEffect, useRef, useState } from 'react';
 import type { ReactNode } from 'react';
 import Link from 'next/link';
@@ -288,12 +290,6 @@ function FeatureIcon({ kind }: { kind: string }) {
 }
 
 function CertificationsSection() {
-  const certs = [
-    {name:'Google Ads Search Certification',issued:'Oct 7, 2026',validTo:'Oct 7, 2027',id:'196498973',url:'https://skillshop.credential.net/191d9a5e-2a34-4ce0-a519-aa1f326aa045',image:'https://adssuspensionrecovery.com/wp-content/uploads/2026/10/Screenshot-2026-10-10-at-00.42.40-768x592.png',width:768,height:592,alt:'Google Skillshop Google Ads Search Certification awarded to Rohit Kumar, credential ID 196498973'},
-    {name:'Google Ads Display Certification',issued:'Sep 26, 2026',validTo:'Sep 26, 2027',id:'195278798',url:'https://skillshop.credential.net/28cc8af4-ed07-4032-8b95-e08f654398e9',image:'https://adssuspensionrecovery.com/wp-content/uploads/2026/10/Screenshot-2026-09-30-at-17.32.00-768x591.png',width:768,height:591,alt:'Google Skillshop Google Ads Display Certification awarded to Rohit Kumar, credential ID 195278798'},
-    {name:'AI-Powered Performance Ads Certification',issued:'Sep 8, 2026',validTo:'Sep 8, 2027',id:'193520213',url:'https://skillshop.credential.net/2aab0235-4822-4d91-9c8c-644048567f96',image:'https://adssuspensionrecovery.com/wp-content/uploads/2026/10/Google-Ads-Certificate-2-768x595.png',width:768,height:595,alt:'Google Skillshop AI-Powered Performance Ads Certification awarded to Rohit Kumar, credential ID 193520213'},
-    {name:'Google Ads Search Certification (2026)',issued:'Aug 28, 2026',validTo:'Aug 28, 2027',id:'192649932',url:'https://skillshop.credential.net/e097c92c-9f63-4db3-90d7-306436c74a99',image:'https://adssuspensionrecovery.com/wp-content/uploads/2026/10/Google-Ads-Certificate-1-768x588.png',width:768,height:588,alt:'Google Skillshop Google Ads Search Certification (2026) awarded to Rohit Kumar, credential ID 192649932'},
-  ];
   const verify = (location: string) => trackEvent('builders_verify_click', {location});
   return (
     <section data-motion-reveal id="certifications" className="border-b border-white/[.08] bg-[#0D0D0D] px-4 py-14 sm:px-6 sm:py-16 lg:px-8 lg:py-20" aria-labelledby="certifications-title">
@@ -307,17 +303,17 @@ function CertificationsSection() {
           <div className="builders-cert-marquee__track flex w-max animate-marquee" style={{animationDuration:'50s'}}>
             {[0, 1, 2].map((copy) => (
               <div key={copy} className="flex shrink-0 gap-5 pr-5" aria-hidden={copy > 0}>
-                {certs.map((cert) => (
+                {googleCredentials.map((cert) => (
                   <article key={`${copy}-${cert.id}`} className="builders-motion-card group flex w-[min(82vw,320px)] shrink-0 flex-col overflow-hidden rounded-2xl border border-white/10 bg-white text-[#202124] shadow-[0_8px_28px_rgba(0,0,0,.18)] transition duration-200 hover:-translate-y-1 hover:border-[#E8282B]/50 hover:shadow-[0_14px_36px_rgba(0,0,0,.28)] sm:w-[300px] xl:w-[280px]">
                     <a href={cert.url} tabIndex={copy > 0 ? -1 : undefined} onClick={() => verify('certification_image')} target="_blank" rel="noopener noreferrer" aria-label={'Open verification for ' + cert.name} className="relative flex aspect-[4/3] items-center justify-center overflow-hidden border-b border-[#E5E7EB] bg-white p-3 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-[-4px] focus-visible:outline-[#E8282B]">
-                      <img src={cert.image} width={cert.width} height={cert.height} alt={cert.alt} loading="lazy" decoding="async" className="h-full w-full object-contain" />
+                      <img src={'/images/skillshop-' + cert.id + '.png'} width={600} height={464} alt={cert.name + ' held by Rohit Kumar SEO'} loading="lazy" decoding="async" className="h-full w-full object-contain" />
                       <span className="absolute right-3 top-3 inline-flex items-center gap-1 rounded-full border border-[#D1FAE5] bg-[#ECFDF5] px-2.5 py-1 text-[11px] font-semibold text-[#047857]"><span aria-hidden="true">✓</span> Verification link</span>
                     </a>
                     <div className="flex flex-1 flex-col p-5">
                       <h3 className="text-base font-bold leading-snug">{cert.name}</h3>
                       <dl className="mt-4 space-y-2 text-xs leading-5 text-[#4B5563]">
-                        <div className="flex gap-2"><dt className="shrink-0 font-semibold text-[#374151]">Issued</dt><dd>{cert.issued}</dd></div>
-                        <div className="flex gap-2"><dt className="shrink-0 font-semibold text-[#374151]">Valid to</dt><dd>{cert.validTo}</dd></div>
+                        <div className="flex gap-2"><dt className="shrink-0 font-semibold text-[#374151]">Issued</dt><dd>{credentialDate(cert.issued)}</dd></div>
+                        <div className="flex gap-2"><dt className="shrink-0 font-semibold text-[#374151]">Valid to</dt><dd>{credentialDate(cert.validTo)}</dd></div>
                         <div className="flex flex-col gap-0.5 border-t border-[#E5E7EB] pt-2"><dt className="font-semibold text-[#374151]">Credential ID</dt><dd className="break-all font-mono text-[11px]">{cert.id}</dd></div>
                       </dl>
                       <a href={cert.url} tabIndex={copy > 0 ? -1 : undefined} onClick={() => verify('certification_verify_link')} target="_blank" rel="noopener noreferrer" className="mt-5 inline-flex min-h-11 items-center justify-center gap-2 rounded-lg bg-[#E8282B] px-4 py-3 text-center text-sm font-semibold text-white transition hover:bg-[#C91F23] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#E8282B]">Verify this certificate <span aria-hidden="true">↗</span></a>
@@ -331,7 +327,7 @@ function CertificationsSection() {
         <p className="mt-3 text-center text-xs text-white/45">Auto-scroll pauses on hover or focus. Reduced-motion settings show a static, scrollable row.</p>
         <div className="mt-8 flex flex-col items-center gap-3 text-center sm:mt-10">
           <p className="text-sm text-white/55">Want to review the full credential wallet?</p>
-          <a href="https://skillshop.credential.net/profile/rohitkumarseo848048/wallet" onClick={() => verify('certifications_all_credentials')} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center justify-center rounded-lg border border-white/25 px-5 py-3 text-sm font-semibold text-white transition hover:border-[#E8282B] hover:bg-white/[.04] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#E8282B]">View all credentials on Google Skillshop <span className="ml-2" aria-hidden="true">↗</span></a>
+          <a href={skillshopWallet} onClick={() => verify('certifications_all_credentials')} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center justify-center rounded-lg border border-white/25 px-5 py-3 text-sm font-semibold text-white transition hover:border-[#E8282B] hover:bg-white/[.04] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#E8282B]">View all credentials on Google Skillshop <span className="ml-2" aria-hidden="true">↗</span></a>
         </div>
       </div>
     </section>

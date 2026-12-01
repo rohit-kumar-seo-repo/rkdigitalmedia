@@ -131,6 +131,13 @@ const data: ServicePillarData = {
   ],
   "relatedResources": [
     {
+      "eyebrow": "LOCAL SEO PORTFOLIO",
+      "title": "Local SEO examples from Delhi and Ghaziabad",
+      "text": "See the searches and reported positions for a waterproofing business and a pet shop in Rohit’s portfolio.",
+      "href": "/case-studies#founder-portfolio",
+      "label": "View the portfolio examples"
+    },
+    {
       "eyebrow": "SEO PRICING",
       "title": "SEO Services Cost in Noida",
       "text": "What drives SEO pricing for Noida businesses and what a monthly retainer should actually cover.",

@@ -1,3 +1,4 @@
+import { credentialDate, googleCredentials, skillshopWallet } from '@/data/google-credentials';
 import { ArrowRight, ArrowUpRight, Check } from 'lucide-react';
 import Link from 'next/link';
 import Image from 'next/image';
@@ -16,30 +17,6 @@ const principles = [
   ['One connected system', 'Ads, search, website, local visibility and conversion tracking should work together.'],
   ['Clear ownership', 'You should know what is being changed, why it is being changed and what will be measured.'],
   ['Useful work first', 'We prioritise changes that improve visibility, acquisition, conversion or operational efficiency.'],
-];
-
-const googleCredentials = [
-  {
-    title: 'AI-Powered Performance Ads Certification',
-    issue: 'September 8, 2026',
-    expiry: 'September 8, 2027',
-    id: '193520213',
-    image: '/images/google-ads-ai-performance.svg',
-  },
-  {
-    title: 'Google Ads Display Certification',
-    issue: 'September 26, 2026',
-    expiry: 'September 26, 2027',
-    id: '195278798',
-    image: '/images/google-ads-display.svg',
-  },
-  {
-    title: 'Google Ads Search Certification',
-    issue: 'August 28, 2026',
-    expiry: 'August 28, 2027',
-    id: '192649932',
-    image: '/images/google-ads-search.svg',
-  },
 ];
 
 const process = [
@@ -107,58 +84,35 @@ export function About({ embedded = false }: { embedded?: boolean }) {
                 <p>He is a Google-certified digital marketing professional with current Google Ads certifications covering Search, Display and AI-powered Performance Ads. The business works with clients outside India, while its primary local market remains Greater Noida, Noida and Delhi NCR.</p>
                 <p>The working model is deliberately direct: understand the business first, identify the constraint, execute the relevant work and measure what changed. No service is recommended simply because it is on a package list.</p>
               </div>
-              <div className="grid sm:grid-cols-3 gap-3 mt-8">
-                {[['Google Ads','Certified credentials'],['SEO','Technical + content'],['Local SEO','GBP + location relevance'],['Founder-led','Direct accountability']].map(([value,label]) => <div key={label} className="border border-[var(--rkd-border)] rounded-lg p-4"><div className="font-montserrat font-black text-xl text-[var(--rkd-fg)]">{value}</div><div className="font-mono text-[9px] uppercase tracking-widest text-[var(--rkd-fg-muted)] mt-2">{label}</div></div>)}
-              </div>
-              <div className="mt-8">
-                <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4 mb-5">
-                  <div>
-                    <p className="font-mono text-[9px] uppercase tracking-[0.2em] text-[var(--rkd-fg-muted)] mb-2">GOOGLE CERTIFICATIONS</p>
-                    <h3 className="font-montserrat font-bold text-lg text-[var(--rkd-fg)]">Google-certified professional.</h3>
-                    <p className="text-sm text-[var(--rkd-fg-muted)] mt-2 max-w-xl">Current Google Ads certifications held by Rohit Kumar, with each credential linked to the Skillshop verification wallet.</p>
-                  </div>
-                  <a href="https://skillshop.credential.net/profile/rohitkumarseo848048/wallet" target="_blank" rel="noopener noreferrer" className="font-mono text-[9px] uppercase tracking-widest text-[var(--rkd-primary)] hover:text-white transition-colors whitespace-nowrap">Verify all credentials ↗</a>
-                </div>
-                <div className="grid md:grid-cols-3 gap-4">
-                  {googleCredentials.map((credential) => (
-                    <article key={credential.id} className="border border-[var(--rkd-border)] rounded-xl overflow-hidden bg-[var(--rkd-bg)] group">
-                      <div className="relative aspect-[4/3] bg-white overflow-hidden border-b border-[var(--rkd-border)]">
-                        <Image
-                          src={credential.image}
-                          alt={credential.title + ' certificate for Rohit Kumar'}
-                          unoptimized
-                          fill
-                          sizes="(max-width: 768px) 92vw, (max-width: 1200px) 30vw, 380px"
-                          className="object-cover transition-transform duration-500 group-hover:scale-[1.02]"
-                        />
-                      </div>
-                      <div className="p-5">
-                        <div className="font-mono text-[8px] uppercase tracking-[0.18em] text-[var(--rkd-primary)]">Google Ads Certified</div>
-                        <h4 className="font-montserrat font-bold text-sm leading-snug text-[var(--rkd-fg)] mt-2">{credential.title}</h4>
-                        <div className="grid grid-cols-2 gap-3 mt-4">
-                          <div><div className="font-mono text-[8px] uppercase tracking-widest text-[var(--rkd-fg-muted)]">Issued</div><div className="text-[11px] text-[var(--rkd-fg)] mt-1">{credential.issue}</div></div>
-                          <div><div className="font-mono text-[8px] uppercase tracking-widest text-[var(--rkd-fg-muted)]">Expires</div><div className="text-[11px] text-[var(--rkd-fg)] mt-1">{credential.expiry}</div></div>
-                        </div>
-                        <div className="font-mono text-[8px] uppercase tracking-widest text-[var(--rkd-fg-muted)] mt-4">Credential ID <span className="text-[var(--rkd-fg)]">{credential.id}</span></div>
-                        <a href="https://skillshop.credential.net/profile/rohitkumarseo848048/wallet" target="_blank" rel="noopener noreferrer" className="mt-5 inline-flex items-center gap-2 text-xs font-semibold text-[var(--rkd-fg)] hover:text-[var(--rkd-primary)] transition-colors">Verify Credential <ArrowUpRight className="w-3.5 h-3.5" /></a>
-                      </div>
-                    </article>
-                  ))}
-                </div>
-              </div>
+              <Link href="/case-studies#founder-portfolio" className="studio-text-link mt-6">See Rohit’s local SEO portfolio <ArrowUpRight size={16} /></Link>
             </div>
           </div>
         </div>
       </section>
 
-      <section className="border-b border-[var(--rkd-border)] bg-[var(--rkd-card)]">
-        <div className="max-w-[80rem] mx-auto px-4 md:px-6 grid grid-cols-2 md:grid-cols-4">
-          {[
-            ['Google Ads', 'Certified credentials'],
-            ['SEO', 'Technical + content'],
-            ['Local SEO', 'GBP + location relevance'],
-            ['FOUNDER-LED', 'Direct accountability'],
-          ].map(([value,label],i)=><div key={label} className={`py-7 md:py-9 pr-5 md:pr-8 ${i<3?'md:border-r border-[var(--rkd-border)]':''}`}><div className="font-montserrat font-black text-2xl md:text-3xl text-[var(--rkd-fg)]">{value}</div><div className="font-mono text-[9px] uppercase tracking-widest text-[var(--rkd-fg-muted)] mt-2">{label}</div></div>)}
+      <section id="certifications" aria-labelledby="credentials-title" className="studio-section studio-work scroll-mt-20">
+        <div className="studio-wrap">
+          <div className="studio-section-head">
+            <div><p className="studio-kicker"><span /> Google Skillshop</p><h2 id="credentials-title">Rohit’s Google Ads certifications.</h2></div>
+            <a className="studio-text-link shrink-0" href={skillshopWallet}>Open credential wallet <ArrowUpRight size={16} /></a>
+          </div>
+          <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+            {googleCredentials.map(credential => (
+              <a key={credential.id} href={credential.url} className="group flex flex-col overflow-hidden rounded-lg border border-[var(--rkd-border)] bg-[var(--rkd-card)] hover:border-[var(--rkd-primary)]">
+                <Image src={'/images/skillshop-' + credential.id + '.png'} width={600} height={464}
+                  alt="" unoptimized className="block w-full h-auto" />
+                <div className="flex flex-1 flex-col gap-3 p-5">
+                  <h3 className="font-montserrat font-bold">{credential.name}</h3>
+                  <dl className="grid grid-cols-[auto_1fr] gap-x-3 gap-y-1 text-sm text-[var(--rkd-fg-muted)]">
+                    <dt>Issued</dt><dd><time dateTime={credential.issued}>{credentialDate(credential.issued)}</time></dd>
+                    <dt>Expires</dt><dd><time dateTime={credential.validTo}>{credentialDate(credential.validTo)}</time></dd>
+                    <dt>ID</dt><dd>{credential.id}</dd>
+                  </dl>
+                  <span className="mt-auto inline-flex items-center gap-1 pt-2 text-sm font-semibold">Verify with Skillshop <ArrowUpRight size={15} /></span>
+                </div>
+              </a>
+            ))}
+          </div>
         </div>
       </section>
 
