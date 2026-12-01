@@ -8,7 +8,7 @@ export const metadata: Metadata = {
 
 export default function TermsPage() {
   return (
-    <>
+    <main id="terms-main">
       <section className="relative min-h-[60vh] flex items-center justify-center bg-[var(--rkd-bg)] grid-pattern fade-in-up">
         <div className="max-w-[80rem] mx-auto px-4 md:px-6 text-center">
           <p className="section-label mb-4">// LEGAL</p>
@@ -92,6 +92,6 @@ export default function TermsPage() {
           </div>
         </div>
       </section>
-    </>
+    </main>
   );
 }

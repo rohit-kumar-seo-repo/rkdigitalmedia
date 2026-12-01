@@ -15,8 +15,8 @@ const articleSchema = {
   headline: "Google Business Profile Optimization Checklist: What Actually Matters",
   description: "A practical checklist for improving a Google Business Profile without chasing mythical Map Pack hacks or stuffing keywords into every field.",
   url: "https://rkdigitalmedia.in/insights/gmb-optimization-map-pack-checklist-50-steps",
-  dateModified: '2026-10-01',
-  author: { '@type': 'Person', name: 'Rohit Kumar' },
+  datePublished:'2024-12-05',dateModified: '2026-10-01',
+  author:{'@type':'Person','@id':'https://rkdigitalmedia.in/#rohit-kumar',name:'Rohit Kumar',url:'https://rkdigitalmedia.in/about'},
   publisher: { '@type': 'Organization', name: 'R.K Digital Media', url: 'https://rkdigitalmedia.in' }
 };
 

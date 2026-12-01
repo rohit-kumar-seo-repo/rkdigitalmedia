@@ -13,7 +13,7 @@
     --primary-hover: #d02225;
     --card: #141414;
     --border: #1f1f1f;
-    --muted-foreground: #6b6b6b;
+    --muted-foreground: #a0a0a0;
     
     /* Alias with rkd- prefix for component compatibility */
     --rkd-bg: #0d0d0d;
@@ -21,14 +21,14 @@
     --rkd-primary: #f24446;
     --rkd-card: #141414;
     --rkd-border: #1f1f1f;
-    --rkd-muted: #6b6b6b;
+    --rkd-muted: #a0a0a0;
     --rkd-fg-muted: #a0a0a0;   /* was #6b6b6b — too dark for nav links and body text */
     --rkd-bg-secondary: #111111;
     --rkd-primary-hover: #ff666a;
     --rkd-fg-subtle: #ffffff;
 
     /* Derived colors */
-    --foreground-muted: #6b6b6b;
+    --foreground-muted: #a0a0a0;
     --card-hover: #1a1a1a;
     --border-hover: #2a2a2a;
     --primary-glow: rgba(232, 40, 43, 0.3);

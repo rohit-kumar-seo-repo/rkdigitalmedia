@@ -15,8 +15,8 @@ const articleSchema = {
   headline: "AI Automation for Lead Generation: 5 Workflows Worth Automating",
   description: "Five practical workflows for capturing, qualifying and following up with leads—plus where automation should stop and a human should take over.",
   url: "https://rkdigitalmedia.in/insights/ai-automation-lead-generation-5-workflows",
-  dateModified: '2026-10-01',
-  author: { '@type': 'Person', name: 'Rohit Kumar' },
+  datePublished:'2025-01-02',dateModified: '2026-10-01',
+  author:{'@type':'Person','@id':'https://rkdigitalmedia.in/#rohit-kumar',name:'Rohit Kumar',url:'https://rkdigitalmedia.in/about'},
   publisher: { '@type': 'Organization', name: 'R.K Digital Media', url: 'https://rkdigitalmedia.in' }
 };
 

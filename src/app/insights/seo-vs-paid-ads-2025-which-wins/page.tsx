@@ -16,8 +16,8 @@ const articleSchema = {
   headline: "SEO vs Paid Ads for Greater Noida Businesses: How to Choose",
   description: "SEO and Google Ads solve different parts of the acquisition problem. Choose based on urgency, economics, search intent and operational capacity.",
   url: "https://rkdigitalmedia.in/insights/seo-vs-paid-ads-2025-which-wins",
-  dateModified: '2026-10-01',
-  author: { '@type': 'Person', name: 'Rohit Kumar' },
+  datePublished:'2025-01-15',dateModified: '2026-10-01',
+  author:{'@type':'Person','@id':'https://rkdigitalmedia.in/#rohit-kumar',name:'Rohit Kumar',url:'https://rkdigitalmedia.in/about'},
   publisher: { '@type': 'Organization', name: 'R.K Digital Media', url: 'https://rkdigitalmedia.in' }
 };
 

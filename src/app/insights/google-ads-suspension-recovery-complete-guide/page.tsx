@@ -16,8 +16,8 @@ const articleSchema = {
   headline: "Google Ads Suspension Recovery: A Practical Account Review & Appeal Guide",
   description: "What to check before appealing a suspended Google Ads account—and what to fix so you are not simply asking Google to review the same problem again.",
   url: "https://rkdigitalmedia.in/insights/google-ads-suspension-recovery-complete-guide",
-  dateModified: '2026-10-01',
-  author: { '@type': 'Person', name: 'Rohit Kumar' },
+  datePublished:'2026-10-01',dateModified: '2026-10-01',
+  author:{'@type':'Person','@id':'https://rkdigitalmedia.in/#rohit-kumar',name:'Rohit Kumar',url:'https://rkdigitalmedia.in/about'},
   publisher: { '@type': 'Organization', name: 'R.K Digital Media', url: 'https://rkdigitalmedia.in' }
 };
 

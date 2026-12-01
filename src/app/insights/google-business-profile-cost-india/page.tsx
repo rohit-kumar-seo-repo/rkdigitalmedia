@@ -16,7 +16,7 @@ const schema = {
   description:'A practical guide to understanding GBP management pricing and scope in India.',
   url:'https://rkdigitalmedia.in/insights/google-business-profile-cost-india',
   datePublished:'2026-10-07',dateModified:'2026-10-07',
-  author:{'@type':'Person',name:'Rohit Kumar'},
+  author:{'@type':'Person','@id':'https://rkdigitalmedia.in/#rohit-kumar',name:'Rohit Kumar',url:'https://rkdigitalmedia.in/about'},
   publisher:{'@type':'Organization',name:'R.K Digital Media',url:'https://rkdigitalmedia.in'}
 };
 

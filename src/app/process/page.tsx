@@ -22,5 +22,9 @@ export const metadata: Metadata = {
 };
 
 export default function ProcessPage() {
-  return <Process />;
+  return (
+    <main id="process-main">
+      <Process />
+    </main>
+  );
 }

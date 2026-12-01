@@ -14,7 +14,7 @@ const articleSchema = {
   headline:'Google Ads Management Cost in India: What You Actually Pay For',
   description:'A practical guide to Google Ads management cost, fees, ad spend and PPC agency responsibilities in India.',
   url:'https://rkdigitalmedia.in/insights/google-ads-management-cost-india',datePublished:'2026-10-07',dateModified:'2026-11-19',
-  author:{'@type':'Person',name:'Rohit Kumar'},
+  author:{'@type':'Person','@id':'https://rkdigitalmedia.in/#rohit-kumar',name:'Rohit Kumar',url:'https://rkdigitalmedia.in/about'},
   publisher:{'@type':'Organization',name:'R.K Digital Media',url:'https://rkdigitalmedia.in'}
 };
 

@@ -14,7 +14,7 @@ const articleSchema = {
   headline:'How to Choose a Website Development Company in Noida',
   description:'A practical website development company selection checklist for businesses in Noida.',
   url:'https://rkdigitalmedia.in/insights/how-to-choose-website-development-company-noida',datePublished:'2026-10-07',dateModified:'2026-10-07',
-  author:{'@type':'Person',name:'Rohit Kumar'},
+  author:{'@type':'Person','@id':'https://rkdigitalmedia.in/#rohit-kumar',name:'Rohit Kumar',url:'https://rkdigitalmedia.in/about'},
   publisher:{'@type':'Organization',name:'R.K Digital Media',url:'https://rkdigitalmedia.in'}
 };
 

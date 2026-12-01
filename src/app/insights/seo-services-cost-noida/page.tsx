@@ -14,7 +14,7 @@ const articleSchema = {
   headline:'SEO Services Cost in Noida: What Affects Pricing and What to Expect',
   description:'A practical guide to SEO pricing in Noida and the work that should sit behind an SEO engagement.',
   url:'https://rkdigitalmedia.in/insights/seo-services-cost-noida',datePublished:'2026-10-07',dateModified:'2026-10-07',
-  author:{'@type':'Person',name:'Rohit Kumar'},
+  author:{'@type':'Person','@id':'https://rkdigitalmedia.in/#rohit-kumar',name:'Rohit Kumar',url:'https://rkdigitalmedia.in/about'},
   publisher:{'@type':'Organization',name:'R.K Digital Media',url:'https://rkdigitalmedia.in'}
 };
 

@@ -77,7 +77,9 @@ const blogSchema = {
     datePublished: post.date,
     author: {
       '@type': 'Person',
+      '@id': 'https://rkdigitalmedia.in/#rohit-kumar',
       name: 'Rohit Kumar',
+      url: 'https://rkdigitalmedia.in/about',
     },
     publisher: {
       '@type': 'Organization',
@@ -88,7 +90,7 @@ const blogSchema = {
 
 export default function InsightsPage() {
   return (
-    <>
+    <main id="insights-main">
 
       <script
         type="application/ld+json"
@@ -109,6 +111,7 @@ export default function InsightsPage() {
 
       <section className="py-20 md:py-32 bg-[var(--rkd-bg-secondary)] border-y border-[var(--rkd-border)]">
         <div className="max-w-[80rem] mx-auto px-4 md:px-6">
+          <h2 className="section-heading section-heading-h2 mb-8">Practical guides on SEO, Google Ads and local search</h2>
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
             {indexableBlogPosts.map((post, index) => (
               <Link
@@ -149,6 +152,6 @@ export default function InsightsPage() {
         </div>
       </section>
 
-    </>
+    </main>
   );
 }
