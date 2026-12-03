@@ -6,12 +6,13 @@ import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { ArrowUpRight, ChevronDown, Menu, X } from 'lucide-react';
 import { trackEvent } from '@/lib/analytics';
-import { services } from '@/lib/service-finder';
+import { enquiryHref, services } from '@/lib/service-finder';
 
 const pages = [['/case-studies', 'Case studies'], ['/about', 'About'], ['/insights', 'Insights'], ['/contact', 'Contact']];
 
 export default function Header() {
   const pathname = usePathname();
+  const contactHref = enquiryHref(pathname);
   const [open, setOpen] = useState(false);
   const [expanded, setExpanded] = useState(false);
   const header = useRef<HTMLElement>(null);
@@ -51,10 +52,10 @@ export default function Header() {
             {services.map(service => <Link key={service.slug} href={'/services/' + service.slug} onClick={close}>{service.name}</Link>)}
           </div>
         </div>
-        {pages.map(([href, label]) => <Link href={href} key={href} onClick={close} aria-current={pathname === href ? 'page' : undefined}>{label}</Link>)}
+        {pages.map(([href, label]) => <Link href={href === '/contact' ? contactHref : href} key={href} onClick={close} aria-current={pathname === href ? 'page' : undefined}>{label}</Link>)}
         <a className="nav-whatsapp" href="https://wa.me/919871530594" target="_blank" rel="noopener noreferrer" onClick={() => { trackEvent('whatsapp_click', { location: 'header' }); close(); }}>WhatsApp ↗</a>
       </nav>
-      <div className="header-actions"><Link className="studio-primary header-cta" href="/contact" onClick={close}>Get an audit <ArrowUpRight size={15} /></Link>
+      <div className="header-actions"><Link className="studio-primary header-cta" href={contactHref} onClick={close}>Get an audit <ArrowUpRight size={15} /></Link>
         <button ref={menuButton} type="button" className="studio-menu-button" onClick={() => {setOpen(!open); setExpanded(false);}} aria-expanded={open} aria-controls="site-navigation" aria-label={open ? 'Close menu' : 'Open menu'}>{open ? <X /> : <Menu />}</button>
       </div>
     </div>

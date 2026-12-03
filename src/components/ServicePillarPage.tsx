@@ -1,6 +1,8 @@
 'use client';
 
 import Link from 'next/link';
+import { usePathname } from 'next/navigation';
+import { enquiryHref } from '@/lib/service-finder';
 import { ArrowRight, ArrowUpRight, CheckCircle2 } from 'lucide-react';
 
 export type ServicePillarData = {
@@ -61,6 +63,7 @@ const defaultRelatedService = (label: string): ServicePillarData['relatedService
 };
 
 export function ServicePillarPage({ data }: { data: ServicePillarData }) {
+  const contactHref = enquiryHref(usePathname());
   return (
     <main id="top">
       <section className="studio-service-hero">
@@ -69,7 +72,7 @@ export function ServicePillarPage({ data }: { data: ServicePillarData }) {
           <div className="pillar-intro"><div>
             <p className="studio-kicker"><span /> {data.label}</p>
             <h1>{data.title}</h1><p className="studio-intro">{data.intro}</p>
-            <div className="studio-actions"><Link href="/contact" className="studio-primary">Discuss your project <ArrowUpRight /></Link><Link href="/case-studies" className="studio-text-link">See client work <ArrowRight /></Link></div>
+            <div className="studio-actions"><Link href={contactHref} className="studio-primary">Discuss your project <ArrowUpRight /></Link><Link href="/case-studies" className="studio-text-link">See client work <ArrowRight /></Link></div>
           </div>
           <aside className="scope-sheet"><h2>What’s included</h2>
             <ul>{data.included.map(item => <li key={item}><CheckCircle2 size={17} aria-hidden="true" />{item}</li>)}</ul>
@@ -324,7 +327,7 @@ export function ServicePillarPage({ data }: { data: ServicePillarData }) {
           <p className="text-[var(--rkd-fg-muted)] leading-relaxed mb-8">
             Share your current website, account or growth challenge. We’ll identify the relevant work, what should happen first and what can wait.
           </p>
-          <Link href="/contact" className="btn-primary">
+          <Link href={contactHref} className="btn-primary">
             Book a Strategy Call <ArrowRight className="w-5 h-5" />
           </Link>
         </div>

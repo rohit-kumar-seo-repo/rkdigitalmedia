@@ -1,3 +1,4 @@
+import { enquiryService } from '@/lib/service-finder';
 import { NextResponse } from 'next/server';
 
 function escapeHtml(value: string) {
@@ -22,6 +23,8 @@ export async function POST(req: Request) {
   const company = clean(fd.get('company'), 160);
   const service = clean(fd.get('service'), 120);
   const message = clean(fd.get('message'), 3000);
+  const source = clean(fd.get('enquiry_page'), 220);
+  const page = 'https://rkdigitalmedia.in' + (source === '/' || enquiryService(source) ? source : '/contact');
 
   if (!name || !email || !message) {
     return NextResponse.json({ error: 'Please complete the required fields.' }, { status: 400 });
@@ -37,12 +40,12 @@ export async function POST(req: Request) {
   }
 
   // Send to both the lead sheet/alerts webhook and the inbox; the enquiry counts as sent if either works.
-  const [savedToSheet, emailed] = await Promise.all([
-    forwardToWebhook({ name, email, phone, company, service, message, page: req.headers.get('referer') || '' }),
-    sendEmail({ name, email, phone, company, service, message }),
+  const deliveries = await Promise.allSettled([
+    forwardToWebhook({ name, email, phone, company, service, message, page }),
+    sendEmail({ name, email, phone, company, service, message, page }),
   ]);
 
-  if (!savedToSheet && !emailed) {
+  if (!deliveries.some(result => result.status === 'fulfilled' && result.value)) {
     return NextResponse.json({ error: 'Failed to send enquiry. Please use WhatsApp instead.' }, { status: 500 });
   }
 
@@ -74,7 +77,7 @@ async function forwardToWebhook(lead: Lead & { page: string }) {
   }
 }
 
-async function sendEmail({ name, email, phone, company, service, message }: Lead) {
+async function sendEmail({ name, email, phone, company, service, message, page }: Lead & { page: string }) {
   if (!process.env.RESEND_API_KEY) {
     console.error('RESEND_API_KEY not configured');
     return false;
@@ -88,6 +91,7 @@ async function sendEmail({ name, email, phone, company, service, message }: Lead
       <tr><td><b>Phone</b></td><td>${escapeHtml(phone)}</td></tr>
       <tr><td><b>Company</b></td><td>${escapeHtml(company)}</td></tr>
       <tr><td><b>Service</b></td><td>${escapeHtml(service)}</td></tr>
+      <tr><td><b>Enquiry page</b></td><td>${escapeHtml(page)}</td></tr>
       <tr><td><b>Message</b></td><td>${escapeHtml(message).replace(/\n/g, '<br />')}</td></tr>
     </table>
   `;
@@ -100,6 +104,7 @@ async function sendEmail({ name, email, phone, company, service, message }: Lead
       'Content-Type': 'application/json',
       'Authorization': `Bearer ${process.env.RESEND_API_KEY}`,
     },
+    signal: AbortSignal.timeout(10000),
     body: JSON.stringify({
       from,
       to: 'info@rkdigitalmedia.in',
@@ -110,7 +115,7 @@ async function sendEmail({ name, email, phone, company, service, message }: Lead
   });
 
   if (!res.ok) {
-    console.error('Resend error:', await res.text());
+    console.error('Contact email delivery failed with status', res.status);
     return false;
   }
   return true;

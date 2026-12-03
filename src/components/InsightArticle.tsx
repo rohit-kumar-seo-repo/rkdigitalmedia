@@ -1,10 +1,10 @@
-import Image from 'next/image';
+import { enquiryHref } from '@/lib/service-finder';
 import Link from 'next/link';
 import type { ReactNode } from 'react';
 import { ArrowLeft, ArrowRight, Clock } from 'lucide-react';
 
 export type ArticleSection={label:string;title:string;paragraphs?:string[];bullets?:string[];subsections?:{title:string;paragraphs?:string[];bullets?:string[]}[];callout?:{title:string;text:string};visual?:ReactNode};
-export type InsightArticleProps={category:string;location?:string;title:string;intro:string;readTime:string;updated:string;toc:string[];sections:ArticleSection[];ctaTitle?:string;ctaText?:string};
+export type InsightArticleProps={category:string;location?:string;title:string;intro:string;readTime:string;updated:string;toc:string[];sections:ArticleSection[];ctaTitle?:string;ctaText?:string;review?:{source:string;href:string;label:string}};
 
 type ContextualLinkRule={phrase:string;href:string};
 
@@ -135,16 +135,21 @@ function getRelatedResources(category:string,title:string){
   return [];
 }
 
-export default function InsightArticle({category,location,title,intro,readTime,updated,toc,sections,ctaTitle='Want help putting this into practice?',ctaText='R.K Digital Media works on practical search, paid advertising and digital growth systems. Start with a conversation about your actual goals—not a generic package.'}:InsightArticleProps){
+export default function InsightArticle({category,location,title,intro,readTime,updated,toc,sections,review,ctaTitle='Want help putting this into practice?',ctaText='R.K Digital Media works on practical search, paid advertising and digital growth systems. Start with a conversation about your actual goals—not a generic package.'}:InsightArticleProps){
 const usedLinks=new Set<string>();
 const serviceHref=getServiceHref(category,title);
 const relatedResources=getRelatedResources(category,title);
+const contactHref = review ? enquiryHref(review.source) : serviceHref.startsWith('http') ? serviceHref : '/contact';
 return <main id="insight-article">
   <section className="studio-service-hero"><div className="studio-wrap">
     <nav className="studio-crumb" aria-label="Breadcrumb"><Link href="/insights" className="inline-flex items-center gap-2"><ArrowLeft size={15} /> Insights</Link></nav>
     <div className="article-heading">
       <div><p className="studio-kicker"><span /> {category}{location && ' · ' + location}</p><h1>{title}</h1>
         <p className="studio-intro">{intro}</p>
+        {review && <div className="studio-actions">
+          <Link href={contactHref} className="studio-primary">Request a Google Ads review <ArrowRight size={16} /></Link>
+          <Link href={review.href} className="studio-text-link">{review.label} ↗</Link>
+        </div>}
         <div className="article-byline"><Link href="/about">By Rohit Kumar</Link><span><Clock size={14} /> {readTime} read</span><span>Updated {updated}</span></div>
       </div>
       <nav aria-labelledby="guide-index" className="scope-sheet contents-sheet"><h2 id="guide-index">Inside this guide</h2>
@@ -153,19 +158,4 @@ return <main id="insight-article">
     </div>
   </div></section>
   <section className="article-shell"><article className="article-body">
-{title === 'Google Ads for Lead Generation: A Practical Framework' && (
-  <figure className="mt-8 max-w-5xl overflow-hidden rounded-2xl border border-[var(--rkd-border)] bg-[var(--rkd-card)] shadow-2xl">
-    <Image
-      src="/images/google-ads-lead-generation-mockup.svg"
-      alt="Google Ads lead generation campaign mockup showing Search, Ad, Landing Page and Lead"
-      width="1600"
-      height="900"
-      loading="lazy"
-      className="block w-full h-auto"
-    />
-    <figcaption className="px-4 py-3 text-[10px] font-mono uppercase tracking-[0.12em] text-[var(--rkd-fg-subtle)] border-t border-[var(--rkd-border)]">
-      Campaign mockup · R.K Digital Media
-    </figcaption>
-  </figure>
-)}
-<div className="space-y-14 md:space-y-20">{sections.map((s,i)=><section id={`section-${i}`} key={s.title} className="scroll-mt-28"><p className="section-label mb-3">{String(i+1).padStart(2,'0')} — {s.label}</p><h2 className="font-montserrat font-extrabold text-[var(--rkd-fg)] mb-5 tracking-[-0.02em]" style={{fontSize:'clamp(1.75rem,3vw,2.5rem)',lineHeight:'1.15'}}>{s.title}</h2>{s.paragraphs?.map(p=><p key={p} className="mb-5 text-[15px] md:text-[16px] leading-8 text-[var(--rkd-fg-muted)]">{renderContextualParagraph(p,category,usedLinks,title)}</p>)}{s.bullets&&<ul className="mb-6 space-y-3 pl-5 list-disc marker:text-[var(--rkd-primary)] text-[15px] md:text-[16px] leading-7 text-[var(--rkd-fg-muted)]">{s.bullets.map(b=><li key={b}>{b}</li>)}</ul>}{s.subsections?.map(sub=><div key={sub.title} className="mb-8"><h3 className="font-montserrat font-bold text-[var(--rkd-fg)] mb-3" style={{fontSize:'clamp(1.15rem,2vw,1.4rem)',lineHeight:'1.25'}}>{sub.title}</h3>{sub.paragraphs?.map(p=><p key={p} className="mb-4 text-[15px] md:text-[16px] leading-8 text-[var(--rkd-fg-muted)]">{renderContextualParagraph(p,category,usedLinks,title)}</p>)}{sub.bullets&&<ul className="space-y-3 pl-5 list-disc marker:text-[var(--rkd-primary)] text-[15px] md:text-[16px] leading-7 text-[var(--rkd-fg-muted)]">{sub.bullets.map(b=><li key={b}>{b}</li>)}</ul>}</div>)}{s.visual&&<div className="my-8">{s.visual}</div>}{s.callout&&<div className="card-base p-6 my-7 border-l-2 border-l-[var(--rkd-primary)]"><p className="font-montserrat font-bold text-[var(--rkd-fg)] mb-2">{s.callout.title}</p><p className="text-[14px] leading-7 text-[var(--rkd-fg-muted)]">{s.callout.text}</p></div>}</section>)}{relatedResources.length>0&&<div className="mb-12"><p className="section-label mb-4">RELATED RESOURCES</p><div className="grid sm:grid-cols-2 gap-4">{relatedResources.map(([href,label])=><Link key={href} href={href} className="group card-base p-5"><span className="font-montserrat font-bold text-sm text-[var(--rkd-fg)] group-hover:text-[var(--rkd-primary)]">{label}</span></Link>)}</div></div>}<div className="relative overflow-hidden rounded-xl border border-[var(--rkd-border)] bg-[var(--rkd-card)] p-7 md:p-10"><div className="absolute top-0 right-0 h-40 w-40 rounded-full bg-[var(--primary)] opacity-[0.08] blur-3xl"/><p className="section-label mb-3">NEXT STEP</p><h2 className="font-montserrat font-extrabold text-[var(--rkd-fg)] mb-4" style={{fontSize:'clamp(1.6rem,3vw,2.25rem)'}}>{ctaTitle}</h2><p className="text-[14px] md:text-[15px] leading-7 text-[var(--rkd-fg-muted)] max-w-2xl">{ctaText}</p><Link href={serviceHref.startsWith('http') ? serviceHref : '/contact'} className="btn-primary inline-flex mt-6 group">{serviceHref.startsWith('http') ? 'Visit the specialist recovery site' : 'Discuss your requirements'} <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1"/></Link></div><div className="pt-2 flex flex-wrap items-center justify-between gap-4 border-t border-[var(--rkd-border)]"><Link href="/insights" className="btn-secondary text-sm"><ArrowLeft className="w-4 h-4"/> All Insights</Link><span className="text-[10px] font-mono uppercase tracking-[0.12em] text-[var(--rkd-fg-muted)]">R.K Digital Media · Insights</span></div></div></article></section></main>}
+<div className="space-y-14 md:space-y-20">{sections.map((s,i)=><section id={`section-${i}`} key={s.title} className="scroll-mt-28"><p className="section-label mb-3">{String(i+1).padStart(2,'0')} — {s.label}</p><h2 className="font-montserrat font-extrabold text-[var(--rkd-fg)] mb-5 tracking-[-0.02em]" style={{fontSize:'clamp(1.75rem,3vw,2.5rem)',lineHeight:'1.15'}}>{s.title}</h2>{s.paragraphs?.map(p=><p key={p} className="mb-5 text-[15px] md:text-[16px] leading-8 text-[var(--rkd-fg-muted)]">{renderContextualParagraph(p,category,usedLinks,title)}</p>)}{s.bullets&&<ul className="mb-6 space-y-3 pl-5 list-disc marker:text-[var(--rkd-primary)] text-[15px] md:text-[16px] leading-7 text-[var(--rkd-fg-muted)]">{s.bullets.map(b=><li key={b}>{b}</li>)}</ul>}{s.subsections?.map(sub=><div key={sub.title} className="mb-8"><h3 className="font-montserrat font-bold text-[var(--rkd-fg)] mb-3" style={{fontSize:'clamp(1.15rem,2vw,1.4rem)',lineHeight:'1.25'}}>{sub.title}</h3>{sub.paragraphs?.map(p=><p key={p} className="mb-4 text-[15px] md:text-[16px] leading-8 text-[var(--rkd-fg-muted)]">{renderContextualParagraph(p,category,usedLinks,title)}</p>)}{sub.bullets&&<ul className="space-y-3 pl-5 list-disc marker:text-[var(--rkd-primary)] text-[15px] md:text-[16px] leading-7 text-[var(--rkd-fg-muted)]">{sub.bullets.map(b=><li key={b}>{b}</li>)}</ul>}</div>)}{s.visual&&<div className="my-8">{s.visual}</div>}{s.callout&&<div className="card-base p-6 my-7 border-l-2 border-l-[var(--rkd-primary)]"><p className="font-montserrat font-bold text-[var(--rkd-fg)] mb-2">{s.callout.title}</p><p className="text-[14px] leading-7 text-[var(--rkd-fg-muted)]">{s.callout.text}</p></div>}</section>)}{relatedResources.length>0&&<div className="mb-12"><p className="section-label mb-4">RELATED RESOURCES</p><div className="grid sm:grid-cols-2 gap-4">{relatedResources.map(([href,label])=><Link key={href} href={href} className="group card-base p-5"><span className="font-montserrat font-bold text-sm text-[var(--rkd-fg)] group-hover:text-[var(--rkd-primary)]">{label}</span></Link>)}</div></div>}<div className="relative overflow-hidden rounded-xl border border-[var(--rkd-border)] bg-[var(--rkd-card)] p-7 md:p-10"><div className="absolute top-0 right-0 h-40 w-40 rounded-full bg-[var(--primary)] opacity-[0.08] blur-3xl"/><p className="section-label mb-3">NEXT STEP</p><h2 className="font-montserrat font-extrabold text-[var(--rkd-fg)] mb-4" style={{fontSize:'clamp(1.6rem,3vw,2.25rem)'}}>{ctaTitle}</h2><p className="text-[14px] md:text-[15px] leading-7 text-[var(--rkd-fg-muted)] max-w-2xl">{ctaText}</p><Link href={contactHref} className="btn-primary inline-flex mt-6 group">{review ? 'Request a Google Ads review' : serviceHref.startsWith('http') ? 'Visit the specialist recovery site' : 'Discuss your requirements'} <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1"/></Link></div><div className="pt-2 flex flex-wrap items-center justify-between gap-4 border-t border-[var(--rkd-border)]"><Link href="/insights" className="btn-secondary text-sm"><ArrowLeft className="w-4 h-4"/> All Insights</Link><span className="text-[10px] font-mono uppercase tracking-[0.12em] text-[var(--rkd-fg-muted)]">R.K Digital Media · Insights</span></div></div></article></section></main>}

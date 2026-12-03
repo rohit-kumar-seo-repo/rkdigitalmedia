@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { enquiryService } from '@/lib/service-finder';
 import Contact from '@/components/Contact';
 
 export const metadata: Metadata = {
@@ -20,6 +21,10 @@ export const metadata: Metadata = {
   },
 };
 
-export default function ContactPage() {
-  return <Contact />;
+export default async function ContactPage({ searchParams }: {
+  searchParams: Promise<{ from?: string | string[] }>;
+}) {
+  const { from } = await searchParams;
+  const source = typeof from === 'string' && enquiryService(from) ? from : '';
+  return <Contact key={source} source={source} />;
 }

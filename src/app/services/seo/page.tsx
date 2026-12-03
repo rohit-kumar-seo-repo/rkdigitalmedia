@@ -113,6 +113,10 @@ const data: ServicePillarData = {
   ],
   "faqs": [
     [
+      "How would you approach local SEO for a Ghaziabad business?",
+      "We start with the service and the areas you actually cover. For a shop in Ghaziabad, we review the product searches its pages answer, the business category and hours shown on Maps, and how a customer can call or visit. For a mobile service, we check whether the enquiry comes from a neighbourhood the team serves. Our local SEO portfolio includes a Ghaziabad example."
+    ],
+    [
       "How long does SEO take?",
       "Timelines vary by competition, site condition, authority, content quality and demand. A responsible plan identifies priorities rather than promising a fixed ranking date."
     ],

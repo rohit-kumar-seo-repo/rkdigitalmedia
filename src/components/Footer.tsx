@@ -2,6 +2,8 @@
 import Image from 'next/image';
 
 import Link from 'next/link';
+import { usePathname } from 'next/navigation';
+import { enquiryHref } from '@/lib/service-finder';
 import { MapPin, Phone, Mail, Facebook, Instagram, Twitter, Youtube, ArrowRight, ArrowUp } from 'lucide-react';
 import { cn } from '@/lib/utils';
 import { trackEvent } from '@/lib/analytics';
@@ -45,6 +47,7 @@ const socialLinks = [
 ];
 
 export function Footer() {
+  const contactHref = enquiryHref(usePathname());
   return (
     <footer className="relative bg-[var(--rkd-bg)] border-t border-[var(--rkd-border)] noise-overlay">
       <div className="max-w-[80rem] mx-auto px-4 md:px-6 lg:px-8 py-12 md:py-16">
@@ -102,7 +105,7 @@ export function Footer() {
                 {footerNav.Company.map((item) => (
                   <li key={item.href}>
                     <Link
-                      href={item.href}
+                      href={item.href === '/contact' ? contactHref : item.href}
                       className="text-body-sm text-[var(--rkd-fg-muted)] hover:text-[var(--rkd-primary)] transition-colors duration-300 font-outfit font-medium"
                     >
                       {item.label}

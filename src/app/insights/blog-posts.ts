@@ -40,8 +40,8 @@ const blogPosts = [
   // NEW ARTICLES ADDED
   {
     slug: 'google-ads-expert-delhi',
-    title: 'Google Ads Expert in Delhi: How to Evaluate a PPC Partner | R.K Digital Media',
-    excerpt: 'A practical guide to evaluating Google Ads management in Delhi, from campaign structure and tracking to landing pages and optimisation.',
+    title: 'Google Ads Expert in Delhi: How to Choose One | R.K Digital Media',
+    excerpt: 'Hiring a Google Ads expert in Delhi? Check the Search credential, see what an account review covers, and ask how Delhi NCR enquiries are qualified.',
     category: 'Google Ads',
     readTime: '10 min',
     date: '2025-01-17',
@@ -124,8 +124,8 @@ const blogPosts = [
 
   {
     slug: 'google-ads-for-lead-generation',
-    title: 'Google Ads for Lead Generation: A Practical Framework | R.K Digital Media',
-    excerpt: 'Learn how to structure Google Ads for lead generation with focused campaigns, conversion tracking, landing pages, bidding and lead-quality measurement.',
+    title: 'Google Ads for Lead Generation: How to Get Qualified Enquiries | R.K Digital Media',
+    excerpt: 'Learn how to check Google Ads lead quality, from search term to sales call. Includes a 10-enquiry checklist and a Greater Noida industrial supplier case study.',
     category: 'Google Ads',
     readTime: '12 min',
     date: '2026-10-07',

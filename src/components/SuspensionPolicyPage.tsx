@@ -1,8 +1,10 @@
 import Link from 'next/link';
+import { enquiryHref } from '@/lib/service-finder';
 import { ArrowRight, ArrowUpRight, CheckCircle2 } from 'lucide-react';
 import type { SuspensionPolicy } from '@/data/suspension-policies';
 
 export function SuspensionPolicyPage({ policy }: { policy: SuspensionPolicy }) {
+  const contactHref = enquiryHref('/services/google-ads-suspension-recovery/policies/' + policy.slug);
   return (
     <main id="top">
       <section className="relative overflow-hidden bg-[var(--rkd-bg)] grid-pattern">
@@ -14,7 +16,7 @@ export function SuspensionPolicyPage({ policy }: { policy: SuspensionPolicy }) {
             <p className="hero-subheadline max-w-3xl">{policy.intro}</p>
             <div className="flex flex-col sm:flex-row gap-4 mt-9">
               <a href="https://adssuspensionrecovery.com/" target="_blank" rel="noopener noreferrer" className="btn-primary group">Visit the specialist recovery site <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" /></a>
-              <Link href="/contact" className="btn-secondary">Request a Policy Review</Link>
+              <Link href={contactHref} className="btn-secondary">Request a Policy Review</Link>
               <a href={policy.googleUrl} target="_blank" rel="noopener noreferrer" className="btn-secondary">Read Google Policy <ArrowUpRight className="w-4 h-4" /></a>
             </div>
           </div>
@@ -82,7 +84,7 @@ export function SuspensionPolicyPage({ policy }: { policy: SuspensionPolicy }) {
 
       <section className="py-20 md:py-28 bg-[var(--rkd-bg)]"><div className="max-w-[80rem] mx-auto px-4 md:px-6"><p className="section-label mb-4">07. FAQ</p><div className="max-w-4xl">{policy.faqs.map(([q,a])=><details key={q} className="border-t border-[var(--rkd-border)] py-6"><summary className="cursor-pointer list-none font-semibold text-[var(--rkd-fg)]">{q}</summary><p className="mt-4 text-sm text-[var(--rkd-fg-muted)] leading-relaxed max-w-3xl">{a}</p></details>)}</div></div></section>
 
-      <section className="py-20 md:py-28 bg-[var(--rkd-bg-secondary)] border-y border-[var(--rkd-border)]"><div className="max-w-[80rem] mx-auto px-4 md:px-6 text-center"><p className="section-label mb-4">NEXT STEP</p><h2 className="section-heading section-heading-h2 max-w-4xl mx-auto mb-6">Need help with a <span className="text-red-italic">{policy.name}</span> suspension?</h2><p className="text-[var(--rkd-fg-muted)] max-w-2xl mx-auto leading-relaxed mb-8">Send the suspension notice and your website details. We can review the stated policy area, identify what needs attention and explain the appropriate next step. Google makes the final reinstatement decision.</p><div className="flex flex-col sm:flex-row justify-center gap-4"><Link href="/contact" className="btn-primary group">Request a Policy Review <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform"/></Link><Link href="/services/google-ads-suspension-recovery" className="btn-secondary">Main Recovery Service <ArrowUpRight className="w-4 h-4"/></Link></div></div></section>
+      <section className="py-20 md:py-28 bg-[var(--rkd-bg-secondary)] border-y border-[var(--rkd-border)]"><div className="max-w-[80rem] mx-auto px-4 md:px-6 text-center"><p className="section-label mb-4">NEXT STEP</p><h2 className="section-heading section-heading-h2 max-w-4xl mx-auto mb-6">Need help with a <span className="text-red-italic">{policy.name}</span> suspension?</h2><p className="text-[var(--rkd-fg-muted)] max-w-2xl mx-auto leading-relaxed mb-8">Send the suspension notice and your website details. We can review the stated policy area, identify what needs attention and explain the appropriate next step. Google makes the final reinstatement decision.</p><div className="flex flex-col sm:flex-row justify-center gap-4"><Link href={contactHref} className="btn-primary group">Request a Policy Review <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform"/></Link><Link href="/services/google-ads-suspension-recovery" className="btn-secondary">Main Recovery Service <ArrowUpRight className="w-4 h-4"/></Link></div></div></section>
     </main>
   );
 }

@@ -108,6 +108,10 @@ const data: ServicePillarData = {
   ],
   "faqs": [
     [
+      "Can I advertise in Noida and Delhi with different service areas?",
+      "Yes. A business that covers Greater Noida and selected Delhi neighbourhoods can use separate location targets when budgets, travel costs or sales teams differ. In the account review, we compare where enquiries came from with the areas your team can actually visit."
+    ],
+    [
       "What Google Ads campaigns do you manage?",
       "Depending on the business, we work with Search, Shopping, Performance Max and YouTube campaigns. The mix follows the offer, demand and conversion path."
     ],

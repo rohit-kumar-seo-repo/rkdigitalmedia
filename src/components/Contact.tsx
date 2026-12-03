@@ -4,16 +4,7 @@ import { useState } from 'react';
 import Link from 'next/link';
 import { ArrowRight, Check, MessageCircle } from 'lucide-react';
 import { trackEvent } from '@/lib/analytics';
-
-const services = [
-  'Google Ads Services',
-  'Website Development Services',
-  'Google Ads Suspension Recovery',
-  'SEO Services',
-  'Google Business Profile Management',
-  'AI Automation Services',
-  'Not sure — advise me',
-];
+import { enquiryService, neutralService, services } from '@/lib/service-finder';
 
 const reasons = [
   'Google Ads performance or account problems',
@@ -23,7 +14,8 @@ const reasons = [
   'Lead capture, CRM or workflow automation',
 ];
 
-export function Contact({ embedded = false }: { embedded?: boolean }) {
+export function Contact({ embedded = false, source = '' }: { embedded?: boolean; source?: string }) {
+  const selected = enquiryService(source);
   const Wrapper = embedded ? 'section' : 'main';
   const Heading = embedded ? 'h2' : 'h1';
   const [status, setStatus] = useState<'idle'|'sending'|'sent'|'error'>('idle');
@@ -31,6 +23,7 @@ export function Contact({ embedded = false }: { embedded?: boolean }) {
 
   async function handleSubmit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
+    if (status === 'sending') return;
     setStatus('sending');
     setErrorDetails('');
     const fd = new FormData(e.currentTarget);
@@ -44,6 +37,7 @@ export function Contact({ embedded = false }: { embedded?: boolean }) {
             form_name: 'contact_form',
             form_location: window.location.pathname === '/' ? 'homepage' : 'contact_page',
             lead_type: 'contact_form',
+            enquiry_page: selected ? source : window.location.pathname,
             service: String(fd.get('service') || ''),
           });
         }
@@ -113,6 +107,7 @@ export function Contact({ embedded = false }: { embedded?: boolean }) {
                 </div>
               ) : (
                 <form onSubmit={handleSubmit} className="space-y-6">
+                  <input type="hidden" name="enquiry_page" value={selected ? source : embedded ? '/' : '/contact'} />
                   <input type="text" name="hp" tabIndex={-1} autoComplete="off" aria-hidden="true" className="hidden" />
                   <div className="grid md:grid-cols-2 gap-4 md:gap-6">
                     <Field label="Full Name" name="name" placeholder="Your name" required />
@@ -124,7 +119,10 @@ export function Contact({ embedded = false }: { embedded?: boolean }) {
                   </div>
                   <div>
                     <label htmlFor="contact-service" className="block font-montserrat text-xs tracking-widest uppercase text-[var(--rkd-fg-muted)] mb-2">Service Interested In</label>
-                    <select id="contact-service" name="service" className="contact-field appearance-none cursor-pointer">{services.map(s=><option key={s} value={s}>{s}</option>)}</select>
+                    <select id="contact-service" name="service" defaultValue={selected?.contactLabel ?? neutralService} className="contact-field appearance-none cursor-pointer">
+                      <option value={neutralService}>{neutralService}</option>
+                      {services.map(service => <option key={service.slug} value={service.contactLabel}>{service.contactLabel}</option>)}
+                    </select>
                   </div>
                   <div>
                     <label htmlFor="contact-message" className="block font-montserrat text-xs tracking-widest uppercase text-[var(--rkd-fg-muted)] mb-2">What is happening?</label>
