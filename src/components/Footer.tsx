@@ -7,6 +7,7 @@ import { enquiryHref } from '@/lib/service-finder';
 import { MapPin, Phone, Mail, Facebook, Instagram, Twitter, Youtube, ArrowRight, ArrowUp } from 'lucide-react';
 import { cn } from '@/lib/utils';
 import { trackEvent } from '@/lib/analytics';
+import { GooglePartnerBadge, SEO_NOTICE } from '@/components/GooglePartnerBadge';
 
 const footerNav = {
   Services: [
@@ -77,6 +78,11 @@ export function Footer() {
                   <social.icon className="w-5 h-5" aria-hidden="true" />
                 </a>
               ))}
+            </div>
+            {/* Clear space of at least half the badge height around it (Google Partner badge guidelines). */}
+            <div className="mt-10">
+              <GooglePartnerBadge size={80} />
+              <p className="mt-10 max-w-xs text-body-sm text-[var(--rkd-fg-muted)]">{SEO_NOTICE}</p>
             </div>
           </div>
 

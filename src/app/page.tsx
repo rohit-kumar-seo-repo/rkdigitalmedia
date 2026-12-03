@@ -7,6 +7,7 @@ import Link from 'next/link';
 import { ArrowUpRight } from 'lucide-react';
 import { GoogleReviews } from '@/components/GoogleReviews';
 import Contact from '@/components/Contact';
+import { GooglePartnerBadge, SEO_NOTICE } from '@/components/GooglePartnerBadge';
 
 const title = 'Digital Marketing Agency in Noida | R.K Digital Media';
 const description = 'Google Ads, SEO, Google Business Profile, websites and automation for businesses in Noida, Greater Noida and Delhi NCR. Talk to R.K Digital Media.';
@@ -42,6 +43,10 @@ export default function HomePage() {
           <Image src="/images/founder-rohit-kumar.webp" alt="Rohit Kumar, founder of R.K Digital Media" width="320" height="320" loading="lazy" />
           <div><p className="studio-kicker"><span /> Meet the founder</p><h2>Work directly with Rohit Kumar.</h2>
             <p>Based in Greater Noida, Rohit works with businesses across Delhi NCR on search, advertising and the follow-up that happens after an enquiry.</p>
+            <div style={{ display: 'flex', alignItems: 'center', gap: 36, margin: '36px 0' }}>
+              <GooglePartnerBadge size={72} />
+              <p style={{ margin: 0 }}><strong>Google Partner.</strong> Rohit Kumar SEO, the company behind R.K Digital Media, has Google Partner status. {SEO_NOTICE}</p>
+            </div>
             <div className="studio-actions"><Link className="studio-text-link" href="/about">Meet Rohit <ArrowUpRight /></Link><Link className="studio-text-link" href="/process">How we work <ArrowUpRight /></Link></div>
           </div>
         </div>
