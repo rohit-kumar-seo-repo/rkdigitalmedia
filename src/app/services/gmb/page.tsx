@@ -15,12 +15,12 @@ export const metadata: Metadata = {
 };
 
 const data: ServicePillarData = {
-  heroImage: { src: '/images/service-gmb-photo.webp', alt: 'Local business owner checking their business listing on a phone' },
-  processImage: { src: '/images/map-pack-push.svg', alt: 'Illustration of local map visibility' },
+  preview: 'gmb',
+  overviewTitle: 'Help nearby customers choose your business.',
   "number": "05",
   "label": "GOOGLE BUSINESS PROFILE MANAGEMENT",
-  "title": "Google Business Profile Management in Noida for Stronger Local Visibility",
-  "intro": "Google Business Profile optimisation and ongoing management for businesses in Noida, Greater Noida, Ghaziabad, Delhi, Faridabad and Gurugram that depend on Google Maps, local discovery, calls, directions and enquiries.",
+  "title": "Google Business Profile management",
+  "intro": "Keep your business information accurate, present your services clearly and make it easier for nearby customers to contact you.",
   "intent": "Google Business Profile management is one part of local SEO, but an important one. A strong profile needs accurate information, appropriate categories, useful services, legitimate reviews and alignment with the website and real-world business.",
   "outcomes": [
     "A more complete and accurately positioned Business Profile.",

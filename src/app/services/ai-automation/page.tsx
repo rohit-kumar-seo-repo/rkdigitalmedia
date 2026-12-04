@@ -15,12 +15,12 @@ export const metadata: Metadata = {
 };
 
 const data: ServicePillarData = {
-  heroImage: { src: '/images/service-ai-automation-photo.webp', alt: 'Business team reviewing an automated lead workflow' },
-  processImage: { src: '/images/n8n-workflows.svg', alt: 'Illustration of a lead automation workflow' },
+  preview: 'ai-automation',
+  overviewTitle: 'Move enquiries through a reliable workflow.',
   "number": "06",
   "label": "AI AUTOMATION SERVICES",
-  "title": "AI Automation Services that remove repetitive lead-work",
-  "intro": "Practical automation for lead capture, qualification, routing, follow-up and internal workflows — designed around the systems your business already uses.",
+  "title": "AI automation for your business",
+  "intro": "Connect your website, CRM and team notifications with automation built around your actual follow-up process.",
   "intent": "Automation is useful when a repeatable process costs people time or causes leads to fall through the cracks. The starting point is the workflow, not the technology: map what happens today, decide what should be automated and keep human review where judgement matters.",
   "outcomes": [
     "Faster response to new enquiries and clearer lead ownership.",

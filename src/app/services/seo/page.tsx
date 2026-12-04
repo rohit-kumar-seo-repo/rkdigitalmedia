@@ -15,12 +15,12 @@ export const metadata: Metadata = {
 };
 
 const data: ServicePillarData = {
-  heroImage: { src: '/images/service-seo-photo.webp', alt: 'SEO specialist reviewing a search results and content plan' },
-  processImage: { src: '/images/technical-audit.svg', alt: 'Illustration of a technical SEO review' },
+  preview: 'seo',
+  overviewTitle: 'Build pages your customers can find and use.',
   "number": "04",
   "label": "SEO SERVICES",
-  "title": "SEO Company in Noida for Search Growth and Local Visibility",
-  "intro": "SEO services in Noida covering technical SEO, on-page optimisation, content strategy and local search work designed to earn visibility for searches that can matter to the business.",
+  "title": "SEO services in Noida",
+  "intro": "Technical SEO, useful service content and local search strategy for businesses across Noida, Greater Noida and Delhi NCR.",
   "intent": "SEO connects technical accessibility, search intent, useful content, internal linking, local relevance and authority. For businesses in Noida, Greater Noida, Ghaziabad, Delhi, Faridabad and Gurugram, the work also needs clear service and location architecture so important commercial pages can earn visibility without competing with one another. We start with what customers search for, which page should satisfy each intent and what is preventing that page from performing.",
   "outcomes": [
     "Cleaner technical foundations for crawling and indexing.",

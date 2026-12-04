@@ -15,12 +15,12 @@ export const metadata: Metadata = {
 };
 
 const data: ServicePillarData = {
-  heroImage: { src: '/images/service-web-development-photo.webp', alt: 'Designer reviewing responsive website layouts on a desktop and phone' },
-  processImage: { src: '/images/insight-web-development.svg', alt: 'Illustration of responsive website design' },
+  preview: 'web-development',
+  overviewTitle: 'Give your visitors a clear next step.',
   "number": "02",
   "label": "WEBSITE DEVELOPMENT SERVICES",
-  "title": "Website Development Company in Noida for Search, Trust and Conversion",
-  "intro": "Website development in Noida for businesses that need a credible, responsive website with clean architecture, technical SEO foundations and clear enquiry paths.",
+  "title": "Website development in Noida",
+  "intro": "Responsive business websites and landing pages that connect your offer, proof and enquiry journey on every screen.",
   "intent": "A business website is where search traffic, paid traffic, referrals and direct visitors decide whether to trust the company and take action. Our website development services in Noida connect design, information architecture, technical SEO, analytics and conversion paths so the site supports both acquisition and enquiries.",
   "outcomes": [
     "Clearer information architecture for visitors and search engines.",

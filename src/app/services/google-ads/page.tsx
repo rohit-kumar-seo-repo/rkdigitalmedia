@@ -15,12 +15,12 @@ export const metadata: Metadata = {
 };
 
 const data: ServicePillarData = {
-  heroImage: { src: '/images/service-google-ads-photo.webp', alt: 'Google Ads specialist reviewing paid search campaign performance' },
-  processImage: { src: '/images/google-ads-search.svg', alt: 'Illustration of a search campaign and enquiry path' },
+  preview: 'google-ads',
+  overviewTitle: 'Connect buying intent to a useful enquiry.',
   "number": "01",
   "label": "GOOGLE ADS SERVICES",
-  "title": "Google Ads Services in Noida for measurable customer acquisition",
-  "intro": "Google Ads management in Noida for Search, Shopping, Performance Max and YouTube campaigns, built around qualified demand, conversion tracking and disciplined optimisation — not simply higher click volume.",
+  "title": "Google Ads management in Noida",
+  "intro": "Reach people searching for your services with focused campaigns, relevant landing pages and reliable conversion tracking.",
   "intent": "Google Ads services work best when account structure, search intent, offer, landing page and conversion tracking are treated as one system. We manage the paid-search journey from keyword and query selection through landing-page alignment and conversion measurement for businesses in Noida, Greater Noida, Ghaziabad, Delhi, Faridabad and Gurugram.",
   "outcomes": [
     "Clearer separation between high-intent and exploratory traffic.",

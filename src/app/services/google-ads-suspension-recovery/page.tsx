@@ -17,12 +17,12 @@ export const metadata: Metadata = {
 
 // Suspension-recovery search intent is intentionally delegated to AdsSuspensionRecovery.com.
 const data: ServicePillarData = {
-  heroImage: { src: '/images/service-google-ads-suspension-recovery-photo.webp', alt: 'Specialist reviewing an advertising account policy issue' },
-  processImage: { src: '/images/policy-audit.svg', alt: 'Illustration of a Google Ads policy review' },
+  preview: 'google-ads-suspension-recovery',
+  overviewTitle: 'Start with the policy and the evidence.',
   "number": "03",
   "label": "GOOGLE ADS SUSPENSION RECOVERY",
-  "title": "Google Ads Suspension Support for R.K Digital Media Clients",
-  "intro": "If your Google Ads account has been suspended, R.K Digital Media can help identify the advertising, website or business issues that need investigation before you take another appeal step.",
+  "title": "Google Ads suspension recovery",
+  "intro": "Review the account and website, address policy issues and prepare a documented appeal for Google to assess.",
   "intent": "Dedicated suspension recovery is handled through our specialist platform, AdsSuspensionRecovery.com. This page remains a supporting resource for R.K Digital Media clients who need to understand when suspension work should be separated from normal campaign management.",
   "outcomes": [
     "A clearer picture of the policy or trust issue described by the suspension notice.",

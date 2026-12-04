@@ -172,12 +172,6 @@
 #contact, #related-services-heading, [id^="step-"] { scroll-margin-top:80px; }
 @media (max-width:720px) { .faq-layout {grid-template-columns:1fr;} }
 
-.service-hero-visual { position: relative; margin-top: clamp(2.5rem, 5vw, 5rem); overflow: hidden; border: 1px solid #66564d; border-radius: .65rem; background: #28231f; }
-.service-hero-visual img { display: block; width: 100%; height: clamp(280px, 42vw, 570px); object-fit: cover; object-position: 68% center; }
-.service-hero-visual figcaption { position: absolute; right: 1rem; bottom: 1rem; padding: .3rem .55rem; color: #eee7e0; background: rgba(22,22,21,.75); border-radius: .25rem; font: 500 .7rem/1.2 Montserrat,sans-serif; }
-.service-process-visual { margin-top: clamp(2rem, 4vw, 4rem); overflow: hidden; border: 1px solid var(--rkd-border); border-radius: .65rem; background: var(--rkd-card); }
-.service-process-visual img { display: block; width: 100%; height: auto; max-height: 550px; object-fit: contain; }
-@media (max-width: 768px) { .service-hero-visual img { height: 310px; } }
 
 .partner-trust { display: flex; align-items: center; gap: 36px; margin: 36px 0; }
 @media (max-width: 640px) { .partner-trust { display: grid; justify-items: start; } .partner-trust p { padding-right: 3rem; } }

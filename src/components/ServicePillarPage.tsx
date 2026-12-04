@@ -1,7 +1,7 @@
 'use client';
 
 import Link from 'next/link';
-import Image from 'next/image';
+import ServiceMockup, { type ServiceMockupKind } from '@/components/ServiceMockup';
 import { usePathname } from 'next/navigation';
 import { enquiryHref } from '@/lib/service-finder';
 import { ArrowRight, ArrowUpRight, CheckCircle2 } from 'lucide-react';
@@ -12,8 +12,8 @@ export type ServicePillarData = {
   title: string;
   intro: string;
   intent: string;
-  heroImage: { src: string; alt: string };
-  processImage: { src: string; alt: string };
+  preview: ServiceMockupKind;
+  overviewTitle: string;
   outcomes: string[];
   capabilities: [string, string][];
   process: [string, string][];
@@ -68,7 +68,7 @@ const defaultRelatedService = (label: string): ServicePillarData['relatedService
 export function ServicePillarPage({ data }: { data: ServicePillarData }) {
   const contactHref = enquiryHref(usePathname());
   return (
-    <main id="top">
+    <main id="top" className="service-page">
       <section className="studio-service-hero">
         <div className="studio-wrap">
           <nav aria-label="Breadcrumb" className="studio-crumb"><Link href="/">Home</Link> / <Link href="/services">Services</Link></nav>
@@ -77,43 +77,29 @@ export function ServicePillarPage({ data }: { data: ServicePillarData }) {
             <h1>{data.title}</h1><p className="studio-intro">{data.intro}</p>
             <div className="studio-actions"><Link href={contactHref} className="studio-primary">Discuss your project <ArrowUpRight /></Link><Link href="/case-studies" className="studio-text-link">See client work <ArrowRight /></Link></div>
           </div>
-          <aside className="scope-sheet"><h2>What’s included</h2>
-            <ul>{data.included.map(item => <li key={item}><CheckCircle2 size={17} aria-hidden="true" />{item}</li>)}</ul>
-          </aside></div>
-          <figure className="service-hero-visual">
-            <Image src={data.heroImage.src} alt={data.heroImage.alt} width={1400} height={788} priority sizes="(max-width: 768px) 100vw, 1280px" />
-            <figcaption>Illustrative image</figcaption>
-          </figure>
+          <ServiceMockup kind={data.preview} /></div>
         </div>
       </section>
 
-      <section className="py-20 md:py-28 bg-[var(--rkd-bg)]">
+      <section className="service-overview py-20 md:py-28 bg-[var(--rkd-bg)]" id="overview">
         <div className="max-w-[80rem] mx-auto px-4 md:px-6">
-          <p className="section-label mb-4">01. OVERVIEW</p>
-          <div className="grid lg:grid-cols-[0.8fr_1.2fr] gap-12 lg:gap-20">
-            <h2 className="section-heading section-heading-h2">
-              Built around the <span className="text-red-italic">actual job.</span>
-            </h2>
-            <div>
+          <div className="service-overview-grid">
+            <div><h2 className="section-heading section-heading-h2 mb-6">{data.overviewTitle}</h2>
               <p className="text-body-lg text-[var(--rkd-fg-muted)] leading-relaxed">{data.intent}</p>
-              <p className="text-[var(--rkd-fg-muted)] leading-relaxed mt-5">
-                The engagement starts by understanding the current system, identifying the highest-impact constraint and then implementing work that can be measured. The objective is not to add activity for its own sake.
-              </p>
             </div>
+            <aside className="scope-sheet"><h3>What’s included</h3>
+              <ul>{data.included.map(item => <li key={item}><CheckCircle2 size={17} aria-hidden="true" />{item}</li>)}</ul>
+            </aside>
           </div>
-          <figure className="service-process-visual">
-            <Image src={data.processImage.src} alt={data.processImage.alt} width={1200} height={650} loading="lazy" sizes="(max-width: 768px) 100vw, 1280px" />
-          </figure>
         </div>
       </section>
 
       <section className="py-20 md:py-28 bg-[var(--rkd-bg-secondary)] border-y border-[var(--rkd-border)]">
         <div className="max-w-[80rem] mx-auto px-4 md:px-6">
-          <p className="section-label mb-4">02. CAPABILITIES</p>
           <h2 className="section-heading section-heading-h2 max-w-4xl mb-12">
             What the service <span className="text-red-italic">covers.</span>
           </h2>
-          <div className="grid md:grid-cols-2 gap-px bg-[var(--rkd-border)]">
+          <div className="service-capabilities grid md:grid-cols-2 gap-px bg-[var(--rkd-border)]">
             {data.capabilities.map((item, index) => (
               <article key={item[0]} className="bg-[var(--rkd-bg-secondary)] p-7 md:p-9">
                 <span className="font-mono text-xs text-[var(--rkd-primary)]">0{index + 1}</span>
@@ -127,11 +113,10 @@ export function ServicePillarPage({ data }: { data: ServicePillarData }) {
 
       <section className="py-20 md:py-28 bg-[var(--rkd-bg)]">
         <div className="max-w-[80rem] mx-auto px-4 md:px-6">
-          <p className="section-label mb-4">03. OUTCOMES</p>
           <h2 className="section-heading section-heading-h2 max-w-4xl mb-12">
             What this work is designed to <span className="text-red-italic">improve.</span>
           </h2>
-          <div className="grid md:grid-cols-2 gap-5">
+          <div className="service-outcomes grid md:grid-cols-2 gap-5">
             {data.outcomes.map((item) => (
               <div key={item} className="card-base p-6 md:p-8 flex gap-4">
                 <CheckCircle2 className="w-5 h-5 shrink-0 text-[var(--rkd-primary)] mt-1" />
@@ -142,11 +127,10 @@ export function ServicePillarPage({ data }: { data: ServicePillarData }) {
         </div>
       </section>
 
-      <section className="py-20 md:py-28 bg-[var(--rkd-bg-secondary)] border-y border-[var(--rkd-border)]">
+      <section className="service-process py-20 md:py-28 bg-[var(--rkd-bg-secondary)] border-y border-[var(--rkd-border)]">
         <div className="max-w-[80rem] mx-auto px-4 md:px-6">
-          <p className="section-label mb-4">04. HOW IT WORKS</p>
           <h2 className="section-heading section-heading-h2 max-w-4xl mb-12">
-            A practical process from <span className="text-red-italic">audit to optimisation.</span>
+            How the <span className="text-red-italic">work moves forward.</span>
           </h2>
           <div className="grid md:grid-cols-4 gap-px bg-[var(--rkd-border)]">
             {data.process.map((item, index) => (
@@ -162,7 +146,6 @@ export function ServicePillarPage({ data }: { data: ServicePillarData }) {
 
       <section className="py-20 md:py-28 bg-[var(--rkd-bg)]">
         <div className="max-w-[80rem] mx-auto px-4 md:px-6">
-          <p className="section-label mb-4">05. USE CASES</p>
           <h2 className="section-heading section-heading-h2 max-w-4xl mb-12">
             Where this service <span className="text-red-italic">fits.</span>
           </h2>
@@ -217,7 +200,7 @@ export function ServicePillarPage({ data }: { data: ServicePillarData }) {
       {data.policyHub && (
         <section className="py-20 md:py-28 bg-[var(--rkd-bg-secondary)] border-y border-[var(--rkd-border)]">
           <div className="max-w-[80rem] mx-auto px-4 md:px-6">
-            <p className="section-label mb-4">{data.caseStudy ? '07' : '06'}. POLICY REFERENCE</p>
+            <p className="section-label mb-4">POLICY REFERENCE</p>
             <div className="max-w-4xl mb-12">
               <h2 className="section-heading section-heading-h2 mb-5">
                 {data.policyHub.title}
@@ -293,7 +276,7 @@ export function ServicePillarPage({ data }: { data: ServicePillarData }) {
       {data.caseStudy && (
         <section className="py-20 md:py-28 bg-[var(--rkd-bg)]">
           <div className="max-w-[80rem] mx-auto px-4 md:px-6">
-            <p className="section-label mb-4">08. DOCUMENTED WORK</p>
+            <p className="section-label mb-4">DOCUMENTED WORK</p>
             <div className="grid lg:grid-cols-[1fr_auto] gap-10 items-end">
               <div>
                 <p className="text-xs uppercase tracking-wider text-[var(--rkd-primary)] mb-4">{data.caseStudy.eyebrow}</p>
@@ -310,7 +293,7 @@ export function ServicePillarPage({ data }: { data: ServicePillarData }) {
 
       <section className="py-20 md:py-28 bg-[var(--rkd-bg-secondary)] border-y border-[var(--rkd-border)]">
         <div className="max-w-4xl mx-auto px-4 md:px-6">
-          <p className="section-label mb-4">{data.caseStudy ? '09' : '08'}. FAQ</p>
+          <p className="section-label mb-4">FAQ</p>
           <h2 className="section-heading section-heading-h2 mb-12">
             Common questions about <span className="text-red-italic">{data.label.toLowerCase()}.</span>
           </h2>
@@ -338,7 +321,7 @@ export function ServicePillarPage({ data }: { data: ServicePillarData }) {
             Share your current website, account or growth challenge. We’ll identify the relevant work, what should happen first and what can wait.
           </p>
           <Link href={contactHref} className="btn-primary">
-            Book a Strategy Call <ArrowRight className="w-5 h-5" />
+            Discuss your project <ArrowRight className="w-5 h-5" />
           </Link>
         </div>
       </section>
