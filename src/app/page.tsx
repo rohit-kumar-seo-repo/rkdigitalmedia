@@ -40,10 +40,10 @@ export default function HomePage() {
       <CaseStudies />
       <section id="about" className="studio-paper studio-section">
         <div className="studio-wrap founder-panel">
-          <Image src="/images/founder-rohit-kumar.webp" alt="Rohit Kumar, founder of R.K Digital Media" width="320" height="320" loading="lazy" />
+          <Image src="/images/founder-rohit-kumar-clean.webp" alt="Rohit Kumar, founder of R.K Digital Media" width="320" height="320" loading="lazy" />
           <div><p className="studio-kicker"><span /> Meet the founder</p><h2>Work directly with Rohit Kumar.</h2>
             <p>Based in Greater Noida, Rohit works with businesses across Delhi NCR on search, advertising and the follow-up that happens after an enquiry.</p>
-            <div style={{ display: 'flex', alignItems: 'center', gap: 36, margin: '36px 0' }}>
+            <div className="partner-trust">
               <GooglePartnerBadge size={72} />
               <p style={{ margin: 0 }}><strong>Google Partner.</strong> Rohit Kumar SEO, the company behind R.K Digital Media, has Google Partner status. {SEO_NOTICE}</p>
             </div>

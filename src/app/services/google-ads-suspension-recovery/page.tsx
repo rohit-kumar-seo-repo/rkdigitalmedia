@@ -17,6 +17,8 @@ export const metadata: Metadata = {
 
 // Suspension-recovery search intent is intentionally delegated to AdsSuspensionRecovery.com.
 const data: ServicePillarData = {
+  heroImage: { src: '/images/service-google-ads-suspension-recovery-photo.webp', alt: 'Specialist reviewing an advertising account policy issue' },
+  processImage: { src: '/images/policy-audit.svg', alt: 'Illustration of a Google Ads policy review' },
   "number": "03",
   "label": "GOOGLE ADS SUSPENSION RECOVERY",
   "title": "Google Ads Suspension Support for R.K Digital Media Clients",

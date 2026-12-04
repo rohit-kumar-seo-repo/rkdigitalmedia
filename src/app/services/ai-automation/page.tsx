@@ -15,6 +15,8 @@ export const metadata: Metadata = {
 };
 
 const data: ServicePillarData = {
+  heroImage: { src: '/images/service-ai-automation-photo.webp', alt: 'Business team reviewing an automated lead workflow' },
+  processImage: { src: '/images/n8n-workflows.svg', alt: 'Illustration of a lead automation workflow' },
   "number": "06",
   "label": "AI AUTOMATION SERVICES",
   "title": "AI Automation Services that remove repetitive lead-work",

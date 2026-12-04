@@ -1,6 +1,7 @@
 'use client';
 
 import Link from 'next/link';
+import Image from 'next/image';
 import { usePathname } from 'next/navigation';
 import { enquiryHref } from '@/lib/service-finder';
 import { ArrowRight, ArrowUpRight, CheckCircle2 } from 'lucide-react';
@@ -11,6 +12,8 @@ export type ServicePillarData = {
   title: string;
   intro: string;
   intent: string;
+  heroImage: { src: string; alt: string };
+  processImage: { src: string; alt: string };
   outcomes: string[];
   capabilities: [string, string][];
   process: [string, string][];
@@ -77,6 +80,10 @@ export function ServicePillarPage({ data }: { data: ServicePillarData }) {
           <aside className="scope-sheet"><h2>What’s included</h2>
             <ul>{data.included.map(item => <li key={item}><CheckCircle2 size={17} aria-hidden="true" />{item}</li>)}</ul>
           </aside></div>
+          <figure className="service-hero-visual">
+            <Image src={data.heroImage.src} alt={data.heroImage.alt} width={1400} height={788} priority sizes="(max-width: 768px) 100vw, 1280px" />
+            <figcaption>Illustrative image</figcaption>
+          </figure>
         </div>
       </section>
 
@@ -94,6 +101,9 @@ export function ServicePillarPage({ data }: { data: ServicePillarData }) {
               </p>
             </div>
           </div>
+          <figure className="service-process-visual">
+            <Image src={data.processImage.src} alt={data.processImage.alt} width={1200} height={650} loading="lazy" sizes="(max-width: 768px) 100vw, 1280px" />
+          </figure>
         </div>
       </section>
 

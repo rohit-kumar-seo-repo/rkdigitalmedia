@@ -15,6 +15,8 @@ export const metadata: Metadata = {
 };
 
 const data: ServicePillarData = {
+  heroImage: { src: '/images/service-web-development-photo.webp', alt: 'Designer reviewing responsive website layouts on a desktop and phone' },
+  processImage: { src: '/images/insight-web-development.svg', alt: 'Illustration of responsive website design' },
   "number": "02",
   "label": "WEBSITE DEVELOPMENT SERVICES",
   "title": "Website Development Company in Noida for Search, Trust and Conversion",

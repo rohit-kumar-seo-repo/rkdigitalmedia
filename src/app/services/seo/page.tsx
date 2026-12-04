@@ -15,6 +15,8 @@ export const metadata: Metadata = {
 };
 
 const data: ServicePillarData = {
+  heroImage: { src: '/images/service-seo-photo.webp', alt: 'SEO specialist reviewing a search results and content plan' },
+  processImage: { src: '/images/technical-audit.svg', alt: 'Illustration of a technical SEO review' },
   "number": "04",
   "label": "SEO SERVICES",
   "title": "SEO Company in Noida for Search Growth and Local Visibility",

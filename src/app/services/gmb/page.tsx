@@ -15,6 +15,8 @@ export const metadata: Metadata = {
 };
 
 const data: ServicePillarData = {
+  heroImage: { src: '/images/service-gmb-photo.webp', alt: 'Local business owner checking their business listing on a phone' },
+  processImage: { src: '/images/map-pack-push.svg', alt: 'Illustration of local map visibility' },
   "number": "05",
   "label": "GOOGLE BUSINESS PROFILE MANAGEMENT",
   "title": "Google Business Profile Management in Noida for Stronger Local Visibility",

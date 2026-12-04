@@ -15,6 +15,8 @@ export const metadata: Metadata = {
 };
 
 const data: ServicePillarData = {
+  heroImage: { src: '/images/service-google-ads-photo.webp', alt: 'Google Ads specialist reviewing paid search campaign performance' },
+  processImage: { src: '/images/google-ads-search.svg', alt: 'Illustration of a search campaign and enquiry path' },
   "number": "01",
   "label": "GOOGLE ADS SERVICES",
   "title": "Google Ads Services in Noida for measurable customer acquisition",
