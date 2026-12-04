@@ -1,6 +1,8 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   images: {
+    // Vercel currently returns 404 for /_next/image; serve the site assets directly.
+    unoptimized: true,
     remotePatterns: [
       {
         protocol: 'https',
