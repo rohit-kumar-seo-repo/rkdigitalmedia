@@ -89,6 +89,7 @@ const localBusinessSchema = {
   url: 'https://rkdigitalmedia.in',
   telephone: '+91-98715-30594',
   email: 'info@rkdigitalmedia.in',
+  hasMap: 'https://maps.google.com/maps?cid=11654861478856386251',
   address: {
     '@type': 'PostalAddress',
     streetAddress: '5th Ave, Gaur City 1, Sector 4, Greater Noida, Ghaziabad',
@@ -100,9 +101,9 @@ const localBusinessSchema = {
   openingHoursSpecification: [
     {
       '@type': 'OpeningHoursSpecification',
-      dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'],
-      opens: '09:00',
-      closes: '18:00',
+      dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'],
+      opens: '10:00',
+      closes: '20:00',
     },
   ],
   currenciesAccepted: 'INR',
