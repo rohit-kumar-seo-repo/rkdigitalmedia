@@ -1,17 +1,19 @@
 import Image from 'next/image';
 import Link from 'next/link';
-import { ArrowDownRight, ArrowUpRight, MapPin } from 'lucide-react';
+import { ArrowUpRight, MapPin, Phone } from 'lucide-react';
+import { trackEvent } from '@/lib/analytics';
 
 export default function Hero() {
   return (
     <section className="studio-hero" aria-labelledby="home-title">
       <div className="studio-wrap hero-grid">
         <div className="hero-copy">
-          <h1 id="home-title"><span className="studio-kicker"><span /> Digital marketing agency in Noida</span><span className="hero-display">Get found.<br /><em>Get chosen.</em></span></h1>
-          <p className="studio-intro">We help Delhi NCR businesses reach people looking for their services and turn that interest into enquiries through Google Ads, SEO and smarter follow-up.</p>
+          <p className="studio-kicker"><span /> Digital marketing agency in Noida & Greater Noida</p>
+          <h1 id="home-title"><span className="hero-display">Google Ads, SEO &<br /><em>websites that work.</em></span></h1>
+          <p className="studio-intro">We help service businesses in Noida, Gaur City and Greater Noida turn local searches into meaningful enquiries. Get practical Google Ads management, technical and local SEO, and websites built around clear calls and contact forms.</p>
           <div className="studio-actions">
             <Link href="/contact" className="studio-primary">Discuss your project <ArrowUpRight /></Link>
-            <Link href="/case-studies" className="studio-text-link">Explore client work <ArrowDownRight /></Link>
+            <a href="tel:+919871530594" className="studio-text-link" onClick={() => trackEvent("phone_click", { location: "homepage_hero" })}><Phone size={17} /> Call +91 98715 30594</a>
           </div>
         </div>
         <div className="hero-object" aria-hidden="true">
