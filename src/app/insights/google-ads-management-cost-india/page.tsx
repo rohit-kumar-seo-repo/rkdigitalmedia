@@ -13,7 +13,7 @@ const articleSchema = {
   '@context':'https://schema.org','@type':'Article',
   headline:'Google Ads Management Cost in India: What You Actually Pay For',
   description:'A practical guide to Google Ads management cost, fees, ad spend and PPC agency responsibilities in India.',
-  url:'https://rkdigitalmedia.in/insights/google-ads-management-cost-india',datePublished:'2026-10-07',dateModified:'2026-11-19',
+  url:'https://rkdigitalmedia.in/insights/google-ads-management-cost-india',datePublished:'2026-10-07',dateModified:'2026-12-19',
   author:{'@type':'Person','@id':'https://rkdigitalmedia.in/#rohit-kumar',name:'Rohit Kumar',url:'https://rkdigitalmedia.in/about'},
   publisher:{'@type':'Organization',name:'R.K Digital Media',url:'https://rkdigitalmedia.in'}
 };
@@ -23,9 +23,9 @@ export default function PostPage(){
     category="GOOGLE ADS"
     title="Google Ads Management Cost in India: What You Actually Pay For"
     intro="The cost of Google Ads has two separate parts: the money paid to Google for clicks or other advertising delivery, and the fee paid for managing the account. Understanding both helps you compare PPC proposals on scope and business value rather than a headline price."
-    readTime="12 min"
-    updated="November 19, 2026"
-    toc={["Ad spend vs management fee","What clicks cost in Delhi NCR","What a management fee covers","What changes the cost","How to compare proposals","When low-cost management becomes expensive","Next step","FAQs"]}
+    readTime="14 min"
+    updated="December 19, 2026"
+    toc={["Ad spend vs management fee","What clicks cost in Delhi NCR","What a management fee covers","What changes the cost","How to compare proposals","A lead economics worksheet","When low-cost management becomes expensive","Next step","FAQs"]}
     sections={[
       {label:"THE BASICS",title:"Ad spend and management fee are different costs",paragraphs:[
         "Your advertising budget is paid to Google. A management fee is paid to the person or agency doing the planning, setup, tracking, optimisation and reporting. A proposal should make this distinction explicit.",
@@ -73,6 +73,19 @@ export default function PostPage(){
         "What does the monthly report actually contain?",
         "What happens when the account needs restructuring rather than routine optimisation?"
       ]},
+      {label:"WORKED EXAMPLE",title:"A lead economics worksheet you can use before agreeing to a fee",paragraphs:[
+        "The figures in this example are hypothetical, not a campaign case study, a typical industry benchmark or a performance forecast. Replace them with your own confirmed numbers before making a budget decision.",
+        "Imagine you can afford to acquire one new customer for ₹6,000, based on the gross profit the customer is expected to generate. If one in five qualified enquiries becomes a customer, the maximum affordable cost per qualified enquiry is ₹1,200 (₹6,000 × 20%).",
+        "If only 60% of incoming enquiries are genuinely qualified, your maximum cost per raw enquiry is ₹720 (₹1,200 × 60%). If the landing page converts 5% of visits into enquiries, the maximum affordable average cost per click is ₹36 (₹720 × 5%).",
+        "Now consider the agency fee. With ₹30,000 in monthly ad spend and a separate ₹7,500 management fee, the combined monthly outlay is ₹37,500 before any additional production or tracking charges. At a hypothetical ₹30 average CPC, 1,000 clicks and a 5% enquiry rate, that is 50 raw enquiries. Total outlay divided by enquiries would be ₹750 per raw enquiry, or ₹1,250 per qualified enquiry if 60% qualify.",
+        "The example is deliberately simplified: attribution, repeat sales, delayed conversions, taxes, and fulfilment costs may change the answer. Use your own lead records and closed-sale data before increasing spend."
+      ],bullets:[
+        "Maximum customer acquisition cost = expected contribution margin per customer × acceptable acquisition share (or your independently set cap).",
+        "Maximum qualified lead cost = maximum customer acquisition cost × qualified-lead-to-customer conversion rate.",
+        "Maximum raw enquiry cost = maximum qualified lead cost × proportion of enquiries that qualify.",
+        "Maximum average click cost = maximum raw enquiry cost × landing-page enquiry conversion rate.",
+        "Actual combined lead cost = (advertising spend + management fee + other directly attributable costs) ÷ raw enquiries."
+      ]},
       {label:"DECISION",title:"When a low management fee becomes expensive",paragraphs:["A very low fee can be reasonable for a simple, mature account with limited scope. It becomes a problem when the account needs strategic work but the provider mainly performs surface-level checks.", "Look for evidence of decision-making: changes to targeting, search-term quality, conversion quality, budget allocation, landing-page alignment and business-level outcomes. Activity alone is not proof of good management."]},
       {label:"NEXT",title:"Use the service page to evaluate the actual scope",paragraphs:["If you are comparing Google Ads providers in Noida or elsewhere in India, review what the service includes before comparing the fee. The right question is whether the management process is capable of improving qualified enquiries, sales or another clearly defined business outcome."]},
       {label:"FAQ",title:"Frequently Asked Questions",subsections:[
@@ -85,5 +98,13 @@ export default function PostPage(){
     ]}
     ctaTitle="Want a second opinion on your Google Ads costs?"
     ctaText="Send us your monthly spend, the searches you target and what an enquiry is worth to you. We'll tell you what we would check first in the account and whether the numbers add up."
-  /></>;
+  />
+    <aside className="bg-[var(--rkd-bg-secondary)] border-t border-[var(--rkd-border)] py-10">
+      <div className="max-w-3xl mx-auto px-4 md:px-6 text-sm text-[var(--rkd-fg-muted)] leading-relaxed">
+        <h2 className="font-montserrat font-semibold text-lg text-[var(--rkd-fg)] mb-3">Data sources and limitations</h2>
+        <p>The keyword ranges earlier in this guide are a dated November 19, 2026 Keyword Planner snapshot supplied for this article, not live prices or guaranteed bids. Google explains that historical search-volume metrics and bid-range estimates depend on the selected location, date range and other settings. Actual advertising outcomes depend on your campaigns and market conditions.</p>
+        <p className="mt-3">For the definitions and limitations, see <a className="underline underline-offset-4" href="https://support.google.com/google-ads/answer/3022575" target="_blank" rel="noopener noreferrer">Google Ads Help: About Keyword Planner forecasts</a>. The worksheet above is illustrative and not a report of client results.</p>
+      </div>
+    </aside>
+  </>;
 }
