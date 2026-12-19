@@ -2,7 +2,7 @@
 
 import { useState } from 'react';
 import Link from 'next/link';
-import { ArrowRight, Check, MessageCircle } from 'lucide-react';
+import { ArrowRight, Check, MessageCircle, Phone } from 'lucide-react';
 import { trackEvent } from '@/lib/analytics';
 import { enquiryService, neutralService, services } from '@/lib/service-finder';
 
@@ -95,7 +95,7 @@ export function Contact({ embedded = false, source = '' }: { embedded?: boolean;
               <p className="section-label mb-4">Start a project</p>
               <h2 className="section-heading section-heading-h2 mb-6">Tell us about <span className="text-red-italic">your project.</span></h2>
               <p className="text-[var(--rkd-fg-muted)] leading-relaxed max-w-md">Tell us where your business operates, which customers you want to reach and what you’ve tried so far.</p>
-              <div className="mt-8 p-5 border border-[var(--rkd-border)] bg-[var(--rkd-card)]"><p className="font-mono text-[9px] uppercase tracking-widest text-[var(--rkd-fg-muted)] mb-2">DIRECT WHATSAPP</p><a href="https://wa.me/919871530594" target="_blank" rel="noopener noreferrer" className="font-montserrat font-bold text-[var(--rkd-fg)] hover:text-[var(--rkd-primary)] transition-colors" onClick={() => trackEvent('whatsapp_click', { location: 'contact_page' })}>+91 98715 30594</a></div>
+              <div className="mt-8 p-5 border border-[var(--rkd-border)] bg-[var(--rkd-card)]"><p className="font-mono text-[9px] uppercase tracking-widest text-[var(--rkd-fg-muted)] mb-2">DIRECT CALL</p><a href="tel:+919871530594" className="font-montserrat font-bold text-[var(--rkd-fg)] hover:text-[var(--rkd-primary)] transition-colors inline-flex items-center gap-2" onClick={() => trackEvent("phone_click", { location: "contact_form" })}><Phone size={17} /> +91 98715 30594</a><p className="font-mono text-[9px] uppercase tracking-widest text-[var(--rkd-fg-muted)] mt-5 mb-2">WHATSAPP</p><a href="https://wa.me/919871530594" target="_blank" rel="noopener noreferrer" className="font-montserrat font-bold text-[var(--rkd-fg)] hover:text-[var(--rkd-primary)] transition-colors" onClick={() => trackEvent('whatsapp_click', { location: 'contact_page' })}>+91 98715 30594</a></div>
             </div>
 
             <div className="border border-[var(--rkd-border)] bg-[var(--rkd-card)] p-5 md:p-10">
