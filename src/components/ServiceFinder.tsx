@@ -10,7 +10,7 @@ export default function ServiceFinder() {
   const [submitted, setSubmitted] = useState('');
   const result = submitted ? matchService(submitted) : undefined;
   return <div className="studio-finder">
-    <div><p className="studio-kicker"><Sparkles size={15} /> Service finder</p><h3><label htmlFor="service-question">Where are you getting stuck?</label></h3><p>Describe the issue in English. The match runs privately in your browser.</p></div>
+    <div><p className="studio-kicker"><Sparkles size={15} /> Service finder</p><h2><label htmlFor="service-question">Where are you getting stuck?</label></h2><p>Describe the issue in English. The match runs privately in your browser.</p></div>
     <div><form onSubmit={event => {event.preventDefault(); setSubmitted(text.trim());}}>
       <input id="service-question" type="text" maxLength={250} required value={text} onChange={event => {setText(event.target.value); setSubmitted('');}} placeholder="e.g. My business is missing from Google Maps" />
       <button type="submit" className="studio-primary" disabled={!text.trim()}>Find a service <ArrowUpRight size={16} /></button>
