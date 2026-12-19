@@ -161,7 +161,7 @@ export function Footer() {
             <address className="not-italic text-body-sm text-[var(--rkd-fg-muted)] space-y-4">
               <div className="flex items-start gap-3">
                 <MapPin className="w-4 h-4 mt-1 text-[var(--rkd-primary)] flex-shrink-0" aria-hidden="true" />
-                <span className="min-w-0">5th Ave, Gaur City 1, Sector 4, Greater Noida, Ghaziabad, Uttar Pradesh 201016</span>
+                <span className="min-w-0">5th Ave, Gaur City 1, Sector 4, Greater Noida, Ghaziabad, Uttar Pradesh 201016<br /><a href="https://maps.google.com/maps?cid=11654861478856386251" target="_blank" rel="noopener noreferrer" className="underline underline-offset-4 hover:text-[var(--rkd-primary)]">View our Google Business Profile on Maps</a><br /><span className="block mt-2">Hours listed on Google: Daily, 10:00 AM–8:00 PM</span></span>
               </div>
               <div className="flex items-center gap-3">
                 <Phone className="w-4 h-4 text-[var(--rkd-primary)] flex-shrink-0" aria-hidden="true" />
