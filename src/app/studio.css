@@ -53,7 +53,7 @@
 .service-icons { justify-content: space-between; margin-bottom: 1.35rem; }
 .service-icons svg:first-child { color: #a22d24; width: 1.55rem; }
 .service-icons svg:last-child { width: 1rem; color: #6b6258; }
-.studio-service h3, .studio-finder h3 { font: 700 clamp(1.18rem,1.75vw,1.55rem)/1.15 Montserrat, sans-serif; letter-spacing: -.04em; }
+.studio-service h3, .studio-finder h2 { font: 700 clamp(1.18rem,1.75vw,1.55rem)/1.15 Montserrat, sans-serif; letter-spacing: -.04em; }
 .studio-service p, .studio-finder p:not(.studio-kicker) { margin-top: .65rem; line-height: 1.52; color: #544e47; }
 .studio-finder { display: grid; grid-template-columns: .8fr 1fr; align-items: center; gap: 2rem; padding: clamp(1.4rem,3vw,2.4rem); margin-top: 2.4rem; border: 1px solid #bbb3a7; border-radius: .8rem; background: #fbf9f4; }
 .studio-finder .studio-kicker { color: #9c3226; }
