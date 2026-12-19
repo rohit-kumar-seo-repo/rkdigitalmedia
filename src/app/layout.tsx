@@ -1,5 +1,6 @@
 import { googleCredentials } from '@/data/google-credentials';
 import type { Metadata, Viewport } from 'next';
+import Script from 'next/script';
 import { Montserrat, Outfit } from 'next/font/google';
 import { SiteHeaderChrome, SiteFooterChrome } from '@/components/SiteChrome';
 import GoogleAnalytics from '@/components/GoogleAnalytics';
@@ -241,6 +242,13 @@ export default function RootLayout({
       </head>
       <body className="bg-[var(--rkd-bg)] text-[var(--rkd-fg)] font-outfit antialiased">
         <GoogleAnalytics />
+        <Script id="microsoft-clarity" strategy="afterInteractive">{`
+          (function(c,l,a,r,i,t,y){
+            c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+            t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+            y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+          })(window, document, "clarity", "script", "zvejydx8i2");
+        `}</Script>
         <SiteHeaderChrome />
         <div id="main-content" tabIndex={-1}>{children}</div>
         <SiteFooterChrome />
