@@ -9,8 +9,8 @@ export default function Hero() {
     <section className="studio-hero" aria-labelledby="home-title">
       <div className="studio-wrap hero-grid">
         <div className="hero-copy">
-          <p className="studio-kicker"><span /> Digital marketing agency in Noida & Greater Noida</p>
-          <h1 id="home-title"><span className="hero-display">Google Ads, SEO &<br /><em>websites that work.</em></span></h1>
+          <p className="studio-kicker"><span /> Google Ads, SEO & website development · Noida</p>
+          <h1 id="home-title"><span className="hero-display">Get found.<br /><em>Get the call.</em></span></h1>
           <p className="studio-intro">We help service businesses in Noida, Gaur City and Greater Noida turn local searches into meaningful enquiries. Get practical Google Ads management, technical and local SEO, and websites built around clear calls and contact forms.</p>
           <div className="studio-actions">
             <Link href="/contact" className="studio-primary">Discuss your project <ArrowUpRight /></Link>
