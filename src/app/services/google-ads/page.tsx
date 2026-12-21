@@ -132,6 +132,13 @@ const data: ServicePillarData = {
   ],
   "relatedResources": [
     {
+      "eyebrow": "2026 CONVERSION CHANGES",
+      "title": "Google Ads Offline Conversions: 2026 Data Manager Changes",
+      "text": "What changed in June 2026, and how to measure sales-qualified leads instead of counting every form submission.",
+      "href": "/insights/google-ads-offline-conversions-2026",
+      "label": "Read the 2026 tracking guide"
+    },
+    {
       "eyebrow": "GOOGLE ADS GUIDE",
       "title": "Google Ads Campaign Types",
       "text": "Understand how Search, Shopping, Performance Max and other campaign types fit different acquisition goals.",
