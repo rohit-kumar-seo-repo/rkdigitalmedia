@@ -128,6 +128,13 @@ const data: ServicePillarData = {
   ],
   "relatedResources": [
     {
+      "eyebrow": "NEW GOOGLE REPORTING",
+      "title": "Connect Google Business Profile to GA4",
+      "text": "Google's Business Profile integration adds Maps interactions to GA4 reports. Learn the linking steps, six-month limits and what call clicks actually measure.",
+      "href": "/insights/google-business-profile-ga4-integration",
+      "label": "Read the GA4 integration guide"
+    },
+    {
       "eyebrow": "SEO PRICING",
       "title": "SEO Services Cost in Noida",
       "text": "What drives SEO pricing for Noida businesses and what a monthly retainer should actually cover.",
