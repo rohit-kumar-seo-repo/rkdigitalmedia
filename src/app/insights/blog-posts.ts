@@ -2,6 +2,25 @@ import type { Metadata } from 'next';
 
 const blogPosts = [
   {
+    slug: 'google-business-profile-ga4-integration',
+    title: 'Connect Google Business Profile to GA4: What You Can Actually Measure',
+    excerpt: 'Google now documents Business Profile reporting inside GA4. A field guide to connecting accounts, interpreting six-month limits and measuring local calls, visits and qualified enquiries.',
+    category: 'Local SEO',
+    readTime: '9 min',
+    date: '2026-12-21',
+    keywords: ['Google Business Profile GA4 integration', 'Google Business Profile Google Analytics', 'Google Maps lead tracking', 'Google Business Profile website clicks'],
+  },
+  {
+    slug: 'google-ads-offline-conversions-2026',
+    title: 'Google Ads Offline Conversions in 2026: Track Qualified Leads, Not Form Counts',
+    excerpt: 'What changed with enhanced conversions and offline imports in 2026, the Data Manager migration, and a practical system for measuring sales-qualified enquiries.',
+    category: 'Google Ads',
+    readTime: '11 min',
+    date: '2026-12-21',
+    keywords: ['Google Ads offline conversions 2026', 'enhanced conversions for leads', 'Google Ads Data Manager', 'Google Ads qualified lead tracking'],
+  },
+
+  {
     slug: 'google-ads-suspension-recovery-complete-guide',
     title: 'Google Ads Suspension Recovery: A Practical Account Review & Appeal Guide',
     excerpt: 'A practical guide to diagnosing suspension reasons, reviewing account and website risks, correcting genuine issues and preparing a factual appeal.',
