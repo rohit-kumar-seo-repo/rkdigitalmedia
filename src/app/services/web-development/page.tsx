@@ -19,8 +19,10 @@ const data: ServicePillarData = {
   overviewTitle: 'Give your visitors a clear next step.',
   "number": "02",
   "label": "WEBSITE DEVELOPMENT SERVICES",
-  "title": "Website development in Noida",
-  "intro": "Responsive business websites and landing pages that connect your offer, proof and enquiry journey on every screen.",
+  "title": "Website development company in Noida",
+  "intro": "R.K Digital Media designs and develops business websites, service pages and campaign landing pages with usable mobile layouts, search foundations and a clear path to enquiry.",
+  "ctaLabel": "Request a website project assessment",
+  "ctaExplanation": "Tell us whether this is a new website or redesign, your must-have pages, existing domain and your preferred launch requirements. We'll discuss scope and ownership before suggesting technology or pricing.",
   "intent": "A business website is where search traffic, paid traffic, referrals and direct visitors decide whether to trust the company and take action. Our website development services in Noida connect design, information architecture, technical SEO, analytics and conversion paths so the site supports both acquisition and enquiries.",
   "outcomes": [
     "Clearer information architecture for visitors and search engines.",
@@ -122,11 +124,30 @@ const data: ServicePillarData = {
       "Service and page copy can be planned as part of the project. Larger SEO content programs can be scoped separately."
     ],
     [
+      "Who owns my website, domain and hosting after launch?",
+      "Ownership and access should be agreed before development begins. We recommend keeping domain registration, hosting or deployment accounts and important analytics properties under your business's control, with suitable agency access for delivery and support."
+    ],
+    [
+      "Will you redirect old URLs during a redesign?",
+      "We first inventory important existing URLs, Search Console pages and links. Where a URL must change, we plan relevant permanent redirects and verify them after launch. We avoid unnecessary URL changes that could disrupt useful organic visibility."
+    ],
+    [
+      "How do you test whether a new website can generate leads?",
+      "We review mobile page usability, important forms, call links, delivery to the correct inbox or CRM, consent and conversion-event behavior. A tracking event should not be confused with a confirmed customer enquiry."
+    ],
+    [
       "Can the website connect to ads and analytics?",
       "Yes. Relevant analytics, conversion events and campaign landing pages can be incorporated into the build."
     ]
   ],
   "relatedResources": [
+    {
+      "eyebrow": "WEBSITE PLANNING GUIDE",
+      "title": "How to Choose a Website Development Company in Noida",
+      "text": "A practical decision checklist covering ownership, technology, launch testing, SEO, measurement and maintenance responsibilities.",
+      "href": "/insights/how-to-choose-website-development-company-noida",
+      "label": "Read the checklist"
+    },
     {
       "eyebrow": "SEARCH FOUNDATION",
       "title": "SEO Services in Noida",
