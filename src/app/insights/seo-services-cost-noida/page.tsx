@@ -13,7 +13,7 @@ const articleSchema = {
   '@context':'https://schema.org','@type':'Article',
   headline:'SEO Services Cost in Noida: What Affects Pricing and What to Expect',
   description:'A practical guide to SEO pricing in Noida and the work that should sit behind an SEO engagement.',
-  url:'https://rkdigitalmedia.in/insights/seo-services-cost-noida',datePublished:'2026-10-07',dateModified:'2026-10-07',
+  url:'https://rkdigitalmedia.in/insights/seo-services-cost-noida',datePublished:'2026-10-07',dateModified:'2026-12-22',
   author:{'@type':'Person','@id':'https://rkdigitalmedia.in/#rohit-kumar',name:'Rohit Kumar',url:'https://rkdigitalmedia.in/about'},
   publisher:{'@type':'Organization',name:'R.K Digital Media',url:'https://rkdigitalmedia.in'}
 };
@@ -24,8 +24,8 @@ export default function PostPage(){
     title="SEO Services Cost in Noida: What Affects Pricing and What to Expect"
     intro="SEO pricing in Noida varies because businesses do not start from the same technical condition, competitive market or search opportunity. The useful comparison is scope, quality and measurement—not a package name or a promise of a fixed ranking."
     readTime="12 min"
-    updated="October 7, 2026"
-    toc={["Why SEO pricing varies","What an SEO engagement can include","Local SEO and Google Business Profile","What competition changes","How to compare SEO proposals","Red flags in cheap SEO","FAQs"]}
+    updated="December 22, 2026"
+    toc={["Why SEO pricing varies","What an SEO engagement can include","Local SEO and Google Business Profile","What competition changes","How to compare SEO proposals","A practical SEO scope worksheet","Red flags in cheap SEO","FAQs"]}
     sections={[
       {label:"CONTEXT",title:"Why SEO pricing varies",paragraphs:[
         "An established website with clean technical foundations and existing authority needs a different programme from a new site targeting competitive commercial searches. Location also matters: a local business competing in Noida may need a different strategy from a national ecommerce brand.",
@@ -58,7 +58,25 @@ export default function PostPage(){
         "What reporting connects search visibility to enquiries or revenue?",
         "What work is excluded and would be billed separately?"
       ]},
+      {label:"BUYER WORKSHEET",title:"A practical SEO scope worksheet before comparing quotes",paragraphs:[
+        "Use a simple 90-day work plan to compare proposals on deliverables and evidence. The example below is a planning exercise, not an agency price list or a forecast of how quickly Google will rank a page.",
+        "Month one: identify the five highest-value service or product pages, check their current indexing and search visibility, confirm contact-form delivery and choose one business conversion to measure. Save the starting figures so later reports have a baseline.",
+        "Month two: implement the technical fixes that actually affect these pages, improve their usefulness, align titles and internal links with real search intent, and document the changes. If local customers matter, verify business information and the Google Business Profile connection.",
+        "Month three: review Search Console search queries and landing-page performance, see which enquiries were qualified, and decide whether the next constraint is content, technical quality, credibility, local relevance or conversion. Do not count published posts or backlinks as revenue.",
+        "Ask each provider to give an owner, target page, acceptance test and review date for every major deliverable. A proposal saying '20 keywords + 10 articles + 50 links' without explaining how that work serves your customers is not comparable to a proposal with actual page-level priorities."
+      ],subsections:[
+        {title:"Three questions that protect your budget",paragraphs:[
+          "Which existing page should earn the next qualified enquiry, and what prevents it today? A provider should be able to show its URL, relevant search queries and an evidence-based recommendation.",
+          "Who controls the website, Search Console, Business Profile and reporting access? The client should retain appropriate ownership and be able to inspect the work.",
+          "What will change if a target page is not indexed after the first month? The answer should involve examining Google’s reported state, crawlability, quality and internal links, not paying for repeated guaranteed-indexing requests."
+        ]}
+      ],callout:{title:"What Google actually guarantees",text:"A submitted sitemap and a crawl request are discovery signals, not an indexing or ranking guarantee. Review the official Google Search Central crawling and indexing FAQ and assess each important URL rather than relying on a package promise."}},
       {label:"QUALITY",title:"Why the cheapest SEO package can be expensive",paragraphs:["Low pricing is not automatically bad, and a higher fee is not automatically better. The problem is paying for repetitive activity that does not address the constraints holding the website back.", "Be cautious of guaranteed rankings, large quantities of generic content, automated link promises, unclear deliverables and reports that show activity without explaining business impact."]},
+      {label:"REFERENCE",title:"Official Google documentation for evaluating SEO work",paragraphs:[
+        "Google’s SEO Starter Guide explains why discoverable links, descriptive titles and useful content matter. Google's crawling and indexing FAQ explains why a sitemap is not a promise that every page will appear in Search. Those sources are more reliable than a seller guaranteeing a number-one ranking.",
+        "Google Search Central SEO Starter Guide: https://developers.google.com/search/docs/fundamentals/seo-starter-guide",
+        "Google Search Central crawling and indexing FAQ: https://developers.google.com/search/help/crawling-index-faq"
+      ]},
       {label:"NEXT",title:"Start with the SEO problem, not the package",paragraphs:["A better buying process begins with an audit and a clear priority list. If the main opportunity is local search in Noida, the strategy should reflect that. If technical issues are suppressing important pages, those should be prioritised before simply publishing more content."]},
       {label:"FAQ",title:"Frequently Asked Questions",subsections:[
         {title:"What is the average SEO cost in Noida?",paragraphs:["There is no single useful average because SEO scope varies significantly by business, competition, website condition and target market. Ask for a scope-based proposal rather than choosing from an arbitrary package number."]},
