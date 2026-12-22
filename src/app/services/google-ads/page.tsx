@@ -19,8 +19,10 @@ const data: ServicePillarData = {
   overviewTitle: 'Connect buying intent to a useful enquiry.',
   "number": "01",
   "label": "GOOGLE ADS SERVICES",
-  "title": "Google Ads management in Noida",
-  "intro": "Reach people searching for your services with focused campaigns, relevant landing pages and reliable conversion tracking.",
+  "title": "Google Ads management agency in Noida",
+  "intro": "R.K Digital Media manages Google Ads campaigns for companies that need qualified enquiries, clearer reporting and more accountable advertising decisions.",
+  "ctaLabel": "Request a Google Ads account review",
+  "ctaExplanation": "Have an existing account? Share your website, target services and the main performance problem. We'll explain the review scope before requesting any account access or proposing paid management.",
   "intent": "Google Ads services work best when account structure, search intent, offer, landing page and conversion tracking are treated as one system. We manage the paid-search journey from keyword and query selection through landing-page alignment and conversion measurement for businesses in Noida, Greater Noida, Ghaziabad, Delhi, Faridabad and Gurugram.",
   "outcomes": [
     "Clearer separation between high-intent and exploratory traffic.",
@@ -124,6 +126,18 @@ const data: ServicePillarData = {
     [
       "Can you audit an existing Google Ads account?",
       "Yes. An audit can review campaign structure, search terms, conversion actions, budgets, ads, assets, landing pages and the relationship between spend and business outcomes."
+    ],
+    [
+      "Will R.K Digital Media manage campaigns in an account my company owns?",
+      "Yes. Your company should retain ownership of its Google Ads account, billing and conversion data. Management access can be granted through an appropriate manager-account connection and revoked when required."
+    ],
+    [
+      "How are Google Ads management fees and advertising budgets handled?",
+      "The amount paid to Google for advertising is separate from the management fee. Scope, setup work, reporting, campaign types and any landing-page development should be specified in a proposal before work begins."
+    ],
+    [
+      "Can you measure qualified leads instead of just form submissions?",
+      "Where your CRM and consented tracking setup allow it, we can distinguish enquiries from sales-qualified leads. We first check whether the existing forms, calls and offline conversion imports are reliable. A phone-button click alone does not prove a completed call."
     ],
     [
       "Do you also work on landing pages?",
