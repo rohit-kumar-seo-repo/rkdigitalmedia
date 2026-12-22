@@ -21,6 +21,7 @@ export async function POST(req: Request) {
   const email = clean(fd.get('email'), 180);
   const phone = clean(fd.get('phone'), 60);
   const company = clean(fd.get('company'), 160);
+  const website = clean(fd.get('website'), 200);
   const service = clean(fd.get('service'), 120);
   const message = clean(fd.get('message'), 3000);
   const source = clean(fd.get('enquiry_page'), 220);
@@ -41,8 +42,8 @@ export async function POST(req: Request) {
 
   // Send to both the lead sheet/alerts webhook and the inbox; the enquiry counts as sent if either works.
   const deliveries = await Promise.allSettled([
-    forwardToWebhook({ name, email, phone, company, service, message, page }),
-    sendEmail({ name, email, phone, company, service, message, page }),
+    forwardToWebhook({ name, email, phone, company, website, service, message, page }),
+    sendEmail({ name, email, phone, company, website, service, message, page }),
   ]);
 
   // Log channel outcomes without storing visitor details in application logs.
@@ -63,7 +64,7 @@ export async function POST(req: Request) {
   return NextResponse.json({ success: true });
 }
 
-type Lead = { name: string; email: string; phone: string; company: string; service: string; message: string };
+type Lead = { name: string; email: string; phone: string; company: string; website: string; service: string; message: string };
 
 async function forwardToWebhook(lead: Lead & { page: string }) {
   const url = process.env.CONTACT_WEBHOOK_URL;
@@ -88,7 +89,7 @@ async function forwardToWebhook(lead: Lead & { page: string }) {
   }
 }
 
-async function sendEmail({ name, email, phone, company, service, message, page }: Lead & { page: string }) {
+async function sendEmail({ name, email, phone, company, website, service, message, page }: Lead & { page: string }) {
   if (!process.env.RESEND_API_KEY) {
     console.error('RESEND_API_KEY not configured');
     return false;
@@ -101,6 +102,7 @@ async function sendEmail({ name, email, phone, company, service, message, page }
       <tr><td><b>Email</b></td><td>${escapeHtml(email)}</td></tr>
       <tr><td><b>Phone</b></td><td>${escapeHtml(phone)}</td></tr>
       <tr><td><b>Company</b></td><td>${escapeHtml(company)}</td></tr>
+      <tr><td><b>Website</b></td><td>${escapeHtml(website)}</td></tr>
       <tr><td><b>Service</b></td><td>${escapeHtml(service)}</td></tr>
       <tr><td><b>Enquiry page</b></td><td>${escapeHtml(page)}</td></tr>
       <tr><td><b>Message</b></td><td>${escapeHtml(message).replace(/\n/g, '<br />')}</td></tr>
