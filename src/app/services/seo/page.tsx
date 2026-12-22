@@ -20,6 +20,8 @@ const data: ServicePillarData = {
   "number": "04",
   "label": "SEO SERVICES",
   "title": "SEO services in Noida",
+  "ctaLabel": "Request an SEO visibility review",
+  "ctaExplanation": "Share your website, service area and the types of enquiries you want. We can start by reviewing relevant Google Search Console queries, indexing and your highest-value service pages.",
   "intro": "Technical SEO, useful service content and local search strategy for businesses across Noida, Greater Noida and Delhi NCR.",
   "intent": "SEO connects technical accessibility, search intent, useful content, internal linking, local relevance and authority. For businesses in Noida, Greater Noida, Ghaziabad, Delhi, Faridabad and Gurugram, the work also needs clear service and location architecture so important commercial pages can earn visibility without competing with one another. We start with what customers search for, which page should satisfy each intent and what is preventing that page from performing.",
   "outcomes": [
