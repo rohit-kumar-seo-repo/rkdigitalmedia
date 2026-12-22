@@ -25,7 +25,7 @@ export default function PostPage(){
     intro="SEO pricing in Noida varies because businesses do not start from the same technical condition, competitive market or search opportunity. The useful comparison is scope, quality and measurement—not a package name or a promise of a fixed ranking."
     readTime="12 min"
     updated="December 22, 2026"
-    toc={["Why SEO pricing varies","What an SEO engagement can include","Local SEO and Google Business Profile","What competition changes","How to compare SEO proposals","A practical SEO scope worksheet","Red flags in cheap SEO","FAQs"]}
+    toc={["Why SEO pricing varies","What an SEO engagement can include","Local SEO and Google Business Profile","What competition changes","How to compare SEO proposals","A practical SEO scope worksheet","Red flags in cheap SEO","Google sources","Next step","FAQs"]}
     sections={[
       {label:"CONTEXT",title:"Why SEO pricing varies",paragraphs:[
         "An established website with clean technical foundations and existing authority needs a different programme from a new site targeting competitive commercial searches. Location also matters: a local business competing in Noida may need a different strategy from a national ecommerce brand.",
