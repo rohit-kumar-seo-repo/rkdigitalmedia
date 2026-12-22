@@ -118,6 +118,9 @@ export function Contact({ embedded = false, source = '' }: { embedded?: boolean;
                     <Field label="Company / Business" name="company" placeholder="Your business" />
                   </div>
                   <div>
+                    <Field label="Website (Optional)" name="website" placeholder="yourcompany.com" />
+                  </div>
+                  <div>
                     <label htmlFor="contact-service" className="block font-montserrat text-xs tracking-widest uppercase text-[var(--rkd-fg-muted)] mb-2">Service Interested In</label>
                     <select id="contact-service" name="service" defaultValue={selected?.contactLabel ?? neutralService} className="contact-field appearance-none cursor-pointer">
                       <option value={neutralService}>{neutralService}</option>
