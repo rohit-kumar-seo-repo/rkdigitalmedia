@@ -13,6 +13,8 @@ export type ServicePillarData = {
   title: string;
   intro: string;
   intent: string;
+  ctaLabel?: string;
+  ctaExplanation?: string;
   preview: ServiceMockupKind;
   overviewTitle: string;
   outcomes: string[];
@@ -76,7 +78,8 @@ export function ServicePillarPage({ data }: { data: ServicePillarData }) {
           <div className="pillar-intro"><div>
             <p className="studio-kicker"><span /> {data.label}</p>
             <h1>{data.title}</h1><p className="studio-intro">{data.intro}</p>
-            <div className="studio-actions"><Link href={contactHref} className="studio-primary">Discuss your project <ArrowUpRight /></Link><a href="tel:+919871530594" className="studio-text-link" onClick={() => trackEvent("phone_click", { location: "service_hero", service: data.label })}><Phone size={17} /> Call +91 98715 30594</a></div>
+            <div className="studio-actions"><Link href={contactHref} className="studio-primary">{data.ctaLabel ?? "Discuss your project"} <ArrowUpRight /></Link><a href="tel:+919871530594" className="studio-text-link" onClick={() => trackEvent("phone_click", { location: "service_hero", service: data.label })}><Phone size={17} /> Call +91 98715 30594</a></div>
+            {data.ctaExplanation && <p className="mt-4 max-w-2xl text-sm leading-6 text-[#e3ddd7]">{data.ctaExplanation}</p>}
             <p className="mt-5 text-sm text-[#c9c4bf]">Based in Gaur City 1, Greater Noida. Serving Noida, Greater Noida West and nearby Delhi NCR businesses. No guaranteed rankings or lead volumes.</p>
           </div>
           <ServiceMockup kind={data.preview} /></div>
@@ -323,7 +326,7 @@ export function ServicePillarPage({ data }: { data: ServicePillarData }) {
             Share your current website, account or growth challenge. We’ll identify the relevant work, what should happen first and what can wait.
           </p>
           <div className="flex flex-wrap gap-4 items-center justify-center">
-            <Link href={contactHref} className="btn-primary">Discuss your project <ArrowRight className="w-5 h-5" /></Link>
+            <Link href={contactHref} className="btn-primary">{data.ctaLabel ?? "Discuss your project"} <ArrowRight className="w-5 h-5" /></Link>
             <a href="tel:+919871530594" className="btn-secondary inline-flex items-center gap-2" onClick={() => trackEvent("phone_click", { location: "service_footer", service: data.label })}><Phone className="w-4 h-4" /> Call us</a>
           </div>
         </div>
