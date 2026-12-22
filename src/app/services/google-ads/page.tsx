@@ -153,11 +153,11 @@ const data: ServicePillarData = {
       "label": "Read the 2026 tracking guide"
     },
     {
-      "eyebrow": "GOOGLE ADS GUIDE",
-      "title": "Google Ads Campaign Types",
-      "text": "Understand how Search, Shopping, Performance Max and other campaign types fit different acquisition goals.",
-      "href": "/insights/google-ads-campaign-types",
-      "label": "Read the guide"
+      "eyebrow": "BUYER'S CHECKLIST",
+      "title": "Google Ads Management Services: Scope & Agency Checklist",
+      "text": "What a management service should include, from account ownership and onboarding to lead-quality tracking and monthly reporting.",
+      "href": "/insights/google-ads-management-services",
+      "label": "Read the checklist"
     },
     {
       "eyebrow": "NOIDA SEARCH",

@@ -163,11 +163,11 @@ const data: ServicePillarData = {
       "label": "Explore Google Ads"
     },
     {
-      "eyebrow": "LOCAL SEARCH",
-      "title": "Google Business Profile Management",
-      "text": "Local businesses can connect website structure and local profile management to create a more consistent customer journey.",
-      "href": "/services/gmb",
-      "label": "Explore GBP Management"
+      "eyebrow": "WEBSITE PRICING",
+      "title": "Website Development Cost in Noida",
+      "text": "What drives the price of a business website in Noida: pages, design, content, integrations, hosting and ongoing maintenance.",
+      "href": "/insights/website-development-cost-noida",
+      "label": "Read the pricing guide"
     }
   ],
   "caseStudy": {

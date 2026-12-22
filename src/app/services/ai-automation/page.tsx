@@ -126,6 +126,29 @@ const data: ServicePillarData = {
       "Workflows can include validation, confidence thresholds, logging, error handling and human escalation for cases where automation should not make the final decision."
     ]
   ],
+  "relatedResources": [
+    {
+      "eyebrow": "AUTOMATION GUIDE",
+      "title": "AI Automation for Lead Generation: 5 Workflows",
+      "text": "Five lead workflows worth automating first, from instant enquiry replies to CRM updates and follow-up reminders.",
+      "href": "/insights/ai-automation-lead-generation-5-workflows",
+      "label": "Read the guide"
+    },
+    {
+      "eyebrow": "LEAD QUALITY",
+      "title": "Google Ads for Lead Generation",
+      "text": "How to check whether ad enquiries are qualified, from search term to sales call, before automating the follow-up.",
+      "href": "/insights/google-ads-for-lead-generation",
+      "label": "Read the guide"
+    },
+    {
+      "eyebrow": "ENQUIRY SOURCE",
+      "title": "Website Development Services",
+      "text": "Forms, WhatsApp buttons and landing pages that pass clean enquiry data into the automation.",
+      "href": "/services/web-development",
+      "label": "Explore Website Development"
+    }
+  ],
   "caseStudy": {
     "eyebrow": "Automation / documented work",
     "title": "See the broader case-study library",
