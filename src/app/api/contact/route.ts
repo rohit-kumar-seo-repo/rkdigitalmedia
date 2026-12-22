@@ -45,7 +45,18 @@ export async function POST(req: Request) {
     sendEmail({ name, email, phone, company, service, message, page }),
   ]);
 
-  if (!deliveries.some(result => result.status === 'fulfilled' && result.value)) {
+  // Log channel outcomes without storing visitor details in application logs.
+  // A successful webhook delivery remains a valid fallback if inbox delivery fails.
+  const webhookDelivered = deliveries[0].status === 'fulfilled' && deliveries[0].value === true;
+  const emailDelivered = deliveries[1].status === 'fulfilled' && deliveries[1].value === true;
+  console.info('Contact form delivery', {
+    webhookDelivered,
+    emailDelivered,
+    channelCount: Number(webhookDelivered) + Number(emailDelivered),
+    timestamp: new Date().toISOString(),
+  });
+
+  if (!webhookDelivered && !emailDelivered) {
     return NextResponse.json({ error: 'Failed to send enquiry. Please use WhatsApp instead.' }, { status: 500 });
   }
 
