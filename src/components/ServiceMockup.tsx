@@ -1,4 +1,7 @@
+'use client';
+
 import './service-mockup.css';
+import { useEffect, useRef } from 'react';
 import Image from 'next/image';
 
 import { ArrowDown, ArrowRight, Check, CheckCircle2, FileText, Globe, LayoutGrid, Mail, MapPin, MessageSquare, MousePointer2, Search, ShieldCheck, Smartphone, Workflow } from 'lucide-react';
@@ -14,14 +17,15 @@ const titles: Record<ServiceMockupKind, string> = {
 const previews = {
   'google-ads': <>
     <div className="mock-heading"><span className="mock-icon"><MousePointer2 size={21} /></span><div><small>Search / Local services</small><div className="mock-display-title">Reach the right search.</div></div></div>
-    <div className="mock-search"><Search size={17} /><span>plumber in noida</span></div>
+    <div className="mock-search"><Search size={17} /><span className="mock-query"><span>plumber in noida</span></span></div>
     <div className="mock-ad"><small>Sponsored · yourbusiness.example</small><div className="mock-subtitle">Plumbing repairs in Noida</div><p>Speak to a local team. Check availability and request a quote.</p><span>Call the team <ArrowRight size={14} /></span></div>
     <div className="mock-table"><div className="mock-table-head"><span>Search theme</span><span>Campaign action</span></div>{[['Emergency repairs', 'Dedicated ad group'], ['Service enquiries', 'Track qualified forms'], ['Jobs & training', 'Exclude irrelevant terms']].map(([a,b])=><div key={a}><span>{a}</span><strong>{b}</strong></div>)}</div>
+    <div className="mock-enquiry"><span className="mock-icon"><Smartphone size={18} /></span><div><strong>New enquiry</strong><small>Plumbing repair, Noida</small></div><small>Recorded</small></div>
     <div className="mock-foot"><CheckCircle2 size={16} /> Search → relevant page → recorded enquiry</div>
   </>,
   seo: <>
     <div className="mock-heading"><span className="mock-icon"><Search size={21} /></span><div><small>Website / Technical & content review</small><div className="mock-display-title">Make every page useful.</div></div></div>
-    <div className="mock-search"><Search size={17} /><span>waterproofing services ghaziabad</span></div>
+    <div className="mock-search"><Search size={17} /><span className="mock-query"><span>waterproofing services ghaziabad</span></span></div>
     <div className="mock-result"><small>yourbusiness.example / waterproofing</small><div className="mock-subtitle">Waterproofing services in Ghaziabad</div><p>Service details, coverage, project examples and a clear way to request an inspection.</p></div>
     <div className="mock-checklist">{[['Page title & intent', 'Match the service query'], ['Crawl & indexing', 'Check canonical and sitemap'], ['Internal links', 'Connect service and advice'], ['Enquiry tracking', 'Measure the next action']].map(([a,b])=><div key={a}><span className="mock-check"><Check size={14} /></span><div><strong>{a}</strong><small>{b}</small></div></div>)}</div>
   </>,
@@ -51,7 +55,24 @@ const previews = {
 };
 
 export default function ServiceMockup({ kind }: { kind: ServiceMockupKind }) {
-  return <figure className={'service-mockup mock-' + kind} aria-label={'Illustrative ' + titles[kind].toLowerCase()}>
+  const ref = useRef<HTMLElement>(null);
+
+  // Desktop plays on load in CSS. Stacked layouts hold the first frame (see the CSS) until
+  // the panel is mostly on screen or its top reaches the middle of the screen.
+  useEffect(() => {
+    const el = ref.current;
+    const body = el?.querySelector('.mock-body');
+    if (!el || !body) return;
+    const observer = new IntersectionObserver(([entry]) => {
+      if (entry.intersectionRatio < 0.6 && !(entry.isIntersecting && entry.boundingClientRect.top < window.innerHeight / 2)) return;
+      el.dataset.play = '';
+      observer.disconnect();
+    }, { threshold: [0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 1] });
+    observer.observe(body);
+    return () => observer.disconnect();
+  }, []);
+
+  return <figure ref={ref} className={'service-mockup mock-' + kind} aria-label={'Illustrative ' + titles[kind].toLowerCase()}>
     <div className="mock-toolbar"><span className="mock-window-dots" aria-hidden="true"><i /><i /><i /></span><span>{titles[kind]}</span><span className="mock-example">Example</span></div>
     <div className="mock-body">{previews[kind]}</div>
     <figcaption>Illustrative workspace showing the service approach.</figcaption>

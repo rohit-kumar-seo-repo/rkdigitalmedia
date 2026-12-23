@@ -1,5 +1,6 @@
 import { enquiryHref } from '@/lib/service-finder';
 import Link from 'next/link';
+import RelatedLinks from '@/components/RelatedLinks';
 import type { ReactNode } from 'react';
 import { ArrowLeft, ArrowRight, Clock } from 'lucide-react';
 
@@ -91,8 +92,7 @@ function getRelatedResources(category:string,title:string){
       ['/insights/google-ads-expert-delhi','Google Ads Expert in Delhi'],
     ];
     return items
-      .filter(([href])=>!normalized.includes(href.split('/').pop()!.replace(/-/g,' ')))
-      .slice(0,4);
+      .filter(([href])=>!normalized.includes(href.split('/').pop()!.replace(/-/g,' ')));
   }
 
   if(category==='LOCAL SEO'){
@@ -101,7 +101,7 @@ function getRelatedResources(category:string,title:string){
       ['/services/seo','SEO Services'],
       ['/insights/gmb-optimization-map-pack-checklist-50-steps','Google Business Profile Optimization Checklist'],
       ['/insights/google-business-profile-cost-india','Google Business Profile Management Cost in India'],
-    ].filter(([href])=>!normalized.includes(href.split('/').pop()!.replace(/-/g,' '))).slice(0,4);
+    ].filter(([href])=>!normalized.includes(href.split('/').pop()!.replace(/-/g,' ')));
   }
 
   if(category==='SEO STRATEGY'){
@@ -110,7 +110,7 @@ function getRelatedResources(category:string,title:string){
       ['/insights/seo-services-cost-noida','SEO Services Cost in Noida'],
       ['/insights/seo-company-noida-how-to-choose','How to Choose an SEO Company in Noida'],
       ['/insights/seo-vs-paid-ads-2025-which-wins','SEO vs Paid Ads for Greater Noida Businesses'],
-    ].filter(([href])=>!normalized.includes(href.split('/').pop()!.replace(/-/g,' '))).slice(0,4);
+    ].filter(([href])=>!normalized.includes(href.split('/').pop()!.replace(/-/g,' ')));
   }
 
   if(category==='AI AUTOMATION'){
@@ -119,7 +119,7 @@ function getRelatedResources(category:string,title:string){
       ['/insights/ai-automation-lead-generation-5-workflows','AI Automation for Lead Generation'],
       ['/process','Our Process'],
       ['/contact','Contact R.K Digital Media'],
-    ].filter(([href])=>!normalized.includes(href.split('/').pop()!.replace(/-/g,' '))).slice(0,4);
+    ].filter(([href])=>!normalized.includes(href.split('/').pop()!.replace(/-/g,' ')));
   }
 
   if(category==='WEBSITE DEVELOPMENT' || normalized.includes('website development') || normalized.includes('web development')){
@@ -158,4 +158,4 @@ return <main id="insight-article">
     </div>
   </div></section>
   <section className="article-shell"><article className="article-body">
-<div className="space-y-14 md:space-y-20">{sections.map((s,i)=><section id={`section-${i}`} key={s.title} className="scroll-mt-28"><p className="section-label mb-3">{String(i+1).padStart(2,'0')} — {s.label}</p><h2 className="font-montserrat font-extrabold text-[var(--rkd-fg)] mb-5 tracking-[-0.02em]" style={{fontSize:'clamp(1.75rem,3vw,2.5rem)',lineHeight:'1.15'}}>{s.title}</h2>{s.paragraphs?.map(p=><p key={p} className="mb-5 text-[15px] md:text-[16px] leading-8 text-[var(--rkd-fg-muted)]">{renderContextualParagraph(p,category,usedLinks,title)}</p>)}{s.bullets&&<ul className="mb-6 space-y-3 pl-5 list-disc marker:text-[var(--rkd-primary)] text-[15px] md:text-[16px] leading-7 text-[var(--rkd-fg-muted)]">{s.bullets.map(b=><li key={b}>{b}</li>)}</ul>}{s.subsections?.map(sub=><div key={sub.title} className="mb-8"><h3 className="font-montserrat font-bold text-[var(--rkd-fg)] mb-3" style={{fontSize:'clamp(1.15rem,2vw,1.4rem)',lineHeight:'1.25'}}>{sub.title}</h3>{sub.paragraphs?.map(p=><p key={p} className="mb-4 text-[15px] md:text-[16px] leading-8 text-[var(--rkd-fg-muted)]">{renderContextualParagraph(p,category,usedLinks,title)}</p>)}{sub.bullets&&<ul className="space-y-3 pl-5 list-disc marker:text-[var(--rkd-primary)] text-[15px] md:text-[16px] leading-7 text-[var(--rkd-fg-muted)]">{sub.bullets.map(b=><li key={b}>{b}</li>)}</ul>}</div>)}{s.visual&&<div className="my-8">{s.visual}</div>}{s.callout&&<div className="card-base p-6 my-7 border-l-2 border-l-[var(--rkd-primary)]"><p className="font-montserrat font-bold text-[var(--rkd-fg)] mb-2">{s.callout.title}</p><p className="text-[14px] leading-7 text-[var(--rkd-fg-muted)]">{s.callout.text}</p></div>}</section>)}{relatedResources.length>0&&<div className="mb-12"><p className="section-label mb-4">RELATED RESOURCES</p><div className="grid sm:grid-cols-2 gap-4">{relatedResources.map(([href,label])=><Link key={href} href={href} className="group card-base p-5"><span className="font-montserrat font-bold text-sm text-[var(--rkd-fg)] group-hover:text-[var(--rkd-primary)]">{label}</span></Link>)}</div></div>}<div className="relative overflow-hidden rounded-xl border border-[var(--rkd-border)] bg-[var(--rkd-card)] p-7 md:p-10"><div className="absolute top-0 right-0 h-40 w-40 rounded-full bg-[var(--primary)] opacity-[0.08] blur-3xl"/><p className="section-label mb-3">NEXT STEP</p><h2 className="font-montserrat font-extrabold text-[var(--rkd-fg)] mb-4" style={{fontSize:'clamp(1.6rem,3vw,2.25rem)'}}>{ctaTitle}</h2><p className="text-[14px] md:text-[15px] leading-7 text-[var(--rkd-fg-muted)] max-w-2xl">{ctaText}</p><Link href={contactHref} className="btn-primary inline-flex mt-6 group">{review ? 'Request a Google Ads review' : serviceHref.startsWith('http') ? 'Visit the specialist recovery site' : 'Discuss your requirements'} <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1"/></Link></div><div className="pt-2 flex flex-wrap items-center justify-between gap-4 border-t border-[var(--rkd-border)]"><Link href="/insights" className="btn-secondary text-sm"><ArrowLeft className="w-4 h-4"/> All Insights</Link><span className="text-[10px] font-mono uppercase tracking-[0.12em] text-[var(--rkd-fg-muted)]">R.K Digital Media · Insights</span></div></div></article></section></main>}
+<div className="space-y-14 md:space-y-20">{sections.map((s,i)=><section id={`section-${i}`} key={s.title} className="scroll-mt-28"><p className="section-label mb-3">{String(i+1).padStart(2,'0')} — {s.label}</p><h2 className="font-montserrat font-extrabold text-[var(--rkd-fg)] mb-5 tracking-[-0.02em]" style={{fontSize:'clamp(1.75rem,3vw,2.5rem)',lineHeight:'1.15'}}>{s.title}</h2>{s.paragraphs?.map(p=><p key={p} className="mb-5 text-[15px] md:text-[16px] leading-8 text-[var(--rkd-fg-muted)]">{renderContextualParagraph(p,category,usedLinks,title)}</p>)}{s.bullets&&<ul className="mb-6 space-y-3 pl-5 list-disc marker:text-[var(--rkd-primary)] text-[15px] md:text-[16px] leading-7 text-[var(--rkd-fg-muted)]">{s.bullets.map(b=><li key={b}>{b}</li>)}</ul>}{s.subsections?.map(sub=><div key={sub.title} className="mb-8"><h3 className="font-montserrat font-bold text-[var(--rkd-fg)] mb-3" style={{fontSize:'clamp(1.15rem,2vw,1.4rem)',lineHeight:'1.25'}}>{sub.title}</h3>{sub.paragraphs?.map(p=><p key={p} className="mb-4 text-[15px] md:text-[16px] leading-8 text-[var(--rkd-fg-muted)]">{renderContextualParagraph(p,category,usedLinks,title)}</p>)}{sub.bullets&&<ul className="space-y-3 pl-5 list-disc marker:text-[var(--rkd-primary)] text-[15px] md:text-[16px] leading-7 text-[var(--rkd-fg-muted)]">{sub.bullets.map(b=><li key={b}>{b}</li>)}</ul>}</div>)}{s.visual&&<div className="my-8">{s.visual}</div>}{s.callout&&<div className="card-base p-6 my-7 border-l-2 border-l-[var(--rkd-primary)]"><p className="font-montserrat font-bold text-[var(--rkd-fg)] mb-2">{s.callout.title}</p><p className="text-[14px] leading-7 text-[var(--rkd-fg-muted)]">{s.callout.text}</p></div>}</section>)}{relatedResources.length>0&&<div className="mb-12"><p className="section-label mb-4">RELATED RESOURCES</p><RelatedLinks items={relatedResources}/></div>}<div className="relative overflow-hidden rounded-xl border border-[var(--rkd-border)] bg-[var(--rkd-card)] p-7 md:p-10"><div className="absolute top-0 right-0 h-40 w-40 rounded-full bg-[var(--primary)] opacity-[0.08] blur-3xl"/><p className="section-label mb-3">NEXT STEP</p><h2 className="font-montserrat font-extrabold text-[var(--rkd-fg)] mb-4" style={{fontSize:'clamp(1.6rem,3vw,2.25rem)'}}>{ctaTitle}</h2><p className="text-[14px] md:text-[15px] leading-7 text-[var(--rkd-fg-muted)] max-w-2xl">{ctaText}</p><Link href={contactHref} className="btn-primary inline-flex mt-6 group">{review ? 'Request a Google Ads review' : serviceHref.startsWith('http') ? 'Visit the specialist recovery site' : 'Discuss your requirements'} <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1"/></Link></div><div className="pt-2 flex flex-wrap items-center justify-between gap-4 border-t border-[var(--rkd-border)]"><Link href="/insights" className="btn-secondary text-sm"><ArrowLeft className="w-4 h-4"/> All Insights</Link><span className="text-[10px] font-mono uppercase tracking-[0.12em] text-[var(--rkd-fg-muted)]">R.K Digital Media · Insights</span></div></div></article></section></main>}

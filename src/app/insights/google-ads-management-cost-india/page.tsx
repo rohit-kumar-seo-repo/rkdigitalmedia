@@ -23,7 +23,7 @@ export default function PostPage(){
     category="GOOGLE ADS"
     title="Google Ads Management Cost in India: What You Actually Pay For"
     intro="The cost of Google Ads has two separate parts: the money paid to Google for clicks or other advertising delivery, and the fee paid for managing the account. Understanding both helps you compare PPC proposals on scope and business value rather than a headline price."
-    readTime="14 min"
+    readTime="9 min"
     updated="December 19, 2026"
     toc={["Ad spend vs management fee","What clicks cost in Delhi NCR","What a management fee covers","What changes the cost","How to compare proposals","A lead economics worksheet","When low-cost management becomes expensive","Next step","FAQs"]}
     sections={[

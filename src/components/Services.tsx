@@ -16,8 +16,8 @@ export default function Services() {
       </Link>;
     })}</div>
     <ServiceFinder />
-    <p className="mt-8 text-body-sm text-[var(--rkd-fg-muted)]">
-      Still comparing your options? <Link href="/insights" className="font-medium underline underline-offset-4 hover:text-[var(--rkd-primary)]">Read our practical guides to SEO, Google Ads and local search</Link> before deciding which service fits your business.
+    <p className="mt-8 text-body-sm text-[#544e47]">
+      Still comparing your options? <Link href="/insights" className="font-medium underline underline-offset-4 hover:text-[#963123]">Read our practical guides to SEO, Google Ads and local search</Link> before deciding which service fits your business.
     </p>
   </div></section>;
 }

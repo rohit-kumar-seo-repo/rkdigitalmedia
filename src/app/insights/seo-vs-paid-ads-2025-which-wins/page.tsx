@@ -28,7 +28,7 @@ export default function PostPage() {
       category="SEO STRATEGY"
       title="SEO vs Paid Ads for Greater Noida Businesses: How to Choose"
       intro="SEO and Google Ads solve different parts of the acquisition problem. Choose based on urgency, economics, search intent and operational capacity."
-      readTime="12 min"
+      readTime="3 min"
       updated="October 1, 2026"
       toc={["The real difference","When paid search makes sense","When SEO makes sense","The economics to compare","Why the combination can work","A simple decision framework"]}
       sections={[

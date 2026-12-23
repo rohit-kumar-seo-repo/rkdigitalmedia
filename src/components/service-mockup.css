@@ -114,3 +114,68 @@
   .mock-actions { gap: 5px; }
   .mock-actions span { padding: 7px; font-size: .65rem; }
 }
+
+.mock-query { position: relative; }
+.mock-query > span { display: inline-block; }
+.mock-enquiry { display: flex; align-items: center; gap: 11px; margin-top: 14px; padding: 11px 13px; background: #fff; border: 1px solid #cfc6b9; border-radius: 8px; }
+.mock-enquiry .mock-icon { width: 34px; height: 34px; }
+.mock-enquiry strong { font-size: .82rem; font-weight: 600; }
+.mock-enquiry > small { margin-left: auto; color: #45603f; font-weight: 600; }
+
+/* Each panel plays its story once: search or enquiry in, work done, customer acts. */
+@media (prefers-reduced-motion: no-preference) {
+  .service-mockup { --out: cubic-bezier(.23, 1, .32, 1); --in-out: cubic-bezier(.77, 0, .175, 1); }
+
+  .mock-query > span { animation: mock-type 1s steps(18) .5s both; }
+  .mock-query::after { content: ''; position: absolute; inset: 1px 0; border-left: 2px solid #a33125; opacity: 0; animation: mock-caret 1s steps(18) .5s both; }
+  .mock-ad > span, .mock-actions span:first-child, .mock-phone > span { position: relative; }
+  .mock-ad > span::after, .mock-actions span:first-child::after, .mock-phone > span::after { content: ''; position: absolute; left: 50%; top: 50%; width: 36px; height: 36px; margin: -18px; border-radius: 50%; background: currentColor; opacity: 0; pointer-events: none; animation: mock-tap .8s var(--out) both; }
+
+  .mock-ad { animation: mock-in .5s var(--out) 1.6s both; }
+  .mock-ad > span::after { animation-delay: 2.4s; }
+  .mock-enquiry { animation: mock-in .55s var(--out) 2.85s both; }
+
+  .mock-result { animation: mock-climb 1.5s var(--in-out) 1.7s both; }
+  .mock-check { animation: mock-tick-bg .3s ease 1.7s both; }
+  .mock-check svg { animation: mock-pop .3s var(--out) 1.7s both; }
+  .mock-checklist > div:nth-child(2) :is(.mock-check, .mock-check svg) { animation-delay: 2.05s; }
+  .mock-checklist > div:nth-child(3) :is(.mock-check, .mock-check svg) { animation-delay: 2.4s; }
+  .mock-checklist > div:nth-child(4) :is(.mock-check, .mock-check svg) { animation-delay: 2.75s; }
+
+  .mock-place > svg { animation: mock-drop .5s var(--out) .6s both; }
+  .mock-actions span { animation: mock-wake .4s ease 1s both; }
+  .mock-actions span:nth-child(2) { animation-delay: 1.08s; }
+  .mock-actions span:nth-child(3) { animation-delay: 1.16s; }
+  .mock-gmb .mock-checklist > div { animation: mock-wake .45s ease 1.4s both; }
+  .mock-gmb .mock-checklist > div:nth-child(2) { animation-delay: 1.6s; }
+  .mock-gmb .mock-checklist > div:nth-child(3) { animation-delay: 1.8s; }
+  .mock-actions span:first-child::after { animation-delay: 2.4s; }
+
+  .mock-web-hero .mock-display-title { animation: mock-in .6s var(--out) .5s both; }
+  .mock-web-hero p { animation: mock-in .5s var(--out) .65s both; }
+  .mock-solid { animation: mock-in .5s var(--out) .8s both; }
+  .mock-phone { animation: mock-phone .9s var(--out) 1.3s both; }
+  .mock-phone > span::after { animation-delay: 2.4s; }
+
+  .mock-flow .mock-node { animation: mock-lit .7s ease .6s both; }
+  .mock-flow > .mock-node:nth-of-type(2) { animation-delay: 1.35s; }
+  .mock-flow-branches .mock-node { animation-delay: 2.1s; }
+  .mock-flow-branches .mock-node + .mock-node { animation-delay: 2.35s; }
+  .mock-connector { animation: mock-draw .35s var(--in-out) 1.05s both; }
+  .mock-connector ~ .mock-connector { animation-delay: 1.8s; }
+}
+@media (max-width: 1000px) and (scripting: enabled) {
+  .service-mockup:not([data-play]) *, .service-mockup:not([data-play]) *::after { animation-play-state: paused !important; }
+}
+@keyframes mock-type { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0); } }
+@keyframes mock-caret { from { transform: translateX(0); opacity: 1; } 99% { opacity: 1; } to { transform: translateX(100%); opacity: 0; } }
+@keyframes mock-in { from { opacity: 0; transform: translateY(10px); } }
+@keyframes mock-wake { from { opacity: .3; } }
+@keyframes mock-climb { from { opacity: .3; transform: translateY(16px); } }
+@keyframes mock-tick-bg { from { background: #e6e1d8; } }
+@keyframes mock-pop { from { opacity: 0; transform: scale(.8); } }
+@keyframes mock-drop { from { opacity: 0; transform: translateY(-20px); } }
+@keyframes mock-phone { from { transform: translateY(75%); } }
+@keyframes mock-lit { from { opacity: .35; } 45% { opacity: 1; border-color: #b63829; } }
+@keyframes mock-draw { from { clip-path: inset(0 0 100% 0); } to { clip-path: inset(0); } }
+@keyframes mock-tap { from { opacity: 0; transform: scale(.4); } 35% { opacity: .45; transform: scale(.85); } to { opacity: 0; transform: scale(1.7); } }

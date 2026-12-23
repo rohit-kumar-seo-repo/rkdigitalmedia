@@ -23,7 +23,7 @@ export default function PostPage(){
     category="SEO STRATEGY"
     title="SEO Services Cost in Noida: What Affects Pricing and What to Expect"
     intro="SEO pricing in Noida varies because businesses do not start from the same technical condition, competitive market or search opportunity. The useful comparison is scope, quality and measurement—not a package name or a promise of a fixed ranking."
-    readTime="12 min"
+    readTime="7 min"
     updated="December 22, 2026"
     toc={["Why SEO pricing varies","What an SEO engagement can include","Local SEO and Google Business Profile","What competition changes","How to compare SEO proposals","A practical SEO scope worksheet","Red flags in cheap SEO","Google sources","Next step","FAQs"]}
     sections={[

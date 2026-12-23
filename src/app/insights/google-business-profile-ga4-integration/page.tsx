@@ -35,7 +35,7 @@ export default function Page() {
         location="NOIDA & GREATER NOIDA"
         title={title}
         intro="Google now documents a direct link between Google Business Profile and Google Analytics. That gives local businesses a more convenient place to review Maps interactions alongside website activity. It does not turn a directions request into a sale or prove that someone who tapped Call actually spoke to you."
-        readTime="9 min"
+        readTime="7 min"
         updated="December 21, 2026"
         toc={['What the integration adds', 'How to connect a profile to GA4', 'The limitations worth checking first', 'What each action does and does not prove', 'A local agency measurement worksheet', 'Turn the numbers into better decisions', 'Official sources and next steps']}
         sections={[

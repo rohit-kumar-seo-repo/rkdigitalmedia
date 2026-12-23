@@ -30,7 +30,7 @@ export default function Page() {
         location="INDIA"
         title={title}
         intro="A form submission is not a sale. Google made important changes in 2026 to how advertisers use enhanced conversions for leads and import offline outcomes. If your business sells through calls, quotations or follow-up meetings, the measurement setup now deserves as much attention as the campaigns."
-        readTime="11 min"
+        readTime="8 min"
         updated="December 21, 2026"
         toc={['What changed in 2026', 'Why raw lead totals distort decisions', 'Build a useful lead-stage model', 'Move offline imports without breaking tracking', 'Privacy and identifier handling', 'A Noida campaign worked example', 'How to audit the setup', 'Source documents and service options']}
         sections={[

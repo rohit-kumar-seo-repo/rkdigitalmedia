@@ -43,6 +43,11 @@ export type ServicePillarData = {
 };
 
 
+const faqTopic = (label: string) => label.toLowerCase()
+  .replace(/\b(seo|ai)\b/g, word => word.toUpperCase())
+  .replace('google ads', 'Google Ads')
+  .replace('google business profile', 'Google Business Profile');
+
 const defaultRelatedService = (label: string): ServicePillarData['relatedService'] => {
   if (label.includes('SEO')) return {
     eyebrow: 'LOCAL SEARCH SUPPORT',
@@ -300,7 +305,7 @@ export function ServicePillarPage({ data }: { data: ServicePillarData }) {
         <div className="max-w-4xl mx-auto px-4 md:px-6">
           <p className="section-label mb-4">FAQ</p>
           <h2 className="section-heading section-heading-h2 mb-12">
-            Common questions about <span className="text-red-italic">{data.label.toLowerCase()}.</span>
+            Common questions about <span className="text-red-italic">{faqTopic(data.label)}.</span>
           </h2>
           <div className="divide-y divide-[var(--rkd-border)] border-y border-[var(--rkd-border)]">
             {data.faqs.map((faq) => (

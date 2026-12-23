@@ -143,7 +143,7 @@ const data: ServicePillarData = {
     },
     {
       "eyebrow": "GBP CHECKLIST",
-      "title": "50-Step Map Pack Checklist",
+      "title": "Google Business Profile Checklist",
       "text": "A practical reference for categories, services, reviews, profile completeness and broader local-search alignment.",
       "href": "/insights/gmb-optimization-map-pack-checklist-50-steps",
       "label": "Read the checklist"

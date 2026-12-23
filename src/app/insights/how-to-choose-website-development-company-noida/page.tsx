@@ -23,7 +23,7 @@ export default function PostPage(){
     category="WEBSITE DEVELOPMENT"
     title="How to Choose a Website Development Company in Noida"
     intro="The right website development partner should build more than a visually attractive site. Your website needs a sound technical foundation, strong mobile experience, search visibility, clear ownership and a path to conversion."
-    readTime="12 min"
+    readTime="5 min"
     updated="October 7, 2026"
     toc={["Start with the business goal","Evaluate the technical approach","Check SEO readiness","Test mobile performance and UX","Clarify ownership and maintenance","Review conversion and analytics","Questions to ask before hiring","FAQs"]}
     sections={[
