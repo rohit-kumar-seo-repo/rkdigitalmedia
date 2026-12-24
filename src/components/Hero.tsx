@@ -1,7 +1,7 @@
 'use client';
-import Image from 'next/image';
 import Link from 'next/link';
 import { ArrowUpRight, MapPin, Phone } from 'lucide-react';
+import HeroPhones from '@/components/HeroPhones';
 import { trackEvent } from '@/lib/analytics';
 
 export default function Hero() {
@@ -17,9 +17,9 @@ export default function Hero() {
             <a href="tel:+919871530594" className="studio-text-link" onClick={() => trackEvent("phone_click", { location: "homepage_hero" })}><Phone size={17} /> Call +91 98715 30594</a>
           </div>
         </div>
-        <div className="hero-object" aria-hidden="true">
+        <div className="hero-object">
           <div className="orb-grid" />
-          <Image src="/images/studio-knot.svg" alt="" width="560" height="530" loading="eager" fetchPriority="high" />
+          <HeroPhones />
         </div>
       </div>
       <div className="studio-wrap studio-locations"><span><MapPin size={15} /> Serving Delhi NCR</span><p>Noida · Greater Noida · Ghaziabad · Delhi · Faridabad · Gurugram</p></div>

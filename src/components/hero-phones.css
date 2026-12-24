@@ -1,0 +1,93 @@
+/* Two phones drawn in em, so the pair scales with its column. Rest state = the finished story. */
+.hero-object { container-type: inline-size; }
+.hero-phones { position: relative; width: 28.5em; height: 36em; margin-block: -.8em; font: 400 min(15.4px, 3.45cqi)/1.3 -apple-system, system-ui, Roboto, sans-serif; letter-spacing: 0; text-align: left; user-select: none; }
+.hp-phone { position: absolute; width: 17em; height: 35em; padding: .5em; border-radius: 3em; background: #0b0a0a; box-shadow: inset 0 0 0 .13em #8d8782, inset 0 0 0 .3em #2c2927, 0 2.2em 3.6em -.6em #000b, 0 .5em 1em #0006; }
+.hp-phone::before, .hp-phone::after { content: ''; position: absolute; width: .2em; background: #6d6762; border-radius: .1em; }
+.hp-phone::before { left: -.13em; top: 8em; height: 2.6em; box-shadow: 0 3.3em #6d6762; }
+.hp-phone::after { right: -.13em; top: 9.4em; height: 4em; }
+.hp-customer { left: 0; top: 0; transform: rotate(-3deg); }
+.hp-owner { right: 0; top: 3.9em; font-size: .92em; transform: rotate(4deg); }
+.hp-screen { position: relative; height: 100%; overflow: hidden; border-radius: 2.5em; background: #fff; color: #1f2023; }
+.hp-screen svg { flex-shrink: 0; }
+.hp-status { position: relative; display: flex; justify-content: space-between; align-items: center; height: 3em; padding: .3em 1.5em 0 1.8em; font-size: .85em; font-weight: 650; }
+.hp-status svg { width: 3.1em; height: auto; }
+.hp-island { position: absolute; left: 50%; top: .75em; width: 5.2em; height: 1.55em; margin-left: -2.6em; border-radius: 1em; background: #000; }
+
+.hp-search { display: flex; align-items: center; gap: .6em; margin: .5em .75em 0; padding: .62em .85em; border-radius: 2em; background: #fff; box-shadow: 0 .1em .5em #20212438, 0 0 0 1px #2021240d; font-size: .94em; white-space: nowrap; }
+.hp-search svg { width: 1.1em; height: 1.1em; color: #5f6368; }
+.hp-search > svg:last-child { margin-left: auto; color: #3b6fd4; }
+.hp-query { position: relative; }
+.hp-query > span { display: inline-block; }
+.hp-tabs { display: flex; gap: 1.25em; padding: .85em 1.15em 0; border-bottom: 1px solid #e6e6e8; color: #5f6368; font-size: .77em; }
+.hp-tabs b { padding-bottom: .55em; border-bottom: .2em solid #1f2023; color: #1f2023; font-weight: 600; }
+.hp-map { position: relative; height: 7.2em; margin: .75em .75em 0; overflow: hidden; border-radius: .9em; }
+.hp-map > svg:first-child { width: 100%; height: 100%; }
+.hp-dot { position: absolute; left: 22%; top: 60%; width: .75em; height: .75em; border: .15em solid #fff; border-radius: 50%; background: #c4655b; box-shadow: 0 .1em .25em #0004; }
+.hp-dot + .hp-dot { left: 76%; top: 24%; }
+.hp-pin { position: absolute; left: 45%; top: 20%; width: 1.5em; filter: drop-shadow(0 .15em .15em #0005); }
+.hp-place { margin: 0 .95em; padding: .75em 0 .8em; border-top: 1px solid #ebebed; }
+.hp-yours { border-top: 0; }
+.hp-place strong { display: block; font-size: 1.02em; font-weight: 600; letter-spacing: -.01em; }
+.hp-place small { display: block; color: #5b5f65; font-size: .77em; line-height: 1.45; }
+.hp-place em { color: #18733a; font-style: normal; font-weight: 600; }
+.hp-buttons { display: flex; gap: .4em; margin-top: .65em; font-size: .75em; font-weight: 600; white-space: nowrap; }
+.hp-buttons span { display: inline-flex; align-items: center; gap: .35em; padding: .5em .75em; border-radius: 2em; background: #e6eefb; color: #20489a; }
+.hp-buttons svg { width: 1.05em; height: 1.05em; }
+.hp-buttons .hp-call { position: relative; background: #1d57c4; color: #fff; }
+
+.hp-owner .hp-screen { background: linear-gradient(165deg, #9a3526, #471b14 44%, #140d0c); color: #fff; }
+.hp-owner .hp-status { position: absolute; inset: 0 0 auto; }
+.hp-lock, .hp-incoming { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; text-align: center; }
+.hp-lock { opacity: 0; padding-top: 5em; background: linear-gradient(200deg, #f0573f, #8f2a1f 38%, #1e100f 82%); }
+.hp-lock small { font-size: 1.05em; font-weight: 600; }
+.hp-lock b { font-size: 4.6em; font-weight: 600; line-height: 1.05; letter-spacing: -.02em; }
+.hp-incoming { padding: 5em 1.6em 2.4em; }
+.hp-caller small { display: block; color: #ffffffb8; font-size: .92em; }
+.hp-caller b { display: block; margin-top: .15em; font-size: 1.95em; font-weight: 600; line-height: 1.15; letter-spacing: -.02em; }
+.hp-quick, .hp-answer { display: flex; justify-content: space-between; width: 100%; padding-inline: .5em; font-size: .78em; }
+.hp-quick { margin-top: auto; }
+.hp-quick span, .hp-answer span { display: grid; justify-items: center; gap: .5em; width: 5.4em; }
+.hp-quick svg { width: 1.7em; height: 1.7em; }
+.hp-answer { margin-top: 1.9em; }
+.hp-answer i { position: relative; display: grid; place-items: center; width: 4.9em; height: 4.9em; border-radius: 50%; }
+.hp-answer svg { position: relative; z-index: 1; width: 2.1em; height: 2.1em; fill: currentColor; stroke: none; }
+.hp-decline { background: #e5382e; }
+.hp-decline svg { transform: rotate(135deg); }
+.hp-accept { background: #2fb457; }
+
+@media (max-width: 620px) { .hero-object .hero-phones { margin-block: 1.2em 1.6em; } }
+
+/* Search typed -> listing found -> Call tapped -> the owner's phone rings. Plays once. */
+@media (prefers-reduced-motion: no-preference) {
+  .hero-phones { --out: cubic-bezier(.23, 1, .32, 1); }
+  .hp-customer { animation: hp-settle .9s var(--out) both; }
+  .hp-owner { animation: hp-settle .9s var(--out) .12s both; }
+  .hp-query > span { animation: hp-type 1s steps(17) .8s both; }
+  .hp-query::after { content: ''; position: absolute; inset: 0; border-left: .13em solid #1d57c4; opacity: 0; animation: hp-caret 1s steps(17) .8s both; }
+  .hp-results { animation: hp-wake .45s ease 1.9s both; }
+  .hp-pin { animation: hp-drop .5s var(--out) 2.15s both; }
+  .hp-call { animation: hp-press .3s ease 3s both; }
+  .hp-call::after { content: ''; position: absolute; left: 50%; top: 50%; width: 3.6em; height: 3.6em; margin: -1.8em; border-radius: 50%; background: #1f2023; opacity: 0; animation: hp-tap .8s var(--out) 2.85s both; }
+  .hp-lock { animation: hp-lock-out .35s ease 3.6s both; }
+  .hp-lock > * { animation: hp-out .16s ease 3.5s both; }
+  .hp-incoming { animation: hp-call-in .45s var(--out) 3.68s both; }
+  .hp-owner .hp-status span { animation: hp-in .3s ease 3.7s both; }
+  .hp-owner .hp-screen { animation: hp-buzz 1.5s linear 3.75s both; }
+  .hp-accept::before { content: ''; position: absolute; inset: 0; border-radius: 50%; background: #2fb457; opacity: 0; animation: hp-ring 1.3s var(--out) 3.9s 3 both; }
+}
+@media (max-width: 620px) and (scripting: enabled) {
+  .hero-phones:not([data-play]) *, .hero-phones:not([data-play]) *::before, .hero-phones:not([data-play]) *::after { animation-play-state: paused !important; }
+}
+@keyframes hp-settle { from { transform: translateY(2em) rotate(0deg); } }
+@keyframes hp-type { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0); } }
+@keyframes hp-caret { from { transform: translateX(0); opacity: 1; } 99% { opacity: 1; } to { transform: translateX(100%); opacity: 0; } }
+@keyframes hp-wake { from { opacity: .28; } }
+@keyframes hp-drop { from { opacity: 0; transform: translateY(-1.6em); } }
+@keyframes hp-press { 50% { transform: scale(.94); } }
+@keyframes hp-tap { from { opacity: 0; transform: scale(.4); } 35% { opacity: .38; transform: scale(.85); } to { opacity: 0; transform: scale(1.6); } }
+@keyframes hp-lock-out { from { opacity: 1; } }
+@keyframes hp-out { to { opacity: 0; } }
+@keyframes hp-in { from { opacity: 0; } }
+@keyframes hp-call-in { from { opacity: 0; transform: scale(1.06); } }
+@keyframes hp-buzz { 0%, 32%, 58%, 90%, to { transform: none; } 4%, 12%, 20%, 28%, 62%, 70%, 78%, 86% { transform: translateX(-.09em) rotate(-.35deg); } 8%, 16%, 24%, 66%, 74%, 82% { transform: translateX(.09em) rotate(.35deg); } }
+@keyframes hp-ring { from { opacity: .55; transform: scale(1); } to { opacity: 0; transform: scale(1.65); } }

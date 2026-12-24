@@ -1,8 +1,9 @@
 'use client';
 
 import './service-mockup.css';
-import { useEffect, useRef } from 'react';
+import { useRef } from 'react';
 import Image from 'next/image';
+import { usePlayInView } from '@/lib/use-play-in-view';
 
 import { ArrowDown, ArrowRight, Check, CheckCircle2, FileText, Globe, LayoutGrid, Mail, MapPin, MessageSquare, MousePointer2, Search, ShieldCheck, Smartphone, Workflow } from 'lucide-react';
 
@@ -57,20 +58,7 @@ const previews = {
 export default function ServiceMockup({ kind }: { kind: ServiceMockupKind }) {
   const ref = useRef<HTMLElement>(null);
 
-  // Desktop plays on load in CSS. Stacked layouts hold the first frame (see the CSS) until
-  // the panel is mostly on screen or its top reaches the middle of the screen.
-  useEffect(() => {
-    const el = ref.current;
-    const body = el?.querySelector('.mock-body');
-    if (!el || !body) return;
-    const observer = new IntersectionObserver(([entry]) => {
-      if (entry.intersectionRatio < 0.6 && !(entry.isIntersecting && entry.boundingClientRect.top < window.innerHeight / 2)) return;
-      el.dataset.play = '';
-      observer.disconnect();
-    }, { threshold: [0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 1] });
-    observer.observe(body);
-    return () => observer.disconnect();
-  }, []);
+  usePlayInView(ref, '.mock-body');
 
   return <figure ref={ref} className={'service-mockup mock-' + kind} aria-label={'Illustrative ' + titles[kind].toLowerCase()}>
     <div className="mock-toolbar"><span className="mock-window-dots" aria-hidden="true"><i /><i /><i /></span><span>{titles[kind]}</span><span className="mock-example">Example</span></div>
