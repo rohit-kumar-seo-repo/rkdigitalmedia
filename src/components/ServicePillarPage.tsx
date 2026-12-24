@@ -104,16 +104,15 @@ export function ServicePillarPage({ data }: { data: ServicePillarData }) {
         </div>
       </section>
 
-      <section className="py-20 md:py-28 bg-[var(--rkd-bg-secondary)] border-y border-[var(--rkd-border)]">
+      <section className="paper py-20 md:py-28">
         <div className="max-w-[80rem] mx-auto px-4 md:px-6">
           <h2 className="section-heading section-heading-h2 max-w-4xl mb-12">
             What the service <span className="text-red-italic">covers.</span>
           </h2>
           <div className="service-capabilities grid md:grid-cols-2 gap-px bg-[var(--rkd-border)]">
-            {data.capabilities.map((item, index) => (
+            {data.capabilities.map((item) => (
               <article key={item[0]} className="bg-[var(--rkd-bg-secondary)] p-7 md:p-9">
-                <span className="font-mono text-xs text-[var(--rkd-primary)]">0{index + 1}</span>
-                <h3 className="section-heading section-heading-h3 mt-5 mb-3">{item[0]}</h3>
+                <h3 className="section-heading section-heading-h3 mb-3">{item[0]}</h3>
                 <p className="text-sm text-[var(--rkd-fg-muted)] leading-relaxed">{item[1]}</p>
               </article>
             ))}
@@ -171,14 +170,13 @@ export function ServicePillarPage({ data }: { data: ServicePillarData }) {
       </section>
 
       {data.relatedResources && data.relatedResources.length > 0 && (
-        <section className="py-16 md:py-20 bg-[var(--rkd-bg)]">
+        <section className="paper py-16 md:py-20">
           <div className="max-w-[80rem] mx-auto px-4 md:px-6">
-            <p className="section-label mb-4">RELATED RESOURCES</p>
+            <h2 className="section-heading section-heading-h2 mb-10">Read before you decide.</h2>
             <div className="grid md:grid-cols-3 gap-5">
               {data.relatedResources.map((resource) => (
                 <article key={resource.href} className="card-base p-7">
-                  <p className="section-label mb-3">{resource.eyebrow}</p>
-                  <h2 className="section-heading section-heading-h3 mb-3">{resource.title}</h2>
+                  <h3 className="section-heading section-heading-h3 mb-3">{resource.title}</h3>
                   <p className="text-sm text-[var(--rkd-fg-muted)] leading-relaxed mb-5">{resource.text}</p>
                   <Link href={resource.href} className="inline-flex items-center gap-2 text-sm font-semibold text-[var(--rkd-fg)] hover:text-[var(--rkd-primary)] transition-colors">
                     {resource.label} <ArrowRight className="w-4 h-4" />
@@ -286,7 +284,6 @@ export function ServicePillarPage({ data }: { data: ServicePillarData }) {
       {data.caseStudy && (
         <section className="py-20 md:py-28 bg-[var(--rkd-bg)]">
           <div className="max-w-[80rem] mx-auto px-4 md:px-6">
-            <p className="section-label mb-4">DOCUMENTED WORK</p>
             <div className="grid lg:grid-cols-[1fr_auto] gap-10 items-end">
               <div>
                 <p className="text-xs uppercase tracking-wider text-[var(--rkd-primary)] mb-4">{data.caseStudy.eyebrow}</p>
@@ -303,7 +300,6 @@ export function ServicePillarPage({ data }: { data: ServicePillarData }) {
 
       <section className="py-20 md:py-28 bg-[var(--rkd-bg-secondary)] border-y border-[var(--rkd-border)]">
         <div className="max-w-4xl mx-auto px-4 md:px-6">
-          <p className="section-label mb-4">FAQ</p>
           <h2 className="section-heading section-heading-h2 mb-12">
             Common questions about <span className="text-red-italic">{faqTopic(data.label)}.</span>
           </h2>
@@ -323,7 +319,6 @@ export function ServicePillarPage({ data }: { data: ServicePillarData }) {
 
       <section className="py-24 md:py-36 bg-[var(--rkd-bg)] text-center">
         <div className="max-w-3xl mx-auto px-4 md:px-6">
-          <p className="section-label mb-4">NEXT STEP</p>
           <h2 className="section-heading section-heading-h2 mb-6">
             Know the bottleneck. <span className="text-red-italic">Fix the right one.</span>
           </h2>

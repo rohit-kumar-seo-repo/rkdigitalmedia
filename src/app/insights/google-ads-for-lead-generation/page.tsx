@@ -1,7 +1,7 @@
 import Link from 'next/link';
-import Image from 'next/image';
 import { enquiryHref } from '@/lib/service-finder';
 import type { Metadata } from 'next';
+import { Flow } from '@/components/figures';
 import InsightArticle from '@/components/InsightArticle';
 
 const source = '/insights/google-ads-for-lead-generation';
@@ -23,19 +23,7 @@ export default function Page(){return <><script type="application/ld+json" dange
   "In your CRM, record the product requested, quantity, delivery area and whether sales accepted the enquiry. The linked supplier case covers Google Ads, SEO and LinkedIn together. Use the channel recorded against each enquiry when reviewing paid-search performance.",
 ],visual:<div className="card-base p-6"><h3 className="font-montserrat font-bold mb-2">Try the same check on your account</h3><p>Pick 10 recent enquiries. For each one, check the search term, the product or service requested and the outcome of the first sales call. Which searches produced a buyer your team could actually serve?</p><div className="studio-actions"><Link className="studio-primary" href={enquiryHref(source)}>Request a Google Ads review</Link><Link className="studio-text-link" href="/case-studies/b2b-lead-gen">See the supplier’s full case study ↗</Link></div></div>},
 {label:"GOAL",title:"Start with the lead you actually want",paragraphs:["Before launching campaigns, define what counts as a valuable lead. A phone call, form submission, WhatsApp enquiry or booked consultation may have very different business value.","The campaign should be designed around the actual sales process. If every enquiry is counted equally, optimisation can favour cheap but low-quality leads."]},
-{label:"STRUCTURE",visual:<figure className="mt-8 max-w-5xl overflow-hidden rounded-2xl border border-[var(--rkd-border)] bg-[var(--rkd-card)] shadow-2xl">
-    <Image
-      src="/images/google-ads-lead-generation-mockup.svg"
-      alt="Google Ads lead generation campaign mockup showing Search, Ad, Landing Page and Lead"
-      width="1600"
-      height="900"
-      loading="lazy"
-      className="block w-full h-auto"
-    />
-    <figcaption className="px-4 py-3 text-[10px] font-mono uppercase tracking-[0.12em] text-[var(--rkd-fg-subtle)] border-t border-[var(--rkd-border)]">
-      Campaign mockup · R.K Digital Media
-    </figcaption>
-  </figure>,title:"Build campaigns around search intent",paragraphs:["Separate important themes and customer intents so budgets, ads and landing pages can be evaluated clearly. High-intent searches often deserve different treatment from broad research queries.","Use the campaign structure to make optimisation decisions easier rather than creating unnecessary fragmentation."]},
+{label:"STRUCTURE",visual:<Flow title="One search, followed to a lead" note="An example journey for an industrial supplier. If the page does not repeat what the ad promised, this is where people leave." steps={[["Search","“hydraulic seal supplier noida”"],["Ad","Names the same product and area"],["Landing page","Shows stock, sizes and a quote form"],["Lead","Part number, quantity, delivery area"]]} />,title:"Build campaigns around search intent",paragraphs:["Separate important themes and customer intents so budgets, ads and landing pages can be evaluated clearly. High-intent searches often deserve different treatment from broad research queries.","Use the campaign structure to make optimisation decisions easier rather than creating unnecessary fragmentation."]},
 {label:"TRACKING",title:"Track the conversions that matter",paragraphs:["Conversion tracking should capture meaningful actions and, where possible, distinguish qualified enquiries from simple interactions. Calls, forms and other lead actions should be tested after implementation.","A campaign cannot be reliably optimised when the account is receiving incomplete or misleading conversion signals."]},
 {label:"LANDING PAGE",title:"Make the landing page match the search",paragraphs:["The page should answer the searcher's immediate question, explain the offer clearly and provide an obvious next step. Message consistency between keyword, ad and landing page reduces friction.","For local services, location, service scope, proof and contact options should be easy to understand without forcing visitors to search through the site."]},
 {label:"OPTIMISATION",title:"Manage bids and budgets around data",paragraphs:["Budgets should follow business priorities and the amount of usable conversion data available. Early campaigns often need disciplined testing before automated bidding can be trusted with larger budgets.","Review search terms, conversion rates, cost per lead and lead quality together rather than reacting to one metric in isolation."]},

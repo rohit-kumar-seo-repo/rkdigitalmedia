@@ -216,10 +216,9 @@ export default function ServicesPage() {
   return (
     <main id="top">
       <section className="relative overflow-hidden bg-[var(--rkd-bg)] grid-pattern">
-        <div className="max-w-[80rem] mx-auto px-4 md:px-6 pt-24 md:pt-32 pb-12">
+        <div className="max-w-[80rem] mx-auto px-4 md:px-6 pt-10 md:pt-16 pb-12">
           <div className="text-xs text-[var(--rkd-fg-muted)] mb-10">Home / Services</div>
           <div className="max-w-5xl">
-            <p className="section-label mb-5">SERVICES · GROWTH SYSTEMS</p>
             <h1 className="hero-headline text-[var(--rkd-fg)] mb-7">
               Digital marketing services built around <span className="text-red-italic">business outcomes.</span>
             </h1>
@@ -237,7 +236,6 @@ export default function ServicesPage() {
 
       <section className="py-20 md:py-28 bg-[var(--rkd-bg)]">
         <div className="max-w-[80rem] mx-auto px-4 md:px-6">
-          <p className="section-label mb-4">01. OVERVIEW</p>
           <div className="grid lg:grid-cols-[0.8fr_1.2fr] gap-12 lg:gap-20">
             <h2 className="section-heading section-heading-h2">One services hub. <span className="text-red-italic">Six clear jobs to be done.</span></h2>
             <div>
@@ -252,17 +250,16 @@ export default function ServicesPage() {
         </div>
       </section>
 
-      <section id="services" className="py-20 md:py-28 bg-[var(--rkd-bg-secondary)] border-y border-[var(--rkd-border)] scroll-mt-20">
+      <section id="services" className="paper py-16 md:py-24 scroll-mt-20">
         <div className="max-w-[80rem] mx-auto px-4 md:px-6">
-          <p className="section-label mb-4">02. SERVICES</p>
-          <h2 className="section-heading section-heading-h2 max-w-4xl mb-12">Six capabilities. <span className="text-red-italic">No filler.</span></h2>
+          <h2 className="section-heading section-heading-h2 max-w-4xl mb-12">What we can <span className="text-red-italic">help with.</span></h2>
           <div className="divide-y divide-[var(--rkd-border)] border-y border-[var(--rkd-border)]">
             {services.map((service) => (
               <Link href={service.slug} key={service.number} className="group grid md:grid-cols-[70px_1fr_1.2fr_120px] gap-5 md:gap-8 py-8 md:py-10 items-start">
                 <span className="font-mono text-xs text-[var(--rkd-primary)]">{service.number}</span>
                 <div>
                   <h3 className="section-heading section-heading-h3 group-hover:text-[var(--rkd-primary)] transition-colors">{service.title}</h3>
-                  <p className="text-xs uppercase tracking-wider text-[var(--rkd-fg-muted)] mt-2">{service.intent}</p>
+                  <p className="text-sm text-[var(--rkd-fg-muted)] mt-2">{service.intent}</p>
                 </div>
                 <div>
                   <p className="text-sm text-[var(--rkd-fg-muted)] leading-relaxed">{service.description}</p>
@@ -277,45 +274,23 @@ export default function ServicesPage() {
         </div>
       </section>
 
-      <section className="py-20 md:py-28 bg-[var(--rkd-bg)]">
+      <section className="py-16 md:py-24 bg-[var(--rkd-bg)]">
         <div className="max-w-[80rem] mx-auto px-4 md:px-6">
-          <p className="section-label mb-4">03. OUTCOMES</p>
-          <h2 className="section-heading section-heading-h2 max-w-4xl mb-12">What these services are designed to <span className="text-red-italic">unlock.</span></h2>
-          <div className="grid md:grid-cols-2 gap-px bg-[var(--rkd-border)]">
-            {[
-              ['More qualified demand', 'Search, paid acquisition and local visibility focused on the customers and queries that matter to the business.'],
-              ['A website that supports acquisition', 'Clear positioning, useful landing pages, technical foundations, mobile UX and measurable conversion paths.'],
-              ['A recoverable advertising system', 'When Google Ads is suspended, diagnosis and compliance work comes before another blind appeal or replacement account.'],
-              ['Less manual lead handling', 'Automation can capture, qualify, route and follow up with leads while keeping human review where it matters.'],
-            ].map(([title,text]) => (
-              <article key={title} className="bg-[var(--rkd-bg)] p-7 md:p-9">
-                <h3 className="section-heading section-heading-h3 mb-4">{title}</h3>
-                <p className="text-sm text-[var(--rkd-fg-muted)] leading-relaxed">{text}</p>
-              </article>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <section className="py-20 md:py-28 bg-[var(--rkd-bg-secondary)] border-y border-[var(--rkd-border)]">
-        <div className="max-w-[80rem] mx-auto px-4 md:px-6">
-          <p className="section-label mb-4">04. HOW IT WORKS</p>
           <h2 className="section-heading section-heading-h2 max-w-4xl mb-12">A straightforward engagement from <span className="text-red-italic">audit to execution.</span></h2>
-          <div className="grid md:grid-cols-5 gap-px bg-[var(--rkd-border)]">
+          <div className="grid md:grid-cols-2 lg:grid-cols-5 gap-px bg-[var(--rkd-border)]">
             {[
               ['01','Audit','Understand the business, market, current channels and the constraint.'],
               ['02','Prioritise','Identify the highest-impact work instead of starting everything at once.'],
               ['03','Build','Implement campaigns, pages, profiles, tracking or workflows according to scope.'],
               ['04','Measure','Track the agreed business KPIs and diagnose what is moving or stuck.'],
               ['05','Improve','Use evidence to refine the next cycle of work.'],
-            ].map(([n,t,x]) => <div key={n} className="bg-[var(--rkd-bg-secondary)] p-6 md:p-7"><span className="font-mono text-xs text-[var(--rkd-primary)]">{n}</span><h3 className="section-heading section-heading-h3 mt-6 mb-3">{t}</h3><p className="text-sm text-[var(--rkd-fg-muted)] leading-relaxed">{x}</p></div>)}
+            ].map(([n,t,x]) => <div key={n} className="md:last:col-span-2 lg:last:col-span-1 bg-[var(--rkd-bg-secondary)] p-6 md:p-7"><span className="font-mono text-xs text-[var(--rkd-primary)]">{n}</span><h3 className="section-heading section-heading-h3 mt-6 mb-3">{t}</h3><p className="text-sm text-[var(--rkd-fg-muted)] leading-relaxed">{x}</p></div>)}
           </div>
         </div>
       </section>
 
-      <section className="py-20 md:py-28 bg-[var(--rkd-bg)]">
+      <section className="paper py-16 md:py-24">
         <div className="max-w-[80rem] mx-auto px-4 md:px-6">
-          <p className="section-label mb-4">05. USE CASES</p>
           <h2 className="section-heading section-heading-h2 max-w-4xl mb-12">Where different businesses <span className="text-red-italic">start.</span></h2>
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-5">
             {[
@@ -325,14 +300,13 @@ export default function ServicesPage() {
               ['Suspended advertiser','Google Ads Suspension Recovery','When the immediate problem is policy, account trust or repeated disapprovals.'],
               ['Lead-heavy business','AI Automation + CRM','When enquiries arrive but response, qualification and routing are too manual.'],
               ['Growing business','A connected combination','When search, paid acquisition, website and follow-up need to work as one customer journey.'],
-            ].map(([title,servicesUsed,text]) => <article key={title} className="card-base"><h3 className="section-heading section-heading-h3">{title}</h3><p className="text-xs uppercase tracking-wider text-[var(--rkd-primary)] mt-3">{servicesUsed}</p><p className="text-sm text-[var(--rkd-fg-muted)] leading-relaxed mt-4">{text}</p></article>)}
+            ].map(([title,servicesUsed,text]) => <article key={title} className="card-base"><h3 className="section-heading section-heading-h3">{title}</h3><p className="text-sm font-semibold text-[var(--rkd-primary)] mt-3">{servicesUsed}</p><p className="text-sm text-[var(--rkd-fg-muted)] leading-relaxed mt-4">{text}</p></article>)}
           </div>
         </div>
       </section>
 
       <section className="py-20 md:py-28 bg-[var(--rkd-bg-secondary)] border-y border-[var(--rkd-border)]">
         <div className="max-w-[80rem] mx-auto px-4 md:px-6">
-          <p className="section-label mb-4">06. PROOF</p>
           <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-12">
             <h2 className="section-heading section-heading-h2 max-w-4xl">Real case studies. <span className="text-red-italic">Not hypothetical results.</span></h2>
             <Link href="/case-studies" className="btn-secondary">View all work <ArrowRight className="w-4 h-4" /></Link>
@@ -350,23 +324,8 @@ export default function ServicesPage() {
         </div>
       </section>
 
-      <section className="py-20 md:py-28 bg-[var(--rkd-bg)]">
-        <div className="max-w-[80rem] mx-auto px-4 md:px-6">
-          <p className="section-label mb-4">07. WHAT WE BRING TO THE TABLE</p>
-          <h2 className="section-heading section-heading-h2 max-w-4xl mb-12">A practical stack for <span className="text-red-italic">search, acquisition and follow-up.</span></h2>
-          <div className="grid md:grid-cols-3 gap-5">
-            {[
-              ['Search','SEO strategy, technical SEO, local search, Google Business Profile management, content and search-intent mapping.'],
-              ['Paid acquisition','Google Ads strategy, account structure, conversion tracking, campaign optimisation and suspension recovery.'],
-              ['Systems','Web development, analytics, CRM workflows, n8n automation, lead routing and operational follow-up.'],
-            ].map(([title,text]) => <article key={title} className="card-base"><h3 className="section-heading section-heading-h3 mb-4">{title}</h3><p className="text-sm text-[var(--rkd-fg-muted)] leading-relaxed">{text}</p></article>)}
-          </div>
-        </div>
-      </section>
-
       <section className="py-20 md:py-28 bg-[var(--rkd-bg-secondary)] border-y border-[var(--rkd-border)]">
         <div className="max-w-[80rem] mx-auto px-4 md:px-6">
-          <p className="section-label mb-4">08. CLIENT FEEDBACK</p>
           <h2 className="section-heading section-heading-h2 max-w-4xl mb-10">What businesses say about <span className="text-red-italic">working with us.</span></h2>
           <GoogleReviews />
         </div>
@@ -374,7 +333,6 @@ export default function ServicesPage() {
 
       <section className="py-16 md:py-20 bg-[var(--rkd-bg-secondary)] border-y border-[var(--rkd-border)]">
         <div className="max-w-5xl mx-auto px-4 md:px-6">
-          <p className="section-label mb-4">SPECIALIST SUPPORT</p>
           <div className="grid md:grid-cols-[1fr_auto] gap-6 md:items-center">
             <div>
               <h2 className="section-heading section-heading-h2 mb-4">Need help with a suspended Google Ads account?</h2>
@@ -385,24 +343,21 @@ export default function ServicesPage() {
         </div>
       </section>
 
-      <section className="py-20 md:py-28 bg-[var(--rkd-bg)]">
+      <section className="paper py-16 md:py-24">
         <div className="max-w-4xl mx-auto px-4 md:px-6">
-          <p className="section-label mb-4">09. FAQ</p>
           <h2 className="section-heading section-heading-h2 mb-10">Questions businesses ask <span className="text-red-italic">before starting.</span></h2>
           <div className="space-y-4">
-            {faqs.map((faq,index) => <details key={faq.question} className="group border-b border-[var(--rkd-border)] py-5"><summary className="cursor-pointer list-none flex justify-between gap-6 font-montserrat font-semibold text-[var(--rkd-fg)]"><span><span className="font-mono text-xs text-[var(--rkd-primary)] mr-4">0{index+1}</span>{faq.question}</span><span className="text-[var(--rkd-primary)]">+</span></summary><p className="mt-4 pl-9 text-sm text-[var(--rkd-fg-muted)] leading-relaxed max-w-3xl">{faq.answer}</p></details>)}
+            {faqs.map(faq => <details key={faq.question} className="group border-b border-[var(--rkd-border)] py-5"><summary className="cursor-pointer list-none flex justify-between gap-6 font-montserrat font-semibold text-[var(--rkd-fg)]"><span>{faq.question}</span><span className="text-[var(--rkd-primary)]">+</span></summary><p className="mt-4 text-sm text-[var(--rkd-fg-muted)] leading-relaxed max-w-3xl">{faq.answer}</p></details>)}
           </div>
         </div>
       </section>
 
-      <section className="py-24 md:py-36 bg-[var(--rkd-bg-secondary)] border-y border-[var(--rkd-border)] text-center">
+      <section className="py-20 md:py-28 bg-[var(--rkd-bg-secondary)] border-y border-[var(--rkd-border)] text-center">
         <div className="max-w-4xl mx-auto px-4 md:px-6">
-          <p className="section-label mb-4">NEXT STEP</p>
           <h2 className="hero-headline text-[var(--rkd-fg)] mb-7">Know the problem. <span className="text-red-italic">Start with the right service.</span></h2>
           <p className="hero-subheadline mx-auto mb-9">Tell us what is holding growth back. We can start with the relevant audit and define the next step before you commit to a larger engagement.</p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center"><Link href="/contact" className="btn-primary">Book a Strategy Call <ArrowRight className="w-5 h-5" /></Link><Link href="/case-studies" className="btn-secondary">See Client Work</Link></div>
-          <p className="hero-status mt-7">NO PRESSURE · CLEAR SCOPE · MEASURABLE WORK</p>
-        </div>
+                  </div>
       </section>
     </main>
   );

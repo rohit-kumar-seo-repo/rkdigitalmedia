@@ -1,10 +1,11 @@
 import { enquiryHref } from '@/lib/service-finder';
+import Image from 'next/image';
 import Link from 'next/link';
 import RelatedLinks from '@/components/RelatedLinks';
 import type { ReactNode } from 'react';
-import { ArrowLeft, ArrowRight, Clock } from 'lucide-react';
+import { ArrowLeft, ArrowRight, Clock, MessageCircle, Phone } from 'lucide-react';
 
-export type ArticleSection={label:string;title:string;paragraphs?:string[];bullets?:string[];subsections?:{title:string;paragraphs?:string[];bullets?:string[]}[];callout?:{title:string;text:string};visual?:ReactNode};
+export type ArticleSection={label:string;title:string;paragraphs?:string[];bullets?:string[];subsections?:{title:string;paragraphs?:string[];bullets?:string[]}[];callout?:{title:string;text:string};visual?:ReactNode;after?:string[]};
 export type InsightArticleProps={category:string;location?:string;title:string;intro:string;readTime:string;updated:string;toc:string[];sections:ArticleSection[];ctaTitle?:string;ctaText?:string;review?:{source:string;href:string;label:string}};
 
 type ContextualLinkRule={phrase:string;href:string};
@@ -39,7 +40,17 @@ const contextualLinkRules:Record<string,ContextualLinkRule[]> = {
   ],
 };
 
+/** Text written with [label](href) links. */
+function withLinks(text:string){
+  return text.split(/(\[[^\]]+\]\([^)]+\))/).map((part,i)=>{
+    const link=part.match(/^\[([^\]]+)\]\(([^)]+)\)$/);
+    if(!link) return part;
+    return link[2].startsWith('http') ? <a key={i} href={link[2]} target="_blank" rel="noopener noreferrer">{link[1]}</a> : <Link key={i} href={link[2]}>{link[1]}</Link>;
+  });
+}
+
 function renderContextualParagraph(text:string, category:string, usedLinks:Set<string>, title:string){
+  if(text.includes('](')) return withLinks(text);
   if(title.toLowerCase().includes('suspension') || title.toLowerCase().includes('circumventing') || title.toLowerCase().includes('suspicious payment')) return text;
   const rules=contextualLinkRules[category] || [];
   const normalizedTitle=title.toLowerCase().replace(/[^a-z0-9]+/g,'-');
@@ -52,7 +63,7 @@ function renderContextualParagraph(text:string, category:string, usedLinks:Set<s
   const index=text.toLowerCase().indexOf(rule.phrase.toLowerCase());
   if(index<0) return text;
   usedLinks.add(rule.href);
-  return <>{text.slice(0,index)}<Link href={rule.href} className="text-[var(--rkd-primary)] underline underline-offset-4">{text.slice(index,index+rule.phrase.length)}</Link>{text.slice(index+rule.phrase.length)}</>;
+  return <>{text.slice(0,index)}<Link href={rule.href}>{text.slice(index,index+rule.phrase.length)}</Link>{text.slice(index+rule.phrase.length)}</>;
 }
 
 function getServiceHref(category:string,title:string){
@@ -81,9 +92,12 @@ function getRelatedResources(category:string,title:string){
 
 
     const items=[
+      ['/insights/google-ads-management-cost-india','Google Ads cost calculator and agency fees in India'],
       ['/services/google-ads','Google Ads Services'],
+      ['/insights/negative-keywords-google-ads-examples','Negative keywords: examples from 4,866 real searches'],
+      ['/insights/google-ads-smart-campaign-vs-performance-max-vs-search','Smart, Performance Max or Search: what each one cost'],
+      ['/insights/salon-advertising-google-ads-cost','Salon advertising on Google: real costs'],
       ['/insights/google-ads-campaign-types','Google Ads Campaign Types'],
-      ['/insights/google-ads-management-cost-india','Google Ads Management Cost in India'],
       ['/insights/google-ads-for-small-businesses','Google Ads for Small Businesses'],
       ['/insights/google-ads-for-lead-generation','Google Ads for Lead Generation'],
       ['/insights/google-ads-management-services','Google Ads Management Services'],
@@ -148,7 +162,7 @@ return <main id="insight-article">
         <p className="studio-intro">{intro}</p>
         {review && <div className="studio-actions">
           <Link href={contactHref} className="studio-primary">Request a Google Ads review <ArrowRight size={16} /></Link>
-          <Link href={review.href} className="studio-text-link">{review.label} ↗</Link>
+          <Link href={review.href} className="studio-text-link">{review.label} {review.href.startsWith('#') ? '↓' : '↗'}</Link>
         </div>}
         <div className="article-byline"><Link href="/about">By Rohit Kumar</Link><span><Clock size={14} /> {readTime} read</span><span>Updated {updated}</span></div>
       </div>
@@ -157,5 +171,37 @@ return <main id="insight-article">
       </nav>
     </div>
   </div></section>
-  <section className="article-shell"><article className="article-body">
-<div className="space-y-14 md:space-y-20">{sections.map((s,i)=><section id={`section-${i}`} key={s.title} className="scroll-mt-28"><p className="section-label mb-3">{String(i+1).padStart(2,'0')} — {s.label}</p><h2 className="font-montserrat font-extrabold text-[var(--rkd-fg)] mb-5 tracking-[-0.02em]" style={{fontSize:'clamp(1.75rem,3vw,2.5rem)',lineHeight:'1.15'}}>{s.title}</h2>{s.paragraphs?.map(p=><p key={p} className="mb-5 text-[15px] md:text-[16px] leading-8 text-[var(--rkd-fg-muted)]">{renderContextualParagraph(p,category,usedLinks,title)}</p>)}{s.bullets&&<ul className="mb-6 space-y-3 pl-5 list-disc marker:text-[var(--rkd-primary)] text-[15px] md:text-[16px] leading-7 text-[var(--rkd-fg-muted)]">{s.bullets.map(b=><li key={b}>{b}</li>)}</ul>}{s.subsections?.map(sub=><div key={sub.title} className="mb-8"><h3 className="font-montserrat font-bold text-[var(--rkd-fg)] mb-3" style={{fontSize:'clamp(1.15rem,2vw,1.4rem)',lineHeight:'1.25'}}>{sub.title}</h3>{sub.paragraphs?.map(p=><p key={p} className="mb-4 text-[15px] md:text-[16px] leading-8 text-[var(--rkd-fg-muted)]">{renderContextualParagraph(p,category,usedLinks,title)}</p>)}{sub.bullets&&<ul className="space-y-3 pl-5 list-disc marker:text-[var(--rkd-primary)] text-[15px] md:text-[16px] leading-7 text-[var(--rkd-fg-muted)]">{sub.bullets.map(b=><li key={b}>{b}</li>)}</ul>}</div>)}{s.visual&&<div className="my-8">{s.visual}</div>}{s.callout&&<div className="card-base p-6 my-7 border-l-2 border-l-[var(--rkd-primary)]"><p className="font-montserrat font-bold text-[var(--rkd-fg)] mb-2">{s.callout.title}</p><p className="text-[14px] leading-7 text-[var(--rkd-fg-muted)]">{s.callout.text}</p></div>}</section>)}{relatedResources.length>0&&<div className="mb-12"><p className="section-label mb-4">RELATED RESOURCES</p><RelatedLinks items={relatedResources}/></div>}<div className="relative overflow-hidden rounded-xl border border-[var(--rkd-border)] bg-[var(--rkd-card)] p-7 md:p-10"><div className="absolute top-0 right-0 h-40 w-40 rounded-full bg-[var(--primary)] opacity-[0.08] blur-3xl"/><p className="section-label mb-3">NEXT STEP</p><h2 className="font-montserrat font-extrabold text-[var(--rkd-fg)] mb-4" style={{fontSize:'clamp(1.6rem,3vw,2.25rem)'}}>{ctaTitle}</h2><p className="text-[14px] md:text-[15px] leading-7 text-[var(--rkd-fg-muted)] max-w-2xl">{ctaText}</p><Link href={contactHref} className="btn-primary inline-flex mt-6 group">{review ? 'Request a Google Ads review' : serviceHref.startsWith('http') ? 'Visit the specialist recovery site' : 'Discuss your requirements'} <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1"/></Link></div><div className="pt-2 flex flex-wrap items-center justify-between gap-4 border-t border-[var(--rkd-border)]"><Link href="/insights" className="btn-secondary text-sm"><ArrowLeft className="w-4 h-4"/> All Insights</Link><span className="text-[10px] font-mono uppercase tracking-[0.12em] text-[var(--rkd-fg-muted)]">R.K Digital Media · Insights</span></div></div></article></section></main>}
+  <section className="article-shell paper"><div className="article-columns">
+    <article className="article-body">
+      {sections.map((s,i)=><section id={`section-${i}`} key={s.title}>
+        <h2>{s.title}</h2>
+        {s.paragraphs?.map(p=><p key={p}>{renderContextualParagraph(p,category,usedLinks,title)}</p>)}
+        {s.bullets&&<ul>{s.bullets.map(b=><li key={b}>{withLinks(b)}</li>)}</ul>}
+        {s.subsections?.map(sub=><div key={sub.title}><h3>{sub.title}</h3>
+          {sub.paragraphs?.map(p=><p key={p}>{renderContextualParagraph(p,category,usedLinks,title)}</p>)}
+          {sub.bullets&&<ul>{sub.bullets.map(b=><li key={b}>{withLinks(b)}</li>)}</ul>}
+        </div>)}
+        {s.visual&&<div className="article-visual">{s.visual}</div>}
+        {s.after?.map(p=><p key={p}>{renderContextualParagraph(p,category,usedLinks,title)}</p>)}
+        {s.callout&&<aside className="article-callout"><strong>{s.callout.title}</strong><p>{s.callout.text}</p></aside>}
+      </section>)}
+      <div className="article-author">
+        <Image src="/images/founder-rohit-kumar-clean.webp" alt="Rohit Kumar" width={84} height={84} unoptimized />
+        <p><strong>Written by Rohit Kumar</strong>Founder of R.K Digital Media, Greater Noida. Certified by Google in Search, Display and AI-powered Performance Ads. <Link href="/about#certifications">See the certificates</Link></p>
+      </div>
+      <div className="article-cta">
+        <h2>{ctaTitle}</h2><p>{ctaText}</p>
+        <div><Link href={contactHref} className="studio-primary">{review ? 'Request a Google Ads review' : serviceHref.startsWith('http') ? 'Visit the specialist recovery site' : 'Discuss your requirements'} <ArrowRight size={17}/></Link>
+          <a href="tel:+919871530594" className="studio-text-link"><Phone size={16}/> +91 98715 30594</a></div>
+      </div>
+      {relatedResources.length>0&&<div className="article-related"><h2>Read next</h2><RelatedLinks items={relatedResources}/></div>}
+      <Link href="/insights" className="studio-text-link"><ArrowLeft size={16}/> All guides</Link>
+    </article>
+    <aside className="article-rail" aria-label="Guide contents and contact">
+      <nav aria-label="Jump to a section"><ol>{toc.map((item,i)=><li key={item}><a href={`#section-${i}`}>{item}</a></li>)}</ol></nav>
+      <div><strong>Rather ask a person?</strong><p>We answer calls and WhatsApp every day, 10 am to 8 pm.</p>
+        <a href="tel:+919871530594" className="studio-primary"><Phone size={16}/> Call us</a>
+        <a href="https://wa.me/919871530594" target="_blank" rel="noopener noreferrer" className="studio-text-link"><MessageCircle size={16}/> WhatsApp</a></div>
+    </aside>
+  </div></section>
+</main>}

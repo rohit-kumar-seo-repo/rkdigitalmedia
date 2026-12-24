@@ -146,6 +146,20 @@ const data: ServicePillarData = {
   ],
   "relatedResources": [
     {
+      "eyebrow": "FREE CALCULATOR",
+      "title": "What would your budget buy?",
+      "text": "Pick your type of business and a monthly budget to see the clicks and enquiries it could bring, using Google's price ranges for India.",
+      "href": "/insights/google-ads-management-cost-india#section-2",
+      "label": "Open the cost calculator"
+    },
+    {
+      "eyebrow": "REAL COSTS",
+      "title": "Smart, Performance Max or Search?",
+      "text": "What each campaign type paid for a call tap in seven Indian salon and spa accounts, and which one we would start with.",
+      "href": "/insights/google-ads-smart-campaign-vs-performance-max-vs-search",
+      "label": "Compare the costs"
+    },
+    {
       "eyebrow": "2026 CONVERSION CHANGES",
       "title": "Google Ads Offline Conversions: 2026 Data Manager Changes",
       "text": "What changed in June 2026, and how to measure sales-qualified leads instead of counting every form submission.",

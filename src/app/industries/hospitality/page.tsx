@@ -28,9 +28,9 @@ export default function HospitalityIndustryPage() {
           </aside>
         </div></section>
 
-        <section className="py-20 md:py-32 bg-[var(--rkd-bg-secondary)] border-y border-[var(--rkd-border)]">
-          <div className="max-w-[80rem] mx-auto px-4 md:px-6">
-            <div className="card-base max-w-3xl mx-auto">
+        <section className="paper py-16 md:py-24">
+          <div className="studio-wrap industry-plan">
+            <div>
               <h2 className="font-montserrat font-semibold text-[var(--rkd-fg)] mb-6" style={{ fontSize: 'clamp(1.75rem, 3vw, 2.5rem)', lineHeight: '1.25' }}>
                 What We Deliver for Hospitality
               </h2>
@@ -52,9 +52,8 @@ export default function HospitalityIndustryPage() {
           </div>
         </section>
 
-        <section className="py-20 md:py-32 bg-[var(--rkd-bg)]">
+        <section className="py-16 md:py-24 bg-[var(--rkd-bg)]">
           <div className="max-w-[80rem] mx-auto px-4 md:px-6 text-center">
-            <p className="section-label mb-4">READY TO SCALE?</p>
             <h2 className="font-montserrat font-semibold text-[var(--rkd-fg)] mb-8" style={{ fontSize: 'clamp(1.75rem, 3vw, 2.5rem)', lineHeight: '1.25' }}>
               Fill Your Tables
             </h2>
@@ -64,9 +63,8 @@ export default function HospitalityIndustryPage() {
             </a>
           </div>
         </section>
-      <section className="py-16 md:py-20 bg-[var(--rkd-bg)] border-t border-[var(--rkd-border)]" aria-labelledby="related-services-heading">
+      <section className="paper py-16 md:py-20" aria-labelledby="related-services-heading">
         <div className="max-w-[80rem] mx-auto px-4 md:px-6">
-          <p className="section-label mb-4">RELATED RESOURCES</p>
           <h2 id="related-services-heading" className="font-montserrat font-semibold text-[var(--rkd-fg)] mb-8" style={{ fontSize: 'clamp(1.5rem, 3vw, 2rem)', lineHeight: '1.25' }}>Explore relevant services and guides</h2>
           <nav aria-label="Related services and guides" className="grid sm:grid-cols-2 lg:grid-cols-3 gap-3">
               <Link href="/services/gmb" className="rounded-xl border border-[var(--rkd-border)] bg-[var(--rkd-card)] p-4 text-sm font-medium text-[var(--rkd-fg)] hover:border-[var(--rkd-primary)] hover:text-[var(--rkd-primary)] transition-colors">Google Business Profile Management<ArrowRight className="inline-block ml-2 h-4 w-4" aria-hidden="true" /></Link>

@@ -9,7 +9,7 @@ export const services = [
 
 export const neutralService = 'Not sure — advise me';
 
-const googleAdsGuides = ['/insights/google-ads-for-lead-generation', '/insights/google-ads-expert-delhi'];
+const googleAdsGuides = ['/insights/google-ads-for-lead-generation', '/insights/google-ads-expert-delhi', '/insights/google-ads-management-cost-india', '/insights/salon-advertising-google-ads-cost', '/insights/google-ads-smart-campaign-vs-performance-max-vs-search', '/insights/negative-keywords-google-ads-examples'];
 
 export function enquiryService(source: unknown) {
   if (typeof source !== 'string') return undefined;

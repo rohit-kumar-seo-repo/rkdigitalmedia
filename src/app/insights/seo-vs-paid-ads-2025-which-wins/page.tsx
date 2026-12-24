@@ -42,7 +42,7 @@ export default function PostPage() {
           label:"URGENCY",
           title:"When paid search makes sense",
           paragraphs:["Ads can be useful when you need to test demand quickly, promote a high-intent service or enter a new market. The trade-off is that traffic generally stops when spend stops."],
-          visual:<SeoVsPaidAdsVisual kind="timeline" />
+
         },
         {
           label:"COMPOUNDING",
@@ -69,6 +69,6 @@ export default function PostPage() {
         }
       ]}
     />
-<section className="bg-[var(--rkd-bg-secondary)] border-y border-[var(--rkd-border)]"><div className="max-w-[80rem] mx-auto px-4 md:px-6 py-12 md:py-16"><div className="max-w-[760px] mx-auto"><p className="section-label mb-4">// RELATED RESOURCES</p><div className="grid sm:grid-cols-2 gap-4"><Link href="/insights/google-ads-campaign-types" className="group card-base p-5"><span className="font-montserrat font-bold text-sm text-[var(--rkd-fg)] group-hover:text-[var(--rkd-primary)]">Google Ads Campaign Types</span></Link><Link href="/insights/google-ads-management-cost-india" className="group card-base p-5"><span className="font-montserrat font-bold text-sm text-[var(--rkd-fg)] group-hover:text-[var(--rkd-primary)]">Google Ads Management Cost in India</span></Link><Link href="/services/seo" className="group card-base p-5"><span className="font-montserrat font-bold text-sm text-[var(--rkd-fg)] group-hover:text-[var(--rkd-primary)]">SEO Services</span></Link><Link href="/services/google-ads" className="group card-base p-5"><span className="font-montserrat font-bold text-sm text-[var(--rkd-fg)] group-hover:text-[var(--rkd-primary)]">Google Ads Services</span></Link></div></div></div></section>
+<section className="paper border-t"><div className="max-w-[80rem] mx-auto px-4 md:px-6 py-12 md:py-16"><div className="max-w-[760px] mx-auto"><p className="section-label mb-4">// RELATED RESOURCES</p><div className="grid sm:grid-cols-2 gap-4"><Link href="/insights/google-ads-campaign-types" className="group card-base p-5"><span className="font-montserrat font-bold text-sm text-[var(--rkd-fg)] group-hover:text-[var(--rkd-primary)]">Google Ads Campaign Types</span></Link><Link href="/insights/google-ads-management-cost-india" className="group card-base p-5"><span className="font-montserrat font-bold text-sm text-[var(--rkd-fg)] group-hover:text-[var(--rkd-primary)]">Google Ads Management Cost in India</span></Link><Link href="/services/seo" className="group card-base p-5"><span className="font-montserrat font-bold text-sm text-[var(--rkd-fg)] group-hover:text-[var(--rkd-primary)]">SEO Services</span></Link><Link href="/services/google-ads" className="group card-base p-5"><span className="font-montserrat font-bold text-sm text-[var(--rkd-fg)] group-hover:text-[var(--rkd-primary)]">Google Ads Services</span></Link></div></div></div></section>
   </>;
 }

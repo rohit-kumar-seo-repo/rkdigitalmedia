@@ -34,11 +34,7 @@ export function About({ embedded = false }: { embedded?: boolean }) {
     <Wrapper className="rkd-about bg-[var(--rkd-bg)]">
       <section className="relative overflow-hidden border-b border-[var(--rkd-border)]">
         <div className="absolute inset-0 pointer-events-none bg-[radial-gradient(circle_at_72%_35%,rgba(232,40,43,0.13),transparent_34%)]" />
-        <div className="max-w-[80rem] mx-auto px-4 md:px-6 pt-20 md:pt-28 pb-20 md:pb-28 relative">
-          <div className="flex items-center justify-between gap-6 mb-14">
-            <p className="section-label">ABOUT R.K DIGITAL MEDIA</p>
-            <span className="font-mono text-[10px] uppercase tracking-widest text-[var(--rkd-fg-muted)]">NOIDA / NCR / INDIA</span>
-          </div>
+        <div className="max-w-[80rem] mx-auto px-4 md:px-6 py-16 md:py-24 relative">
           <div className="grid lg:grid-cols-[1.12fr_0.88fr] gap-12 lg:gap-20 items-end">
             <Heading className="hero-headline text-[var(--rkd-fg)]">
               Meet Rohit and <span className="text-red-italic">R.K Digital Media.</span>
@@ -56,7 +52,7 @@ export function About({ embedded = false }: { embedded?: boolean }) {
         </div>
       </section>
 
-      <section className="py-20 md:py-28 border-b border-[var(--rkd-border)] bg-[var(--rkd-card)]">
+      <section className="paper py-16 md:py-24">
         <div className="max-w-[80rem] mx-auto px-4 md:px-6">
           <div className="grid lg:grid-cols-[0.72fr_1.28fr] gap-10 lg:gap-20 items-center">
             <div className="relative">
@@ -73,12 +69,10 @@ export function About({ embedded = false }: { embedded?: boolean }) {
                 />
               </div>
               <div className="absolute -bottom-4 -right-2 md:right-4 bg-[var(--primary)] text-white px-4 py-3 rounded-lg shadow-[0_10px_40px_rgba(232,40,43,0.25)]">
-                <div className="font-mono text-[9px] uppercase tracking-widest">Credential</div>
-                <div className="font-montserrat font-bold text-sm mt-1">Google Ads Certified</div>
+                <div className="font-montserrat font-bold text-sm">Google Ads Certified</div>
               </div>
             </div>
             <div>
-              <p className="section-label mb-4">01A. THE FOUNDER</p>
               <h2 className="section-heading section-heading-h2 mb-6">Built by <span className="text-red-italic">Rohit Kumar.</span></h2>
               <div className="space-y-5 text-[var(--rkd-fg-muted)] leading-relaxed max-w-2xl">
                 <p>Rohit Kumar is the founder of R.K Digital Media and works directly with business owners on SEO, Google Ads, Google Business Profile optimisation, website development and advertising recovery.</p>
@@ -121,10 +115,10 @@ export function About({ embedded = false }: { embedded?: boolean }) {
         </div>
       </section>
 
-      <section className="py-20 md:py-28">
+      <section className="paper py-16 md:py-24">
         <div className="max-w-[80rem] mx-auto px-4 md:px-6">
-          <div className="grid lg:grid-cols-[0.7fr_1.3fr] gap-12 lg:gap-24">
-            <div><p className="section-label mb-4">01. WHY WE EXIST</p><h2 className="section-heading section-heading-h2">The problem is rarely <span className="text-red-italic">one channel.</span></h2></div>
+          <div className="grid lg:grid-cols-[0.7fr_1.3fr] gap-8 lg:gap-24">
+            <div><h2 className="section-heading section-heading-h2">The problem is rarely <span className="text-red-italic">one channel.</span></h2></div>
             <div className="space-y-6 text-body-lg text-[var(--rkd-fg-muted)] leading-relaxed">
               <p>Businesses often end up with separate people for SEO, Google Ads, websites, local search and follow-up. Each person can do their job while the system still fails to produce a coherent acquisition path.</p>
               <p>Search traffic can land on a weak page. Paid campaigns can send expensive clicks to the wrong destination. A strong Google Business Profile can sit beside a website that does not convert. Leads can arrive without a reliable follow-up process.</p>
@@ -137,7 +131,6 @@ export function About({ embedded = false }: { embedded?: boolean }) {
 
       <section className="py-20 md:py-28 bg-[var(--rkd-bg-secondary)] border-y border-[var(--rkd-border)]">
         <div className="max-w-[80rem] mx-auto px-4 md:px-6">
-          <p className="section-label mb-4">02. WHAT WE DO</p>
           <div className="grid lg:grid-cols-[0.7fr_1.3fr] gap-12 lg:gap-20 mb-12">
             <h2 className="section-heading section-heading-h2">Six capabilities. <span className="text-red-italic">One system.</span></h2>
             <p className="text-[var(--rkd-fg-muted)] leading-relaxed max-w-2xl">The service mix is deliberately focused. Each capability exists because it can affect a different part of the acquisition or operational journey.</p>
@@ -153,10 +146,10 @@ export function About({ embedded = false }: { embedded?: boolean }) {
         </div>
       </section>
 
-      <section className="py-20 md:py-28">
+      <section className="paper py-16 md:py-24">
         <div className="max-w-[80rem] mx-auto px-4 md:px-6">
-          <p className="section-label mb-4">03. HOW WE WORK</p>
-          <div className="grid lg:grid-cols-4 gap-6">
+          <h2 className="section-heading section-heading-h2 mb-10">How a project <span className="text-red-italic">moves.</span></h2>
+          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
             {process.map(([n,title,text])=><div key={n} className="border-t border-[var(--rkd-border)] pt-6"><span className="font-mono text-xs text-[var(--rkd-primary)]">{n}</span><h3 className="font-montserrat font-bold text-xl text-[var(--rkd-fg)] mt-5 mb-3">{title}</h3><p className="text-sm text-[var(--rkd-fg-muted)] leading-relaxed">{text}</p></div>)}
           </div>
         </div>
@@ -164,7 +157,7 @@ export function About({ embedded = false }: { embedded?: boolean }) {
 
       <section className="py-20 md:py-28 bg-[var(--rkd-bg-secondary)] border-y border-[var(--rkd-border)]">
         <div className="max-w-[80rem] mx-auto px-4 md:px-6">
-          <p className="section-label mb-4">04. OPERATING PRINCIPLES</p>
+          <h2 className="section-heading section-heading-h2 mb-10">What you can hold us to.</h2>
           <div className="grid md:grid-cols-2 gap-px bg-[var(--rkd-border)]">
             {principles.map(([title,text])=><div key={title} className="bg-[var(--rkd-bg-secondary)] p-7 md:p-10"><div className="flex gap-4"><Check className="w-5 h-5 mt-1 text-[var(--rkd-primary)] shrink-0" /><div><h3 className="font-montserrat font-bold text-lg text-[var(--rkd-fg)] mb-2">{title}</h3><p className="text-sm text-[var(--rkd-fg-muted)] leading-relaxed">{text}</p></div></div></div>)}
           </div>
@@ -174,7 +167,7 @@ export function About({ embedded = false }: { embedded?: boolean }) {
       <section className="py-20 md:py-32">
         <div className="max-w-[80rem] mx-auto px-4 md:px-6">
           <div className="grid lg:grid-cols-[1fr_1fr] gap-12 lg:gap-24 items-end">
-            <div><p className="section-label mb-4">05. BASED IN GREATER NOIDA</p><h2 className="section-heading section-heading-h2">Local understanding. <span className="text-red-italic">Wider reach.</span></h2></div>
+            <div><h2 className="section-heading section-heading-h2">Local understanding. <span className="text-red-italic">Wider reach.</span></h2></div>
             <div className="space-y-5 text-[var(--rkd-fg-muted)] leading-relaxed">
               <p>Our primary market is Noida, Greater Noida, Ghaziabad and Delhi NCR, while the same systems can support businesses outside the region.</p>
               <p>For local businesses, that means strategy can account for service areas, location intent, Maps visibility and the competitive landscape around the customer.</p>
@@ -185,7 +178,7 @@ export function About({ embedded = false }: { embedded?: boolean }) {
       </section>
 
       <section className="py-20 md:py-32 bg-[var(--rkd-bg-secondary)] border-y border-[var(--rkd-border)]">
-        <div className="max-w-[80rem] mx-auto px-4 md:px-6"><div className="max-w-4xl"><p className="section-label mb-5">NEXT STEP</p><h2 className="section-heading section-heading-h2 mb-6">Let&apos;s start with the <span className="text-red-italic">actual problem.</span></h2><p className="text-body-lg text-[var(--rkd-fg-muted)] leading-relaxed max-w-2xl mb-8">Tell us what is limiting growth right now. We’ll review the situation and explain what we would investigate first.</p><Link href="/contact" className="btn-primary group inline-flex">Talk to R.K Digital Media <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" /></Link></div></div>
+        <div className="max-w-[80rem] mx-auto px-4 md:px-6"><div className="max-w-4xl"><h2 className="section-heading section-heading-h2 mb-6">Let&apos;s start with the <span className="text-red-italic">actual problem.</span></h2><p className="text-body-lg text-[var(--rkd-fg-muted)] leading-relaxed max-w-2xl mb-8">Tell us what is limiting growth right now. We’ll review the situation and explain what we would investigate first.</p><Link href="/contact" className="btn-primary group inline-flex">Talk to R.K Digital Media <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" /></Link></div></div>
       </section>
     </Wrapper>
   );

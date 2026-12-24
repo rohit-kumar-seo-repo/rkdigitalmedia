@@ -6,6 +6,7 @@ import { SiteHeaderChrome, SiteFooterChrome } from '@/components/SiteChrome';
 import GoogleAnalytics from '@/components/GoogleAnalytics';
 import './globals.css';
 import './studio.css';
+import './paper.css';
 
 const montserrat = Montserrat({
   subsets: ['latin'],

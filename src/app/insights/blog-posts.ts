@@ -2,6 +2,33 @@ import type { Metadata } from 'next';
 
 const blogPosts = [
   {
+    slug: 'google-ads-smart-campaign-vs-performance-max-vs-search',
+    title: 'Google Ads Smart Campaign, Performance Max or Search: What Each One Cost',
+    excerpt: 'Google now points new advertisers from Smart campaigns to Performance Max. We compare what all three paid for a call in seven Indian accounts.',
+    category: 'Google Ads',
+    readTime: '5 min',
+    date: '2026-12-24',
+    keywords: ['Google Ads Smart campaign', 'Smart campaign vs Performance Max', 'Performance Max vs Search campaign'],
+  },
+  {
+    slug: 'salon-advertising-google-ads-cost',
+    title: 'Salon Advertising on Google: What ₹25.7 Lakh Bought',
+    excerpt: 'Click prices, cost per call and the hours and days when customers ring, added up from seven Indian salon and spa accounts.',
+    category: 'Google Ads',
+    readTime: '6 min',
+    date: '2026-12-24',
+    keywords: ['salon advertising', 'Google Ads for salons', 'beauty parlour advertising', 'spa advertising'],
+  },
+  {
+    slug: 'negative-keywords-google-ads-examples',
+    title: 'Negative Keywords in Google Ads: Examples From 4,866 Real Searches',
+    excerpt: 'What to block, what to leave alone and where the money really went, with starter lists for five kinds of business.',
+    category: 'Google Ads',
+    readTime: '6 min',
+    date: '2026-12-24',
+    keywords: ['negative keywords in Google Ads', 'negative keyword examples', 'negative keywords list', 'search terms report'],
+  },
+  {
     slug: 'google-business-profile-ga4-integration',
     title: 'Connect Google Business Profile to GA4: What You Can Actually Measure',
     excerpt: 'Google now documents Business Profile reporting inside GA4. A field guide to connecting accounts, interpreting six-month limits and measuring local calls, visits and qualified enquiries.',
