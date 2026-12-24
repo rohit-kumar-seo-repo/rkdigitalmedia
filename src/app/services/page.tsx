@@ -215,6 +215,7 @@ const serviceSchema = {
 export default function ServicesPage() {
   return (
     <main id="top">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema) }} />
       <section className="relative overflow-hidden bg-[var(--rkd-bg)] grid-pattern">
         <div className="max-w-[80rem] mx-auto px-4 md:px-6 pt-10 md:pt-16 pb-12">
           <div className="text-xs text-[var(--rkd-fg-muted)] mb-10">Home / Services</div>

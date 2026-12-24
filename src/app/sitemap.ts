@@ -45,6 +45,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     })),
     ...indexableBlogPosts.map((post) => ({
       url: `${base}/insights/${post.slug}`,
+      lastModified: 'updated' in post ? post.updated : post.date,
       changeFrequency: 'monthly' as const,
       priority: 0.8,
     })),

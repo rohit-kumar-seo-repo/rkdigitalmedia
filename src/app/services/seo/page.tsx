@@ -6,6 +6,7 @@ export const metadata: Metadata = {
   description: "SEO company in Noida for local SEO, technical SEO, on-page optimisation and content that turns search visits into enquiries for Noida businesses.",
   alternates: { canonical: "https://rkdigitalmedia.in/services/seo" },
   openGraph: {
+    images: ['/og-image.jpg'],
     title: "SEO Company in Noida | R.K Digital Media",
     description: "SEO company in Noida for local SEO, technical SEO, on-page optimisation and content that turns search visits into enquiries for Noida businesses.",
     type: 'website',

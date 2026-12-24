@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: "Google Ads Suspension Recovery: A Practical Account Review & Appeal Guide | R.K Digital Media",
   description: "What to check before appealing a suspended Google Ads account—and what to fix so you are not simply asking Google to review the same problem again.",
   robots: { index: false, follow: true },
-  openGraph: { title: "Google Ads Suspension Recovery: A Practical Account Review & Appeal Guide", description: "What to check before appealing a suspended Google Ads account—and what to fix so you are not simply asking Google to review the same problem again.", type: 'article', locale: 'en_IN', url: "https://rkdigitalmedia.in/insights/google-ads-suspension-recovery-complete-guide", siteName: 'R.K Digital Media' },
+  openGraph: { images: ['/og-image.jpg'], title: "Google Ads Suspension Recovery: A Practical Account Review & Appeal Guide", description: "What to check before appealing a suspended Google Ads account—and what to fix so you are not simply asking Google to review the same problem again.", type: 'article', locale: 'en_IN', url: "https://rkdigitalmedia.in/insights/google-ads-suspension-recovery-complete-guide", siteName: 'R.K Digital Media' },
   alternates: { canonical: "https://rkdigitalmedia.in/insights/google-ads-suspension-recovery-complete-guide" },
 };
 
@@ -16,7 +16,7 @@ const articleSchema = {
   headline: "Google Ads Suspension Recovery: A Practical Account Review & Appeal Guide",
   description: "What to check before appealing a suspended Google Ads account—and what to fix so you are not simply asking Google to review the same problem again.",
   url: "https://rkdigitalmedia.in/insights/google-ads-suspension-recovery-complete-guide",
-  datePublished:'2026-10-01',dateModified: '2026-10-01',
+  image:'https://rkdigitalmedia.in/og-image.jpg',datePublished:'2026-10-01',dateModified: '2026-10-01',
   author:{'@type':'Person','@id':'https://rkdigitalmedia.in/#rohit-kumar',name:'Rohit Kumar',url:'https://rkdigitalmedia.in/about'},
   publisher: { '@type': 'Organization', name: 'R.K Digital Media', url: 'https://rkdigitalmedia.in' }
 };

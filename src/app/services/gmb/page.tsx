@@ -6,6 +6,7 @@ export const metadata: Metadata = {
   description: "Google Business Profile management for Noida businesses: categories, services, photos, posts, review replies and steady calls from Google Maps.",
   alternates: { canonical: "https://rkdigitalmedia.in/services/gmb" },
   openGraph: {
+    images: ['/og-image.jpg'],
     title: "Google Business Profile Management | Noida",
     description: "Google Business Profile management for Noida businesses: categories, services, photos, posts, review replies and steady calls from Google Maps.",
     type: 'website',

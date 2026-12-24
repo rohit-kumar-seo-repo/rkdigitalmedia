@@ -5,7 +5,7 @@ import InsightVisual from '@/components/InsightVisual';
 export const metadata: Metadata = {
   title: "GMB Optimization Checklist for Map Pack Rankings",
   description: "A practical checklist for improving a Google Business Profile without chasing mythical Map Pack hacks or stuffing keywords into every field.",
-  openGraph: { title: "Google Business Profile Optimization Checklist: What Actually Matters", description: "A practical checklist for improving a Google Business Profile without chasing mythical Map Pack hacks or stuffing keywords into every field.", type: 'article', locale: 'en_IN', url: "https://rkdigitalmedia.in/insights/gmb-optimization-map-pack-checklist-50-steps", siteName: 'R.K Digital Media' },
+  openGraph: { images: ['/og-image.jpg'], title: "Google Business Profile Optimization Checklist: What Actually Matters", description: "A practical checklist for improving a Google Business Profile without chasing mythical Map Pack hacks or stuffing keywords into every field.", type: 'article', locale: 'en_IN', url: "https://rkdigitalmedia.in/insights/gmb-optimization-map-pack-checklist-50-steps", siteName: 'R.K Digital Media' },
   alternates: { canonical: "https://rkdigitalmedia.in/insights/gmb-optimization-map-pack-checklist-50-steps" },
 };
 
@@ -15,7 +15,7 @@ const articleSchema = {
   headline: "Google Business Profile Optimization Checklist: What Actually Matters",
   description: "A practical checklist for improving a Google Business Profile without chasing mythical Map Pack hacks or stuffing keywords into every field.",
   url: "https://rkdigitalmedia.in/insights/gmb-optimization-map-pack-checklist-50-steps",
-  datePublished:'2024-12-05',dateModified: '2026-10-01',
+  image:'https://rkdigitalmedia.in/og-image.jpg',datePublished:'2024-12-05',dateModified: '2026-10-01',
   author:{'@type':'Person','@id':'https://rkdigitalmedia.in/#rohit-kumar',name:'Rohit Kumar',url:'https://rkdigitalmedia.in/about'},
   publisher: { '@type': 'Organization', name: 'R.K Digital Media', url: 'https://rkdigitalmedia.in' }
 };

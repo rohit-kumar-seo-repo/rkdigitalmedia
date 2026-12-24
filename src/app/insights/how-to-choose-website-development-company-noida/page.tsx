@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   title: 'How to Choose a Website Development Company in Noida',
   description: 'A checklist for choosing a website development company in Noida: technology, SEO, speed, mobile UX, security, ownership and long-term support.',
   keywords: ['website development company Noida','website development company in Noida','web development company Noida','website developer Noida'],
-  openGraph: { title: 'How to Choose a Website Development Company in Noida', description: 'Compare website development companies on the factors that affect search visibility, performance, ownership and business results.', type: 'article', locale: 'en_IN', url: 'https://rkdigitalmedia.in/insights/how-to-choose-website-development-company-noida', siteName: 'R.K Digital Media' },
+  openGraph: { images: ['/og-image.jpg'], title: 'How to Choose a Website Development Company in Noida', description: 'Compare website development companies on the factors that affect search visibility, performance, ownership and business results.', type: 'article', locale: 'en_IN', url: 'https://rkdigitalmedia.in/insights/how-to-choose-website-development-company-noida', siteName: 'R.K Digital Media' },
   alternates: { canonical: 'https://rkdigitalmedia.in/insights/how-to-choose-website-development-company-noida' },
 };
 
@@ -13,7 +13,7 @@ const articleSchema = {
   '@context':'https://schema.org','@type':'Article',
   headline:'How to Choose a Website Development Company in Noida',
   description:'A practical website development company selection checklist for businesses in Noida.',
-  url:'https://rkdigitalmedia.in/insights/how-to-choose-website-development-company-noida',datePublished:'2026-10-07',dateModified:'2026-10-07',
+  url:'https://rkdigitalmedia.in/insights/how-to-choose-website-development-company-noida',image:'https://rkdigitalmedia.in/og-image.jpg',datePublished:'2026-10-07',dateModified:'2026-10-07',
   author:{'@type':'Person','@id':'https://rkdigitalmedia.in/#rohit-kumar',name:'Rohit Kumar',url:'https://rkdigitalmedia.in/about'},
   publisher:{'@type':'Organization',name:'R.K Digital Media',url:'https://rkdigitalmedia.in'}
 };

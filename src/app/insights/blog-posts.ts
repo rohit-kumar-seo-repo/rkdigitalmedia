@@ -63,6 +63,7 @@ const blogPosts = [
     category: 'AI Automation',
     readTime: '2 min',
     date: '2025-01-02',
+    updated: '2026-10-01',
     keywords: ['AI lead generation automation', 'WhatsApp AI agent setup', 'n8n workflow templates', 'CRM automation for small business'],
   },
   {
@@ -72,6 +73,7 @@ const blogPosts = [
     category: 'SEO Strategy',
     readTime: '3 min',
     date: '2025-01-15',
+    updated: '2026-10-01',
     keywords: ['SEO vs PPC Greater Noida', 'SEO or Google Ads for local business', 'organic vs paid search', 'digital marketing ROI'],
   },
   {
@@ -81,6 +83,7 @@ const blogPosts = [
     category: 'Local SEO',
     readTime: '2 min',
     date: '2024-12-05',
+    updated: '2026-10-01',
     keywords: ['GMB optimization checklist', 'Google Business Profile SEO', 'Map Pack ranking factors', 'local SEO Greater Noida'],
   },
   // NEW ARTICLES ADDED
@@ -91,6 +94,7 @@ const blogPosts = [
     category: 'Google Ads',
     readTime: '3 min',
     date: '2025-01-17',
+    updated: '2026-12-03',
     keywords: ['Google Ads Expert in Delhi', 'Google Ads expert Delhi', 'Certified Google Ads professional Delhi', 'PPC expert Delhi'],
   },
 
@@ -101,6 +105,7 @@ const blogPosts = [
     category: 'Google Ads',
     readTime: '9 min',
     date: '2026-10-07',
+    updated: '2026-12-24',
     keywords: ['Google Ads management cost India', 'Google Ads management fees India', 'Google Ads agency cost', 'PPC management pricing India'],
   },
   {
@@ -110,6 +115,7 @@ const blogPosts = [
     category: 'SEO Strategy',
     readTime: '7 min',
     date: '2026-10-07',
+    updated: '2026-12-22',
     keywords: ['SEO services cost Noida', 'SEO pricing Noida', 'SEO company cost Noida', 'SEO packages Noida'],
   },
   {
@@ -175,6 +181,7 @@ const blogPosts = [
     category: 'Google Ads',
     readTime: '4 min',
     date: '2026-10-07',
+    updated: '2026-12-03',
     keywords: ['Google Ads for lead generation', 'Google Ads lead generation', 'lead generation PPC', 'Google Ads lead generation India'],
   },
   {
@@ -193,6 +200,7 @@ const blogPosts = [
     category: 'Google Ads',
     readTime: '5 min',
     date: '2026-10-07',
+    updated: '2026-12-22',
     keywords: ['Google Ads management services', 'Google Ads management', 'PPC management services', 'Google Ads agency services'],
   },
 
@@ -203,6 +211,7 @@ const blogPosts = [
     category: 'Google Ads',
     readTime: '2 min',
     date: '2025-01-17',
+    updated: '2026-10-01',
     keywords: ['type of Google Ads campaigns', 'Google Ads campaign types', 'Search vs Display vs Shopping Google Ads', 'Google PMax campaign'],
   },
 ];

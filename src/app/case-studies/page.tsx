@@ -6,7 +6,7 @@ import { ArrowRight, ArrowUpRight } from 'lucide-react';
 export const metadata: Metadata = {
   title: "Digital Marketing Case Studies | R.K Digital Media",
   description: "Case studies covering local SEO, Google Ads, B2B lead generation, Google Business Profile and healthcare marketing, with the strategy behind each one.",
-  openGraph: { title: 'Case Studies | R.K Digital Media', description: 'Selected case studies covering Google Ads, SEO, Google Business Profile, suspension recovery and digital growth work by R.K Digital Media.', type: 'website', url: 'https://rkdigitalmedia.in/case-studies' },
+  openGraph: { images: ['/og-image.jpg'], title: 'Case Studies | R.K Digital Media', description: 'Selected case studies covering Google Ads, SEO, Google Business Profile, suspension recovery and digital growth work by R.K Digital Media.', type: 'website', url: 'https://rkdigitalmedia.in/case-studies' },
   alternates: { canonical: 'https://rkdigitalmedia.in/case-studies' },
 };
 

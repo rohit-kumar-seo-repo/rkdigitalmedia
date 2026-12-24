@@ -6,6 +6,7 @@ export const metadata: Metadata = {
   description: 'A multi-location healthcare marketing case study covering Google Business Profile, local landing pages, geo-targeted Google Ads and conversion tracking.',
   alternates: { canonical: 'https://rkdigitalmedia.in/case-studies/healthcare-clinic' },
   openGraph: {
+    images: ['/og-image.jpg'],
     title: 'Healthcare Clinic Marketing Case Study | R.K Digital Media',
     description: 'A multi-location healthcare marketing case study covering Google Business Profile, local landing pages, geo-targeted Google Ads and conversion tracking.',
     type: 'article',

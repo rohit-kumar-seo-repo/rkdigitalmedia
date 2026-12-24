@@ -7,6 +7,7 @@ export const metadata: Metadata = {
   description: "Digital marketing for doctors, clinics and healthcare providers in Noida and Delhi NCR: local SEO, Google Ads, website optimisation and enquiry tracking.",
   alternates: { canonical: 'https://rkdigitalmedia.in/industries/healthcare' },
   openGraph: {
+    images: ['/og-image.jpg'],
     title: 'Digital Marketing for Doctors & Clinics | R.K Digital Media',
     description: 'Digital marketing for doctors, clinics and hospitals in Noida and Delhi NCR: local SEO, Google Ads, website optimisation and patient enquiry tracking.',
     type: 'website',

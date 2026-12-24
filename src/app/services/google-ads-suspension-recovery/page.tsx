@@ -7,6 +7,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "https://rkdigitalmedia.in/services/google-ads-suspension-recovery" },
   robots: { index: false, follow: true },
   openGraph: {
+    images: ['/og-image.jpg'],
     title: "Google Ads Suspension Support | R.K Digital Media",
     description: "Structured Google Ads suspension recovery covering account, website, billing, ad and policy review, corrective actions and appeal preparation.",
     type: 'website',

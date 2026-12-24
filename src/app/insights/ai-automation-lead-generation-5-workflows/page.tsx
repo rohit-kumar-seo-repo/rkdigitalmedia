@@ -5,7 +5,7 @@ import InsightVisual from '@/components/InsightVisual';
 export const metadata: Metadata = {
   title: "AI Automation for Lead Generation: 5 Workflows to Automate",
   description: "Five practical workflows for capturing, qualifying and following up with leads—plus where automation should stop and a human should take over.",
-  openGraph: { title: "AI Automation for Lead Generation: 5 Workflows Worth Automating", description: "Five practical workflows for capturing, qualifying and following up with leads—plus where automation should stop and a human should take over.", type: 'article', locale: 'en_IN', url: "https://rkdigitalmedia.in/insights/ai-automation-lead-generation-5-workflows", siteName: 'R.K Digital Media' },
+  openGraph: { images: ['/og-image.jpg'], title: "AI Automation for Lead Generation: 5 Workflows Worth Automating", description: "Five practical workflows for capturing, qualifying and following up with leads—plus where automation should stop and a human should take over.", type: 'article', locale: 'en_IN', url: "https://rkdigitalmedia.in/insights/ai-automation-lead-generation-5-workflows", siteName: 'R.K Digital Media' },
   alternates: { canonical: "https://rkdigitalmedia.in/insights/ai-automation-lead-generation-5-workflows" },
 };
 
@@ -15,7 +15,7 @@ const articleSchema = {
   headline: "AI Automation for Lead Generation: 5 Workflows Worth Automating",
   description: "Five practical workflows for capturing, qualifying and following up with leads—plus where automation should stop and a human should take over.",
   url: "https://rkdigitalmedia.in/insights/ai-automation-lead-generation-5-workflows",
-  datePublished:'2025-01-02',dateModified: '2026-10-01',
+  image:'https://rkdigitalmedia.in/og-image.jpg',datePublished:'2025-01-02',dateModified: '2026-10-01',
   author:{'@type':'Person','@id':'https://rkdigitalmedia.in/#rohit-kumar',name:'Rohit Kumar',url:'https://rkdigitalmedia.in/about'},
   publisher: { '@type': 'Organization', name: 'R.K Digital Media', url: 'https://rkdigitalmedia.in' }
 };

@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   description,
   keywords: ['Google Business Profile GA4 integration', 'connect Google Business Profile to Google Analytics', 'Google Maps lead tracking', 'Google Business Profile website clicks'],
   alternates: { canonical: url },
-  openGraph: { title, description, type: 'article', url, siteName: 'R.K Digital Media' },
+  openGraph: { images: ['/og-image.jpg'], title, description, type: 'article', url, siteName: 'R.K Digital Media' },
 };
 
 const articleSchema = {
@@ -20,7 +20,7 @@ const articleSchema = {
   headline: title,
   description,
   url,
-  datePublished: '2026-12-21',
+  image:'https://rkdigitalmedia.in/og-image.jpg',datePublished: '2026-12-21',
   dateModified: '2026-12-21',
   author: { '@type': 'Person', '@id': 'https://rkdigitalmedia.in/#rohit-kumar', name: 'Rohit Kumar', url: 'https://rkdigitalmedia.in/about' },
   publisher: { '@type': 'Organization', name: 'R.K Digital Media', url: 'https://rkdigitalmedia.in' },

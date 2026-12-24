@@ -28,15 +28,9 @@ const organizationSchema = {
   '@id': 'https://rkdigitalmedia.in/#organization',
   name: 'R.K Digital Media',
   alternateName: 'RK Digital Media',
-  description: 'Digital marketing agency providing Google Ads, SEO, Google Business Profile management, website development, Google Ads suspension recovery and AI automation.',
+  description: 'Digital marketing agency providing Google Ads, SEO, Google Business Profile management, website development and AI automation.',
   url: 'https://rkdigitalmedia.in',
   logo: 'https://rkdigitalmedia.in/logo.svg',
-  sameAs: [
-    'https://facebook.com/rkdigitalmedia',
-    'https://instagram.com/rkdigitalmedia',
-    'https://linkedin.com/company/rkdigitalmedia',
-    'https://twitter.com/rkdigitalmedia',
-  ],
   contactPoint: {
     '@type': 'ContactPoint',
     telephone: '+91-98715-30594',
@@ -51,7 +45,7 @@ const organizationSchema = {
     postalCode: '201016',
     addressCountry: 'IN',
   },
-  knowsAbout: ['Google Ads', 'Google Ads suspension recovery', 'SEO', 'Local SEO', 'Google Business Profile management', 'Website development', 'AI automation'],
+  knowsAbout: ['Google Ads', 'SEO', 'Local SEO', 'Google Business Profile management', 'Website development', 'AI automation'],
   areaServed: [
     'Greater Noida', 'Noida', 'Delhi', 'Ghaziabad', 'Faridabad', 'Gurugram',
     'India', 'Worldwide'
@@ -135,17 +129,6 @@ const webSiteSchema = {
   inLanguage: 'en-IN',
 };
 
-const breadcrumbSchema = (items: Array<{ name: string; url: string }>) => ({
-  '@context': 'https://schema.org',
-  '@type': 'BreadcrumbList',
-  itemListElement: items.map((item, index) => ({
-    '@type': 'ListItem',
-    position: index + 1,
-    name: item.name,
-    item: item.url,
-  })),
-});
-
 export const metadata: Metadata = {
   metadataBase: new URL('https://rkdigitalmedia.in'),
   title: {
@@ -197,13 +180,8 @@ export const metadata: Metadata = {
       },
     ],
   },
-  twitter: {
-    card: 'summary_large_image',
-    title: 'R.K Digital Media | Digital Marketing Agency in Noida',
-    description: 'Google Ads, SEO, Google Business Profile management, website development, Google Ads suspension recovery and AI automation for businesses in Noida, Greater Noida and Delhi NCR.',
-    images: ['/og-image.jpg'],
-    creator: '@rkdigitalmedia',
-  },
+  // Title, description and image come from each page's own openGraph.
+  twitter: { card: 'summary_large_image' },
 };
 
 export const viewport: Viewport = {

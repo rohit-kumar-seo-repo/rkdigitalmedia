@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   title: 'Google Ads Management Cost in India: Fees & Ad Spend',
   description: 'Google Ads management cost in India, with a free calculator: see the clicks and enquiries your budget buys, how agency fees work and what to check first.',
   keywords: ['Google Ads management cost India','Google Ads management fees India','Google Ads agency cost','PPC management pricing India','Google Ads cost calculator India'],
-  openGraph: { title: 'Google Ads Management Cost in India: What You Actually Pay For', description: 'Understand Google Ads management fees, ad spend and the work behind effective PPC management.', type: 'article', locale: 'en_IN', url: 'https://rkdigitalmedia.in/insights/google-ads-management-cost-india', siteName: 'R.K Digital Media' },
+  openGraph: { images: ['/og-image.jpg'], title: 'Google Ads Management Cost in India: What You Actually Pay For', description: 'Understand Google Ads management fees, ad spend and the work behind effective PPC management.', type: 'article', locale: 'en_IN', url: 'https://rkdigitalmedia.in/insights/google-ads-management-cost-india', siteName: 'R.K Digital Media' },
   alternates: { canonical: 'https://rkdigitalmedia.in/insights/google-ads-management-cost-india' },
 };
 
@@ -18,7 +18,7 @@ const articleSchema = {
   '@context':'https://schema.org','@type':'Article',
   headline:'Google Ads Management Cost in India: What You Actually Pay For',
   description:'A practical guide to Google Ads management cost, fees, ad spend and PPC agency responsibilities in India.',
-  url:'https://rkdigitalmedia.in/insights/google-ads-management-cost-india',datePublished:'2026-10-07',dateModified:'2026-12-24',
+  url:'https://rkdigitalmedia.in/insights/google-ads-management-cost-india',image:'https://rkdigitalmedia.in/og-image.jpg',datePublished:'2026-10-07',dateModified:'2026-12-24',
   author:{'@type':'Person','@id':'https://rkdigitalmedia.in/#rohit-kumar',name:'Rohit Kumar',url:'https://rkdigitalmedia.in/about'},
   publisher:{'@type':'Organization',name:'R.K Digital Media',url:'https://rkdigitalmedia.in'}
 };

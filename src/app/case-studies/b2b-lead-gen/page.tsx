@@ -6,6 +6,7 @@ export const metadata: Metadata = {
   description: 'A B2B lead-generation case study combining technical SEO, Google Ads, LinkedIn Ads, CRM lead scoring and buyer-intent content.',
   alternates: { canonical: 'https://rkdigitalmedia.in/case-studies/b2b-lead-gen' },
   openGraph: {
+    images: ['/og-image.jpg'],
     title: 'B2B Lead Generation Case Study | R.K Digital Media',
     description: 'A B2B lead-generation case study combining technical SEO, Google Ads, LinkedIn Ads, CRM lead scoring and buyer-intent content.',
     type: 'article',

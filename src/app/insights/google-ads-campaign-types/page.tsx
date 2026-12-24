@@ -5,12 +5,12 @@ import InsightVisual from '@/components/InsightVisual';
 export const metadata: Metadata = {
   title: "Google Ads Campaign Types: Which One Fits Your Goal?",
   description: "Search, Performance Max, Shopping, Display, Video and Demand Gen compared: which Google Ads campaign type fits your goal, data and customer journey.",
-  openGraph: { title: "Google Ads Campaign Types: Which Format Fits Your Business Goal?", description: "Search, Performance Max, Shopping, Display, Video and Demand Gen compared: which Google Ads campaign type fits your goal, data and customer journey.", type: 'article', locale: 'en_IN', url: "https://rkdigitalmedia.in/insights/google-ads-campaign-types", siteName: 'R.K Digital Media' },
+  openGraph: { images: ['/og-image.jpg'], title: "Google Ads Campaign Types: Which Format Fits Your Business Goal?", description: "Search, Performance Max, Shopping, Display, Video and Demand Gen compared: which Google Ads campaign type fits your goal, data and customer journey.", type: 'article', locale: 'en_IN', url: "https://rkdigitalmedia.in/insights/google-ads-campaign-types", siteName: 'R.K Digital Media' },
   alternates: { canonical: "https://rkdigitalmedia.in/insights/google-ads-campaign-types" },
 };
 const articleSchema = {
   '@context':'https://schema.org','@type':'Article',headline:"Google Ads Campaign Types: Which Format Fits Your Business Goal?",description:"Search, Performance Max, Shopping, Display, Video and Demand Gen compared: which Google Ads campaign type fits your goal, data and customer journey.",
-  url:"https://rkdigitalmedia.in/insights/google-ads-campaign-types",datePublished:'2025-01-17',dateModified:'2026-10-01',
+  url:"https://rkdigitalmedia.in/insights/google-ads-campaign-types",image:'https://rkdigitalmedia.in/og-image.jpg',datePublished:'2025-01-17',dateModified:'2026-10-01',
   author:{'@type':'Person','@id':'https://rkdigitalmedia.in/#rohit-kumar',name:'Rohit Kumar',url:'https://rkdigitalmedia.in/about'},publisher:{'@type':'Organization',name:'R.K Digital Media',url:'https://rkdigitalmedia.in'}
 };
 export default function PostPage(){

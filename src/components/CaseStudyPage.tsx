@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import BreadcrumbSchema from '@/components/BreadcrumbSchema';
 import { ArrowLeft, ArrowRight, ArrowUpRight } from 'lucide-react';
 
 export type CaseStudyMetric = { value: string; label: string };
@@ -24,6 +25,7 @@ export type CaseStudy = {
 export function CaseStudyPage({ study }: { study: CaseStudy }) {
   return (
     <main className="rkd-case-study">
+      <BreadcrumbSchema section="Case studies" href="/case-studies" title={`${study.title} ${study.accent}`} />
       <section className="relative overflow-hidden bg-[var(--rkd-bg)] border-b border-[var(--rkd-border)]">
         <div className="absolute inset-0 pointer-events-none bg-[radial-gradient(circle_at_75%_30%,rgba(232,40,43,0.12),transparent_34%)]" />
         <div className="max-w-[80rem] mx-auto px-4 md:px-6 pt-8 md:pt-12 pb-16 md:pb-24 relative">

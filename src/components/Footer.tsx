@@ -4,7 +4,7 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { enquiryHref } from '@/lib/service-finder';
-import { MapPin, Phone, Mail, Facebook, Instagram, Twitter, Youtube, ArrowRight, ArrowUp } from 'lucide-react';
+import { MapPin, Phone, Mail, ArrowRight, ArrowUp } from 'lucide-react';
 import { cn } from '@/lib/utils';
 import { trackEvent } from '@/lib/analytics';
 import { GooglePartnerBadge, SEO_NOTICE } from '@/components/GooglePartnerBadge';
@@ -40,13 +40,6 @@ const footerNav = {
   ],
 };
 
-const socialLinks = [
-  { icon: Facebook, href: 'https://facebook.com/rkdigitalmedia', label: 'R.K Digital Media on Facebook' },
-  { icon: Instagram, href: 'https://instagram.com/rkdigitalmedia', label: 'R.K Digital Media on Instagram' },
-  { icon: Twitter, href: 'https://twitter.com/rkdigitalmedia', label: 'R.K Digital Media on Twitter' },
-  { icon: Youtube, href: 'https://youtube.com/@rkdigitalmedia', label: 'R.K Digital Media on YouTube' },
-];
-
 export function Footer() {
   const contactHref = enquiryHref(usePathname());
   return (
@@ -65,20 +58,6 @@ export function Footer() {
             <p className="text-body text-[var(--rkd-fg-muted)] leading-relaxed mb-6 max-w-xs">
               Google Ads, SEO, websites and automation for businesses in Greater Noida and across Delhi NCR.
             </p>
-            <div className="flex gap-4">
-              {socialLinks.map((social) => (
-                <a
-                  key={social.label}
-                  href={social.href}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="w-10 h-10 rounded-xl bg-[var(--rkd-card)] border border-[var(--rkd-border)] flex items-center justify-center text-[var(--rkd-fg-muted)] hover:text-[var(--rkd-primary)] hover:border-[var(--rkd-primary)]/30 transition-all duration-300"
-                  aria-label={social.label}
-                >
-                  <social.icon className="w-5 h-5" aria-hidden="true" />
-                </a>
-              ))}
-            </div>
             {/* Clear space of at least half the badge height around it (Google Partner badge guidelines). */}
             <div className="mt-10">
               <GooglePartnerBadge size={80} />

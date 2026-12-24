@@ -4,6 +4,7 @@ export const metadata: Metadata = {
   title: 'Privacy Policy | R.K Digital Media',
   description: 'Privacy policy for R.K Digital Media. How we collect, use, and protect your data.',
   alternates: { canonical: 'https://rkdigitalmedia.in/privacy' },
+  openGraph: { title: 'Privacy Policy | R.K Digital Media', description: 'Privacy policy for R.K Digital Media. How we collect, use, and protect your data.', type: 'website', url: 'https://rkdigitalmedia.in/privacy', siteName: 'R.K Digital Media', images: ['/og-image.jpg'] },
 };
 
 export default function PrivacyPage() {

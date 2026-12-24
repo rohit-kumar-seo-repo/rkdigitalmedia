@@ -9,7 +9,7 @@ const searchCredential = googleCredentials.find(credential => credential.name ==
 export const metadata: Metadata = {
   title: "Google Ads Expert in Delhi: How to Choose One",
   description: "Hiring a Google Ads expert in Delhi? Check the Search credential, see what an account review covers, and ask how Delhi NCR enquiries are qualified.",
-  openGraph: { title: "Google Ads Expert in Delhi: How to Choose One", description: "Hiring a Google Ads expert in Delhi? Check the Search credential, see what an account review covers, and ask how Delhi NCR enquiries are qualified.", type: 'article', locale: 'en_IN', url: "https://rkdigitalmedia.in/insights/google-ads-expert-delhi", siteName: 'R.K Digital Media' },
+  openGraph: { images: ['/og-image.jpg'], title: "Google Ads Expert in Delhi: How to Choose One", description: "Hiring a Google Ads expert in Delhi? Check the Search credential, see what an account review covers, and ask how Delhi NCR enquiries are qualified.", type: 'article', locale: 'en_IN', url: "https://rkdigitalmedia.in/insights/google-ads-expert-delhi", siteName: 'R.K Digital Media' },
   twitter: {
     card: 'summary_large_image',
     title: "Google Ads Expert in Delhi: How to Choose One",
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
 };
 const articleSchema = {
   '@context':'https://schema.org','@type':'Article',headline:"Google Ads Expert in Delhi: How to Choose One",description:"Hiring a Google Ads expert in Delhi? Check the Search credential, see what an account review covers, and ask how Delhi NCR enquiries are qualified.",
-  url:"https://rkdigitalmedia.in/insights/google-ads-expert-delhi",datePublished:'2025-01-17',dateModified:'2026-12-03',
+  url:"https://rkdigitalmedia.in/insights/google-ads-expert-delhi",image:'https://rkdigitalmedia.in/og-image.jpg',datePublished:'2025-01-17',dateModified:'2026-12-03',
   author:{'@type':'Person','@id':'https://rkdigitalmedia.in/#rohit-kumar',name:'Rohit Kumar',url:'https://rkdigitalmedia.in/about'},publisher:{'@type':'Organization',name:'R.K Digital Media',url:'https://rkdigitalmedia.in'}
 };
 export default function PostPage(){

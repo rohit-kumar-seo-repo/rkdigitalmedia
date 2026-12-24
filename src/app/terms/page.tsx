@@ -4,6 +4,7 @@ export const metadata: Metadata = {
   title: 'Terms of Service | R.K Digital Media',
   description: 'Terms of service for R.K Digital Media. Governing use of our website and services.',
   alternates: { canonical: 'https://rkdigitalmedia.in/terms' },
+  openGraph: { title: 'Terms of Service | R.K Digital Media', description: 'Terms of service for R.K Digital Media. Governing use of our website and services.', type: 'website', url: 'https://rkdigitalmedia.in/terms', siteName: 'R.K Digital Media', images: ['/og-image.jpg'] },
 };
 
 export default function TermsPage() {

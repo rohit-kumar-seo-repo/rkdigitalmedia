@@ -1,6 +1,7 @@
 import { enquiryHref } from '@/lib/service-finder';
 import Image from 'next/image';
 import Link from 'next/link';
+import BreadcrumbSchema from '@/components/BreadcrumbSchema';
 import RelatedLinks from '@/components/RelatedLinks';
 import type { ReactNode } from 'react';
 import { ArrowLeft, ArrowRight, Clock, MessageCircle, Phone } from 'lucide-react';
@@ -104,9 +105,9 @@ function getRelatedResources(category:string,title:string){
       ['/insights/google-ads-agency-noida','Google Ads Agency in Noida'],
       ['/insights/ppc-services-india','PPC Services in India'],
       ['/insights/google-ads-expert-delhi','Google Ads Expert in Delhi'],
+      ['/insights/google-ads-offline-conversions-2026','Google Ads Offline Conversions'],
     ];
-    return items
-      .filter(([href])=>!normalized.includes(href.split('/').pop()!.replace(/-/g,' ')));
+    return items;
   }
 
   if(category==='LOCAL SEO'){
@@ -115,6 +116,7 @@ function getRelatedResources(category:string,title:string){
       ['/services/seo','SEO Services'],
       ['/insights/gmb-optimization-map-pack-checklist-50-steps','Google Business Profile Optimization Checklist'],
       ['/insights/google-business-profile-cost-india','Google Business Profile Management Cost in India'],
+      ['/insights/google-business-profile-ga4-integration','Google Business Profile and GA4'],
     ].filter(([href])=>!normalized.includes(href.split('/').pop()!.replace(/-/g,' ')));
   }
 
@@ -155,6 +157,7 @@ const serviceHref=getServiceHref(category,title);
 const relatedResources=getRelatedResources(category,title);
 const contactHref = review ? enquiryHref(review.source) : serviceHref.startsWith('http') ? serviceHref : '/contact';
 return <main id="insight-article">
+  <BreadcrumbSchema section="Insights" href="/insights" title={title} />
   <section className="studio-service-hero"><div className="studio-wrap">
     <nav className="studio-crumb" aria-label="Breadcrumb"><Link href="/insights" className="inline-flex items-center gap-2"><ArrowLeft size={15} /> Insights</Link></nav>
     <div className="article-heading">

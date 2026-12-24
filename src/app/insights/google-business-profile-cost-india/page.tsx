@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   title: 'Google Business Profile Management Cost in India',
   description: 'Understand what affects Google Business Profile management cost in India, what ongoing GBP work can include and how to compare local SEO proposals.',
   keywords: ['Google Business Profile management cost India','GBP management cost India','GMB management pricing India','Google Business Profile services cost'],
-  openGraph: { title: "Google Business Profile Management Cost in India", description: "Understand what affects Google Business Profile management cost in India, what ongoing GBP work can include and how to compare local SEO proposals.", type: 'article', url: "https://rkdigitalmedia.in/insights/google-business-profile-cost-india", siteName: 'R.K Digital Media' },
+  openGraph: { images: ['/og-image.jpg'], title: "Google Business Profile Management Cost in India", description: "Understand what affects Google Business Profile management cost in India, what ongoing GBP work can include and how to compare local SEO proposals.", type: 'article', url: "https://rkdigitalmedia.in/insights/google-business-profile-cost-india", siteName: 'R.K Digital Media' },
   
   alternates: { canonical: 'https://rkdigitalmedia.in/insights/google-business-profile-cost-india' },
 };
@@ -15,7 +15,7 @@ const schema = {
   headline:'Google Business Profile Management Cost in India: What Are You Paying For?',
   description:'A practical guide to understanding GBP management pricing and scope in India.',
   url:'https://rkdigitalmedia.in/insights/google-business-profile-cost-india',
-  datePublished:'2026-10-07',dateModified:'2026-10-07',
+  image:'https://rkdigitalmedia.in/og-image.jpg',datePublished:'2026-10-07',dateModified:'2026-10-07',
   author:{'@type':'Person','@id':'https://rkdigitalmedia.in/#rohit-kumar',name:'Rohit Kumar',url:'https://rkdigitalmedia.in/about'},
   publisher:{'@type':'Organization',name:'R.K Digital Media',url:'https://rkdigitalmedia.in'}
 };

@@ -7,6 +7,7 @@ export const metadata: Metadata = {
   description: "Digital marketing for hotels, restaurants, cafes and cloud kitchens: Google Business Profile, local SEO, paid campaigns, reviews and booking enquiries.",
   alternates: { canonical: 'https://rkdigitalmedia.in/industries/hospitality' },
   openGraph: {
+    images: ['/og-image.jpg'],
     title: 'Hotel & Restaurant Digital Marketing | R.K Digital Media',
     description: 'Digital marketing for hotels, restaurants, cafes and cloud kitchens: Google Business Profile, local SEO, paid campaigns and booking enquiries.',
     type: 'website',

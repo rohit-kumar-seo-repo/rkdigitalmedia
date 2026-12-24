@@ -6,6 +6,7 @@ export const metadata: Metadata = {
   description: "Website development company in Noida building fast, responsive business websites and landing pages that are SEO-ready and built to win enquiries.",
   alternates: { canonical: "https://rkdigitalmedia.in/services/web-development" },
   openGraph: {
+    images: ['/og-image.jpg'],
     title: "Website Development Company in Noida | R.K Digital Media",
     description: "Website development company in Noida building fast, responsive business websites and landing pages that are SEO-ready and built to win enquiries.",
     type: 'website',

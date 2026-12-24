@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   title: 'SEO Services Cost in Noida: What You Pay For',
   description: 'SEO services cost in Noida explained: what drives pricing, from technical SEO and content to local SEO, links and reporting, and how to compare quotes.',
   keywords: ['SEO services cost Noida','SEO pricing Noida','SEO company cost Noida','SEO packages Noida'],
-  openGraph: { title: 'SEO Services Cost in Noida: What Affects Pricing and What to Expect', description: 'A practical guide to evaluating SEO pricing in Noida based on scope, competition and business goals.', type: 'article', locale: 'en_IN', url: 'https://rkdigitalmedia.in/insights/seo-services-cost-noida', siteName: 'R.K Digital Media' },
+  openGraph: { images: ['/og-image.jpg'], title: 'SEO Services Cost in Noida: What Affects Pricing and What to Expect', description: 'A practical guide to evaluating SEO pricing in Noida based on scope, competition and business goals.', type: 'article', locale: 'en_IN', url: 'https://rkdigitalmedia.in/insights/seo-services-cost-noida', siteName: 'R.K Digital Media' },
   alternates: { canonical: 'https://rkdigitalmedia.in/insights/seo-services-cost-noida' },
 };
 
@@ -13,7 +13,7 @@ const articleSchema = {
   '@context':'https://schema.org','@type':'Article',
   headline:'SEO Services Cost in Noida: What Affects Pricing and What to Expect',
   description:'A practical guide to SEO pricing in Noida and the work that should sit behind an SEO engagement.',
-  url:'https://rkdigitalmedia.in/insights/seo-services-cost-noida',datePublished:'2026-10-07',dateModified:'2026-12-22',
+  url:'https://rkdigitalmedia.in/insights/seo-services-cost-noida',image:'https://rkdigitalmedia.in/og-image.jpg',datePublished:'2026-10-07',dateModified:'2026-12-22',
   author:{'@type':'Person','@id':'https://rkdigitalmedia.in/#rohit-kumar',name:'Rohit Kumar',url:'https://rkdigitalmedia.in/about'},
   publisher:{'@type':'Organization',name:'R.K Digital Media',url:'https://rkdigitalmedia.in'}
 };

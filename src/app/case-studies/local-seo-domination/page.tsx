@@ -6,6 +6,7 @@ export const metadata: Metadata = {
   description: 'A local SEO case study covering Google Business Profile optimisation, location pages, reviews, citations and technical SEO.',
   alternates: { canonical: 'https://rkdigitalmedia.in/case-studies/local-seo-domination' },
   openGraph: {
+    images: ['/og-image.jpg'],
     title: 'Local SEO Case Study: Home Services | R.K Digital Media',
     description: 'A local SEO case study covering Google Business Profile optimisation, location pages, reviews, citations and technical SEO.',
     type: 'article',

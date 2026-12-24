@@ -6,6 +6,7 @@ export const metadata: Metadata = {
   description: "AI and workflow automation for lead capture, qualification, CRM updates, WhatsApp follow-up and repetitive tasks, built around measurable outcomes.",
   alternates: { canonical: "https://rkdigitalmedia.in/services/ai-automation" },
   openGraph: {
+    images: ['/og-image.jpg'],
     title: "WhatsApp & AI Automation Services | R.K Digital Media",
     description: "Practical AI and workflow automation for lead capture, qualification, routing, CRM updates, follow-up and repetitive business processes.",
     type: 'website',

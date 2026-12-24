@@ -7,6 +7,7 @@ export const metadata: Metadata = {
   description: "E-commerce marketing for online stores and D2C brands: Google Shopping, Performance Max, product-page SEO, conversion optimisation and retention.",
   alternates: { canonical: 'https://rkdigitalmedia.in/industries/ecommerce' },
   openGraph: {
+    images: ['/og-image.jpg'],
     title: 'E-commerce Marketing & Shopping Ads | R.K Digital Media',
     description: 'E-commerce marketing for online stores and D2C brands: Shopping Ads, Performance Max, product SEO, conversion optimisation and retention.',
     type: 'website',

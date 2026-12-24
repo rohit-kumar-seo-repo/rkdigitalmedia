@@ -5,6 +5,7 @@ export const metadata: Metadata = {
   description: 'Answers about R.K Digital Media services, project process, pricing, Google Ads suspension reviews, SEO, websites and AI automation.',
   alternates: { canonical: 'https://rkdigitalmedia.in/faq' },
   openGraph: {
+    images: ['/og-image.jpg'],
     title: 'Frequently Asked Questions | R.K Digital Media',
     description: 'Answers about our services, process, pricing, Google Ads suspension reviews, SEO, websites and AI automation.',
     type: 'website',

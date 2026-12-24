@@ -6,6 +6,7 @@ export const metadata: Metadata = {
   description: 'How R.K Digital Media approaches Google Ads, SEO, Google Business Profile, websites, suspension recovery and AI automation from Greater Noida.',
   alternates: { canonical: 'https://rkdigitalmedia.in/about' },
   openGraph: {
+    images: ['/og-image.jpg'],
     title: 'About R.K Digital Media | Digital Marketing in Greater Noida',
     description: 'How R.K Digital Media approaches Google Ads, SEO, Google Business Profile, websites, suspension recovery and AI automation from Greater Noida.',
     type: 'website',

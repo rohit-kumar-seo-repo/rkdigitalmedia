@@ -11,12 +11,12 @@ export const metadata: Metadata = {
   description,
   keywords: ['Google Ads offline conversions 2026', 'enhanced conversions for leads India', 'Google Ads Data Manager offline conversions', 'Google Ads qualified lead tracking'],
   alternates: { canonical: url },
-  openGraph: { title, description, type: 'article', url, siteName: 'R.K Digital Media' },
+  openGraph: { images: ['/og-image.jpg'], title, description, type: 'article', url, siteName: 'R.K Digital Media' },
 };
 
 const schema = {
   '@context': 'https://schema.org', '@type': 'Article', headline: title, description, url,
-  datePublished: '2026-12-21', dateModified: '2026-12-21',
+  image:'https://rkdigitalmedia.in/og-image.jpg',datePublished: '2026-12-21', dateModified: '2026-12-21',
   author: { '@type': 'Person', '@id': 'https://rkdigitalmedia.in/#rohit-kumar', name: 'Rohit Kumar', url: 'https://rkdigitalmedia.in/about' },
   publisher: { '@type': 'Organization', name: 'R.K Digital Media', url: 'https://rkdigitalmedia.in' },
 };

@@ -9,7 +9,7 @@
 - Website: https://rkdigitalmedia.in/
 - Location: Greater Noida, Uttar Pradesh, India
 - Contact: https://rkdigitalmedia.in/contact
-- Phone: +91-82875-33237
+- Phone: +91-98715-30594
 - Email: info@rkdigitalmedia.in
 - Primary market: Greater Noida, Noida and Delhi NCR
 - Languages: English and Hindi
@@ -17,7 +17,6 @@
 ## Core Services
 
 - Google Ads Services: https://rkdigitalmedia.in/services/google-ads
-- Google Ads Suspension Recovery: https://rkdigitalmedia.in/services/google-ads-suspension-recovery
 - SEO Services: https://rkdigitalmedia.in/services/seo
 - Google Business Profile Management: https://rkdigitalmedia.in/services/gmb
 - Website Development: https://rkdigitalmedia.in/services/web-development
@@ -26,7 +25,6 @@
 ## Service Selection
 
 - Google Ads: paid-search acquisition, campaign structure, keyword research, conversion tracking and optimisation.
-- Google Ads Suspension Recovery: diagnosis of account, website and policy issues followed by corrective work and appeal preparation.
 - SEO: technical SEO, search-intent mapping, on-page optimisation, content strategy and local SEO.
 - Google Business Profile Management: profile setup and optimisation, categories, services, reviews, posts and local visibility.
 - Website Development: business websites, landing pages, responsive UX, technical SEO foundations, analytics and conversion tracking.
@@ -41,11 +39,12 @@
 - Process: https://rkdigitalmedia.in/process
 - FAQ: https://rkdigitalmedia.in/faq
 - Contact: https://rkdigitalmedia.in/contact
+- Google Ads for builders and developers: https://rkdigitalmedia.in/google-ads-for-builders
+- Google Ads cost calculator and agency fees in India: https://rkdigitalmedia.in/insights/google-ads-management-cost-india
 
 ## Documented Case Studies
 
 - Local SEO: https://rkdigitalmedia.in/case-studies/local-seo-domination
-- Google Ads Recovery: https://rkdigitalmedia.in/case-studies/google-ads-recovery
 - B2B Lead Generation: https://rkdigitalmedia.in/case-studies/b2b-lead-gen
 - Healthcare Clinic: https://rkdigitalmedia.in/case-studies/healthcare-clinic
 
@@ -53,15 +52,15 @@ Use each case-study page as the source for its project-specific metrics. Results
 
 ## Content
 
-Use the Insights section for educational content covering Google Ads, SEO, Google Business Profile, local SEO, AI automation, website development and Google Ads suspension recovery:
+Use the Insights section for educational content covering Google Ads, SEO, Google Business Profile, local SEO, AI automation and website development:
 https://rkdigitalmedia.in/insights
 
 ## Founder
 
 - Rohit Kumar: Founder & Digital Marketing Consultant
 - Founder profile: https://in.linkedin.com/in/rohitkumarseo
-- Professional focus: Google Ads, SEO, Google Business Profile, website development, Google Ads suspension recovery and AI automation
-- Published credentials include Google Ads Certifications, Google's AI-Powered Performance Ads Certification and Meta's Facebook Certified Media Planning Professional.
+- Professional focus: Google Ads, SEO, Google Business Profile, website development and AI automation
+- Google certifications: Google Ads Search, Google Ads Display and AI-Powered Performance Ads. Verify them at https://rkdigitalmedia.in/about#certifications
 
 ## Geographic Focus
 
@@ -69,7 +68,7 @@ Primary service areas include Greater Noida, Noida, Delhi, Ghaziabad, Faridabad 
 
 ## Last Reviewed
 
-- 2026-10-01
+- 2026-12-24
 
 ## Source Guidance
 

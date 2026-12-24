@@ -17,6 +17,7 @@ export const metadata: Metadata = {
   description,
   alternates: { canonical: 'https://rkdigitalmedia.in/' },
   openGraph: {
+    images: ['/og-image.jpg'],
     type: 'website',
     locale: 'en_IN',
     url: 'https://rkdigitalmedia.in/',

@@ -13,6 +13,7 @@ export const metadata: Metadata = {
   },
   alternates: { canonical: 'https://rkdigitalmedia.in/process' },
   openGraph: {
+    images: ['/og-image.jpg'],
     title: 'How We Work | R.K Digital Media',
     description: 'How a project with R.K Digital Media runs: what we check in the audit, how the plan is set, what gets built and what you see every month.',
     type: 'website',

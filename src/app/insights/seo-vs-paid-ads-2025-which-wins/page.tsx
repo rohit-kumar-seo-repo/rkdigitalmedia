@@ -6,7 +6,7 @@ import SeoVsPaidAdsVisual from '@/components/SeoVsPaidAdsVisual';
 export const metadata: Metadata = {
   title: "SEO vs Paid Ads for Greater Noida Businesses: How to Choose",
   description: "SEO and Google Ads solve different parts of the acquisition problem. Choose based on urgency, economics, search intent and operational capacity.",
-  openGraph: { title: "SEO vs Paid Ads for Greater Noida Businesses: How to Choose", description: "SEO and Google Ads solve different parts of the acquisition problem. Choose based on urgency, economics, search intent and operational capacity.", type: 'article', locale: 'en_IN', url: "https://rkdigitalmedia.in/insights/seo-vs-paid-ads-2025-which-wins", siteName: 'R.K Digital Media' },
+  openGraph: { images: ['/og-image.jpg'], title: "SEO vs Paid Ads for Greater Noida Businesses: How to Choose", description: "SEO and Google Ads solve different parts of the acquisition problem. Choose based on urgency, economics, search intent and operational capacity.", type: 'article', locale: 'en_IN', url: "https://rkdigitalmedia.in/insights/seo-vs-paid-ads-2025-which-wins", siteName: 'R.K Digital Media' },
   alternates: { canonical: "https://rkdigitalmedia.in/insights/seo-vs-paid-ads-2025-which-wins" },
 };
 
@@ -16,7 +16,7 @@ const articleSchema = {
   headline: "SEO vs Paid Ads for Greater Noida Businesses: How to Choose",
   description: "SEO and Google Ads solve different parts of the acquisition problem. Choose based on urgency, economics, search intent and operational capacity.",
   url: "https://rkdigitalmedia.in/insights/seo-vs-paid-ads-2025-which-wins",
-  datePublished:'2025-01-15',dateModified: '2026-10-01',
+  image:'https://rkdigitalmedia.in/og-image.jpg',datePublished:'2025-01-15',dateModified: '2026-10-01',
   author:{'@type':'Person','@id':'https://rkdigitalmedia.in/#rohit-kumar',name:'Rohit Kumar',url:'https://rkdigitalmedia.in/about'},
   publisher: { '@type': 'Organization', name: 'R.K Digital Media', url: 'https://rkdigitalmedia.in' }
 };
