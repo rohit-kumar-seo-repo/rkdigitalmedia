@@ -16,7 +16,7 @@ const articleSchema = {
   headline: "SEO vs Paid Ads for Greater Noida Businesses: How to Choose",
   description: "SEO and Google Ads solve different parts of the acquisition problem. Choose based on urgency, economics, search intent and operational capacity.",
   url: "https://rkdigitalmedia.in/insights/seo-vs-paid-ads-2025-which-wins",
-  image:'https://rkdigitalmedia.in/og-image.jpg',datePublished:'2025-01-15',dateModified: '2026-10-01',
+  image:'https://rkdigitalmedia.in/og-image.jpg',datePublished:'2025-01-15',dateModified: '2026-12-27',
   author:{'@type':'Person','@id':'https://rkdigitalmedia.in/#rohit-kumar',name:'Rohit Kumar',url:'https://rkdigitalmedia.in/about'},
   publisher: { '@type': 'Organization', name: 'R.K Digital Media', url: 'https://rkdigitalmedia.in' }
 };
@@ -29,7 +29,7 @@ export default function PostPage() {
       title="SEO vs Paid Ads for Greater Noida Businesses: How to Choose"
       intro="SEO and Google Ads solve different parts of the acquisition problem. Choose based on urgency, economics, search intent and operational capacity."
       readTime="3 min"
-      updated="October 1, 2026"
+      updated="December 27, 2026"
       toc={["The real difference","When paid search makes sense","When SEO makes sense","The economics to compare","Why the combination can work","A simple decision framework"]}
       sections={[
         {
@@ -41,13 +41,13 @@ export default function PostPage() {
         {
           label:"URGENCY",
           title:"When paid search makes sense",
-          paragraphs:["Ads can be useful when you need to test demand quickly, promote a high-intent service or enter a new market. The trade-off is that traffic generally stops when spend stops."],
+          paragraphs:["Ads can be useful when you need to test demand quickly, promote a high-intent service or enter a new market. The trade-off is that traffic generally stops when spend stops.","You can cap that test. For most campaigns Google charges [no more than 30.4 times your daily budget](https://support.google.com/google-ads/answer/6385083?hl=en) in a month."],
 
         },
         {
           label:"COMPOUNDING",
           title:"When SEO makes sense",
-          paragraphs:["SEO is useful when customers repeatedly research services, organic demand is meaningful and the business can invest in content and site quality over time. It normally requires patience and maintenance."]
+          paragraphs:["SEO is useful when customers repeatedly research services, organic demand is meaningful and the business can invest in content and site quality over time. It normally requires patience and maintenance.","Google’s [SEO Starter Guide](https://developers.google.com/search/docs/fundamentals/seo-starter-guide) says some changes show in a few hours and others take several months. It suggests waiting a few weeks before judging whether the work helped."]
         },
         {
           label:"ECONOMICS",

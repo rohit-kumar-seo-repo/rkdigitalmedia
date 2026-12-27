@@ -23,8 +23,8 @@
 .article-body > section > ul, .article-body > section > div:not(.article-visual) > ul { list-style:disc; padding-left:1.25rem; margin-bottom:1.3rem; }
 .article-body > section > ul > li, .article-body > section > div > ul:not([class]) > li { margin-bottom:.55rem; padding-left:.2rem; }
 .article-body li::marker { color:#a22d24; }
-.article-body > section :where(p,li) > a { color:#942a21; text-decoration:underline; text-underline-offset:.22em; }
-.article-body > section :where(p,li) > a:hover { color:#211f1d; }
+.article-body > section :where(p,li,td) > a { color:#942a21; text-decoration:underline; text-underline-offset:.22em; }
+.article-body > section :where(p,li,td) > a:hover { color:#211f1d; }
 .article-visual { margin:1.8rem 0; }
 .article-visual > .fig, .article-visual > .calc { margin:0; } .article-visual > * + .fig { margin-top:1.4rem; }
 .article-callout { margin:1.8rem 0 0; padding:1.25rem 1.4rem; background:#e6dfd3; border-radius:.6rem; }
@@ -68,3 +68,10 @@
 .industry-plan > div > div:last-child > div { padding:.5rem .95rem; border-radius:99px; background:#fbf9f4; border:1px solid #c7c0b5; } .industry-plan > div > div:last-child p { font-size:.92rem; line-height:1.3; }
 @media (max-width:760px) { .industry-plan > div { grid-template-columns:1fr; } .industry-plan h2 { grid-row:auto; } }
 .paper .card-base { box-shadow:none; } .paper .contact-field { background:#fff; border-color:#958a7c; }
+
+/* Industry pages: prices, rules and questions */
+.industry-more { padding-bottom:clamp(3.5rem,6vw,5.5rem); }
+.industry-more .article-body > section { display:grid; grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr); gap:1.2rem clamp(2rem,6vw,6rem); margin-top:0; padding:clamp(2.2rem,4vw,3.4rem) 0; border-top:1px solid #969086; }
+.industry-more .article-body > section > div > :last-child, .industry-more .article-body > section > div > :last-child > p { margin-bottom:0; }
+.industry-more .article-body > section > div > div:first-child > h3 { margin-top:0; }
+@media (max-width:760px) { .industry-more .article-body > section { grid-template-columns:minmax(0,1fr); } }

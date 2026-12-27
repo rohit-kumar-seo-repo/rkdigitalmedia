@@ -18,7 +18,7 @@ const articleSchema = {
   '@context':'https://schema.org','@type':'Article',
   headline:'Google Ads Management Cost in India: What You Actually Pay For',
   description:'A practical guide to Google Ads management cost, fees, ad spend and PPC agency responsibilities in India.',
-  url:'https://rkdigitalmedia.in/insights/google-ads-management-cost-india',image:['https://rkdigitalmedia.in/images/guides/google-ads-management-cost-india.jpg','https://rkdigitalmedia.in/images/guides/google-ads-management-cost-india-4x3.jpg'],datePublished:'2026-10-07',dateModified:'2026-12-24',
+  url:'https://rkdigitalmedia.in/insights/google-ads-management-cost-india',image:['https://rkdigitalmedia.in/images/guides/google-ads-management-cost-india.jpg','https://rkdigitalmedia.in/images/guides/google-ads-management-cost-india-4x3.jpg'],datePublished:'2026-10-07',dateModified:'2026-12-27',
   author:{'@type':'Person','@id':'https://rkdigitalmedia.in/#rohit-kumar',name:'Rohit Kumar',url:'https://rkdigitalmedia.in/about'},
   publisher:{'@type':'Organization',name:'R.K Digital Media',url:'https://rkdigitalmedia.in'}
 };
@@ -30,7 +30,7 @@ export default function PostPage(){
     intro="The cost of Google Ads has two separate parts: the money paid to Google for clicks or other advertising delivery, and the fee paid for managing the account. Understanding both helps you compare PPC proposals on scope and business value rather than a headline price."
     review={{source:"/insights/google-ads-management-cost-india",href:"#section-2",label:"Go to the cost calculator"}}
     readTime="9 min"
-    updated="December 24, 2026"
+    updated="December 27, 2026"
     toc={["Ad spend vs management fee","What clicks cost in Delhi NCR","Google Ads cost calculator","What a management fee covers","What changes the cost","How to compare proposals","A lead economics worksheet","When low-cost management becomes expensive","Next step","FAQs"]}
     sections={[
       {label:"THE BASICS",title:"Ad spend and management fee are different costs",paragraphs:[
@@ -91,7 +91,7 @@ export default function PostPage(){
       {label:"NEXT",title:"Use the service page to evaluate the actual scope",paragraphs:["If you are comparing Google Ads providers in Noida or elsewhere in India, review what the service includes before comparing the fee. The right question is whether the management process is capable of improving qualified enquiries, sales or another clearly defined business outcome."]},
       {label:"FAQ",title:"Frequently Asked Questions",subsections:[
         {title:"How much does Google Ads management cost in India?",paragraphs:["It has two parts. Ad spend goes to Google and depends on the click prices for your searches; the Noida and Delhi examples above range from about ₹3 to ₹333 per click. The management fee goes to whoever runs the account and is usually a fixed monthly amount, a percentage of spend or a mix of both. Compare the scope of work before you compare the fee."]},
-        {title:"What is the minimum budget for Google Ads in India?",paragraphs:["Google Ads has no minimum spend. You set a daily budget, and Google may spend up to twice that on a busy day, but it will not charge more than about 30.4 times your daily budget in a month. A practical starting point is enough budget for 200 to 300 clicks in the first month, so you can see which searches turn into enquiries. At ₹40 a click, that is ₹8,000 to ₹12,000."]},
+        {title:"What is the minimum budget for Google Ads in India?",paragraphs:["Google Ads has no minimum spend. You set a daily budget, and Google may spend [up to twice that](https://support.google.com/google-ads/answer/6385083?hl=en) on a busy day, but for most campaigns it will not charge more than 30.4 times your daily budget in a month. A practical starting point is enough budget for 200 to 300 clicks in the first month, so you can see which searches turn into enquiries. At ₹40 a click, that is ₹8,000 to ₹12,000."]},
         {title:"Is Google Ads management fee separate from ad spend?",paragraphs:["Usually, yes. The ad budget is paid to Google, while the management fee pays the person or agency responsible for managing the campaigns. Confirm the billing arrangement in the proposal."]},
         {title:"Should I choose a percentage-of-spend model?",paragraphs:["It can work, but it should not be evaluated in isolation. Ask what work is included, whether there is a minimum fee and whether the pricing model creates the right incentives for your account."]},
         {title:"What should I track besides clicks?",paragraphs:["Track meaningful conversion actions such as qualified enquiries, calls, booked appointments, purchases or other outcomes that reflect your actual business goal."]}

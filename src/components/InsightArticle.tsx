@@ -42,7 +42,7 @@ const contextualLinkRules:Record<string,ContextualLinkRule[]> = {
 };
 
 /** Text written with [label](href) links. */
-function withLinks(text:string){
+export function withLinks(text:string){
   return text.split(/(\[[^\]]+\]\([^)]+\))/).map((part,i)=>{
     const link=part.match(/^\[([^\]]+)\]\(([^)]+)\)$/);
     if(!link) return part;
@@ -104,7 +104,7 @@ function getRelatedResources(category:string,title:string){
       ['/insights/google-ads-management-services','Google Ads Management Services'],
       ['/insights/google-ads-agency-noida','Google Ads Agency in Noida'],
       ['/insights/ppc-services-india','PPC Services in India'],
-      ['/insights/google-ads-expert-delhi','Google Ads Expert in Delhi'],
+      ['/insights/google-ads-expert-delhi','Google Ads Agency in Delhi'],
       ['/insights/google-ads-offline-conversions-2026','Google Ads Offline Conversions'],
     ];
     return items;

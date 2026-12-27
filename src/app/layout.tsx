@@ -72,7 +72,7 @@ const founderSchema = {
     identifier: credential.id,
     url: credential.url,
   })),
-  knowsAbout: ['Google Ads', 'SEO', 'Local SEO', 'Google Business Profile', 'Website Development', 'Google Ads Suspension Recovery', 'AI Automation'],
+  knowsAbout: ['Google Ads', 'SEO', 'Local SEO', 'Google Business Profile', 'Website Development', 'AI Automation'],
 };
 
 const localBusinessSchema = {
@@ -109,7 +109,6 @@ const localBusinessSchema = {
     itemListElement: [
       { '@type': 'Offer', name: 'Google Ads Services', url: 'https://rkdigitalmedia.in/services/google-ads' },
       { '@type': 'Offer', name: 'Website Development Services', url: 'https://rkdigitalmedia.in/services/web-development' },
-      { '@type': 'Offer', name: 'Google Ads Suspension Support', url: 'https://adssuspensionrecovery.com/' },
       { '@type': 'Offer', name: 'SEO Services', url: 'https://rkdigitalmedia.in/services/seo' },
       { '@type': 'Offer', name: 'Google Business Profile Management Services', url: 'https://rkdigitalmedia.in/services/gmb' },
       { '@type': 'Offer', name: 'AI Automation Services', url: 'https://rkdigitalmedia.in/services/ai-automation' },

@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import IndustryGuide from '@/components/IndustryGuide';
 import { ArrowRight, ShoppingCart, Package, CreditCard, Truck } from 'lucide-react';
 
 export const metadata: Metadata = {
@@ -21,7 +22,7 @@ export default function EcommerceIndustryPage() {
     <>
       <main>
         <section className="studio-service-hero"><div className="studio-wrap pillar-intro">
-          <div><p className="studio-kicker"><span /> Industries</p><h1>E-commerce <span className="text-red-italic">Growth</span></h1><p className="studio-intro">D2C brands and online stores. Shopping Ads, Performance Max, product-page SEO and conversion improvements guided by margin, stock and order-quality data.</p>
+          <div><p className="studio-kicker"><span /> Industries</p><h1>E-commerce <span className="text-red-italic">Marketing</span></h1><p className="studio-intro">D2C brands and online stores. Shopping Ads, Performance Max, product-page SEO and conversion improvements guided by margin, stock and order-quality data.</p>
             <div className="studio-actions"><Link className="studio-primary" href="/contact">Discuss your project <ArrowRight size={16} /></Link><a className="studio-text-link" href="#related-services-heading">Explore services ↓</a></div>
           </div>
           <aside className="scope-sheet journey-sheet"><h2>The customer journey</h2>
@@ -52,6 +53,30 @@ export default function EcommerceIndustryPage() {
             </div>
           </div>
         </section>
+
+        <IndustryGuide
+          slug="ecommerce" service="E-commerce Marketing"
+          description="Google Shopping, Performance Max, product page SEO and store improvements for online shops and D2C brands in India."
+          prices={{
+            title: 'What shoppers search, and what a click costs',
+            rows: [['mattress online', 14800, 7, 57], ['gold jewellery online', 8100, 1, 18], ['silk sarees online', 5400, 1, 15], ['office chair online', 5400, 2, 22], ['protein powder online', 480, 8, 71], ['diamond ring online', 320, 6, 40]],
+            after: ['Jewellery and sari clicks look cheap until you count orders. If 1 visitor in 100 buys, an ₹18 click makes each order cost ₹1,800 in ads. Compare that with the margin on the item before you raise the budget.'],
+          }}
+          blocks={[
+            { title: 'Put the product feed right first', paragraphs: [
+              'Shopping ads are built from your product feed, so mistakes in the feed show up in the ad. Google’s [product data rules](https://support.google.com/merchants/answer/7052112?hl=en) say the price and availability you submit must match the product page and the checkout.',
+              'Check your ten best sellers by hand. Compare the title, price, stock and photo in the feed with the live page on a phone. Then look at delivery charges, because a price that changes at checkout loses the sale you paid for.',
+              'Add [product structured data](https://developers.google.com/search/docs/appearance/structured-data/product) to those pages as well. It lets Google show the price, availability and ratings in the normal, unpaid results.',
+            ] },
+            { title: 'The month shoppers turn up', paragraphs: ['Searches for “gold jewellery online” went from 5,400 in June 2026 to 14,800 in November, around Dhanteras and the wedding season. Google shows this month by month for any product you sell. Look yours up before you fix a yearly budget, and have the stock and product pages ready a month early.'] },
+          ]}
+          faqTitle="Questions store owners ask"
+          faqs={[
+            ['How much can I pay for a click?', 'Multiply the profit on an order by the share of visitors who buy. A ₹1,500 order with a 40% margin leaves ₹600. If 1 visitor in 50 buys, you break even at ₹12 a click. Anything above that loses money unless the customer comes back.'],
+            ['Shopping ads or Performance Max?', 'Performance Max can show your products on [Search, YouTube, Display, Discover, Gmail and Maps](https://support.google.com/google-ads/answer/10724817?hl=en) from one campaign. A standard Shopping campaign gives you more control over where the money goes. Our [comparison of campaign types](/insights/google-ads-campaign-types) explains when each one fits.'],
+            ['Do I still need SEO if I run Shopping ads?', 'Yes, for category pages. Someone searching “office chair online” wants to compare a range, and a good category page can bring those visits without paying for each click. Start with the categories that have the best margin.'],
+          ]}
+        />
 
         <section className="py-16 md:py-24 bg-[var(--rkd-bg)]">
           <div className="max-w-[80rem] mx-auto px-4 md:px-6 text-center">

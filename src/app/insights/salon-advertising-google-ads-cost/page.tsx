@@ -7,7 +7,7 @@ const guide = {
   title: 'Salon Advertising on Google: Real Costs From 7 Accounts',
   headline: 'Salon Advertising on Google: What ₹25.7 Lakh Bought',
   description: 'Salon advertising costs from seven Indian salon and spa Google Ads accounts: what a click and a call cost, and the hours and days when customers ring.',
-  published: '2026-12-24',
+  published: '2026-12-24', modified: '2026-12-27',
 };
 export const metadata = guideMetadata(guide);
 
@@ -19,7 +19,7 @@ export default function Page() {
     title={guide.headline}
     intro="We added up almost two years of Google Ads spending in seven Indian salon and spa accounts. This guide shows what the clicks and calls cost, when customers ring, and what we would check first if the salon were yours."
     readTime="6 min"
-    updated="December 24, 2026"
+    updated="December 27, 2026"
     review={{ source: '/insights/salon-advertising-google-ads-cost', href: '/insights/google-ads-management-cost-india#section-2', label: 'Try the cost calculator' }}
     toc={['What the money paid for', 'What a salon click costs', 'The hours and days people ring', 'How much a salon should spend', 'Where Instagram fits', 'Five things to check first', 'Questions salon owners ask', 'How we counted']}
     sections={[
@@ -64,7 +64,7 @@ export default function Page() {
             { label: 'Wednesday', value: 2961, display: '2,961' }, { label: 'Thursday', value: 2934, display: '2,934' }, { label: 'Tuesday', value: 2649, display: '2,649' }, { label: 'Monday', value: 2499, display: '2,499' },
           ]} /></>,
         after: [
-          'Ads that ran between 9 pm and 9 am used ₹1,31,948 and brought 210 call taps. That is ₹628 a tap, against ₹110 during the day. An ad schedule fixes this in a few minutes, and the money moves to hours when somebody can answer.',
+          'Ads that ran between 9 pm and 9 am used ₹1,31,948 and brought 210 call taps. That is ₹628 a tap, against ₹110 during the day. An [ad schedule](https://support.google.com/google-ads/answer/6372656?hl=en) fixes this in a few minutes, and the money moves to hours when somebody can answer.',
           'Sunday brought 73% more call taps than Monday. If one person covers both the desk and the chair, Sunday morning is when calls will be missed.',
         ],
       },

@@ -1,0 +1,33 @@
+# After each live release, tells Bing and the other IndexNow search engines which pages changed.
+name: IndexNow
+on: deployment_status
+permissions:
+  contents: read
+  deployments: read
+jobs:
+  notify:
+    if: github.event.deployment_status.state == 'success' && startsWith(github.event.deployment.environment, 'Production')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GH_TOKEN: ${{ github.token }}
+      REPO: ${{ github.repository }}
+      SHA: ${{ github.event.deployment.sha }}
+      ENVIRONMENT: ${{ github.event.deployment.environment }}
+      KEY: 6d1e47516841144ed7cd194a7a10999d
+    steps:
+      - run: |
+          set -euo pipefail
+          site=https://rkdigitalmedia.in
+          before=$(gh api -X GET "repos/$REPO/deployments" -f environment="$ENVIRONMENT" --jq '[.[] | select(.sha != env.SHA)][0].sha')
+          # ponytail: a change to a shared component is not matched to pages. Add a map if that starts to matter.
+          gh api "repos/$REPO/compare/$before...$SHA" --jq '.files[].filename' \
+            | sed -nE 's#^src/app/((.*)/)?page\.tsx$#\2#p' | sed -E "s#^(.+)#/\1#; s#^#$site#" | sort -u > changed.txt
+          curl -sf --retry 5 --retry-all-errors "$site/sitemap.xml" | grep -oE '<loc>[^<]+' | sed 's/<loc>//' | sort -u > live.txt
+          urls=$(comm -12 changed.txt live.txt | jq -R . | jq -sc .)
+          echo "Changed pages: $urls"
+          [ "$urls" = "[]" ] && exit 0
+          [ "${DRY_RUN:-}" ] && exit 0
+          curl -sf --retry 5 --retry-all-errors "$site/$KEY.txt" > /dev/null
+          curl -sS --fail-with-body -H 'Content-Type: application/json; charset=utf-8' https://api.indexnow.org/indexnow \
+            -d "{\"host\":\"rkdigitalmedia.in\",\"key\":\"$KEY\",\"urlList\":$urls}" -w 'IndexNow answered %{http_code}\n'

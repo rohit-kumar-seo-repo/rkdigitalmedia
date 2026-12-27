@@ -17,6 +17,7 @@ const blogPosts = [
     category: 'Google Ads',
     readTime: '6 min',
     date: '2026-12-24',
+    updated: '2026-12-27',
     keywords: ['salon advertising', 'Google Ads for salons', 'beauty parlour advertising', 'spa advertising'],
   },
   {
@@ -63,7 +64,7 @@ const blogPosts = [
     category: 'AI Automation',
     readTime: '2 min',
     date: '2025-01-02',
-    updated: '2026-10-01',
+    updated: '2026-12-27',
     keywords: ['AI lead generation automation', 'WhatsApp AI agent setup', 'n8n workflow templates', 'CRM automation for small business'],
   },
   {
@@ -73,7 +74,7 @@ const blogPosts = [
     category: 'SEO Strategy',
     readTime: '3 min',
     date: '2025-01-15',
-    updated: '2026-10-01',
+    updated: '2026-12-27',
     keywords: ['SEO vs PPC Greater Noida', 'SEO or Google Ads for local business', 'organic vs paid search', 'digital marketing ROI'],
   },
   {
@@ -83,19 +84,19 @@ const blogPosts = [
     category: 'Local SEO',
     readTime: '2 min',
     date: '2024-12-05',
-    updated: '2026-10-01',
+    updated: '2026-12-27',
     keywords: ['GMB optimization checklist', 'Google Business Profile SEO', 'Map Pack ranking factors', 'local SEO Greater Noida'],
   },
   // NEW ARTICLES ADDED
   {
     slug: 'google-ads-expert-delhi',
-    title: 'Google Ads Expert in Delhi: How to Choose One | R.K Digital Media',
-    excerpt: 'Hiring a Google Ads expert in Delhi? Check the Search credential, see what an account review covers, and ask how Delhi NCR enquiries are qualified.',
+    title: 'Google Ads Agency in Delhi: How to Choose One | R.K Digital Media',
+    excerpt: 'Comparing Google Ads agencies in Delhi? Check their Search credential, see what an account review covers, and ask how Delhi NCR enquiries are qualified.',
     category: 'Google Ads',
     readTime: '3 min',
     date: '2025-01-17',
-    updated: '2026-12-03',
-    keywords: ['Google Ads Expert in Delhi', 'Google Ads expert Delhi', 'Certified Google Ads professional Delhi', 'PPC expert Delhi'],
+    updated: '2026-12-27',
+    keywords: ['Google Ads agency in Delhi', 'Google Ads agency Delhi', 'Google Ads company Delhi', 'PPC agency Delhi'],
   },
 
   {
@@ -105,17 +106,17 @@ const blogPosts = [
     category: 'Google Ads',
     readTime: '9 min',
     date: '2026-10-07',
-    updated: '2026-12-24',
+    updated: '2026-12-27',
     keywords: ['Google Ads management cost India', 'Google Ads management fees India', 'Google Ads agency cost', 'PPC management pricing India'],
   },
   {
     slug: 'seo-services-cost-noida',
     title: 'SEO Services Cost in Noida: What Affects Pricing and What to Expect | R.K Digital Media',
-    excerpt: 'A practical guide to SEO pricing in Noida, including technical work, content, local SEO, competition, reporting and the difference between cheap activity and meaningful search growth.',
+    excerpt: 'Published prices for small-business SEO in India run from about ₹10,000 to ₹50,000 a month. See what each level buys and how to compare quotes in Noida.',
     category: 'SEO Strategy',
     readTime: '7 min',
     date: '2026-10-07',
-    updated: '2026-12-22',
+    updated: '2026-12-27',
     keywords: ['SEO services cost Noida', 'SEO pricing Noida', 'SEO company cost Noida', 'SEO packages Noida'],
   },
   {
@@ -125,6 +126,7 @@ const blogPosts = [
     category: 'Website Development',
     readTime: '5 min',
     date: '2026-10-07',
+    updated: '2026-12-27',
     keywords: ['website development company Noida', 'website development company in Noida', 'web development company Noida', 'website developer Noida'],
   },
 
@@ -135,6 +137,7 @@ const blogPosts = [
     category: 'Google Ads',
     readTime: '4 min',
     date: '2026-10-07',
+    updated: '2026-12-27',
     keywords: ['Google Ads for small businesses', 'Google Ads small business India', 'PPC for small business', 'small business Google Ads'],
   },
   {
@@ -144,6 +147,7 @@ const blogPosts = [
     category: 'Google Ads',
     readTime: '3 min',
     date: '2026-10-07',
+    updated: '2026-12-27',
     keywords: ['PPC services in India', 'PPC agency India', 'PPC management services', 'pay per click services India'],
   },
   {
@@ -153,24 +157,27 @@ const blogPosts = [
     category: 'SEO Strategy',
     readTime: '4 min',
     date: '2026-10-07',
+    updated: '2026-12-27',
     keywords: ['SEO company in Noida', 'SEO company Noida', 'best SEO company in Noida', 'SEO agency Noida'],
   },
   {
     slug: 'website-development-cost-noida',
     title: 'Website Development Cost in Noida: What Determines the Price? | R.K Digital Media',
-    excerpt: 'Understand the factors behind website development cost in Noida, including design, pages, technology, integrations, SEO, performance and ongoing support.',
+    excerpt: 'Published prices for a small business website run from about ₹10,000 to ₹1,50,000. See the ranges by type of site and what moves the price in Noida.',
     category: 'Website Development',
-    readTime: '3 min',
+    readTime: '4 min',
     date: '2026-10-07',
+    updated: '2026-12-27',
     keywords: ['website development cost Noida', 'website development price Noida', 'website cost Noida', 'web development cost Noida'],
   },
   {
     slug: 'google-business-profile-cost-india',
     title: 'Google Business Profile Management Cost in India: What Are You Paying For? | R.K Digital Media',
-    excerpt: 'Understand what affects GBP management cost in India and how to compare ongoing Google Business Profile and local SEO proposals by scope.',
+    excerpt: 'The profile is free. Published management prices in India start near ₹3,600 a month per location. See what the fee covers and what Google requires agencies to tell you.',
     category: 'Local SEO',
-    readTime: '3 min',
+    readTime: '4 min',
     date: '2026-10-07',
+    updated: '2026-12-27',
     keywords: ['Google Business Profile management cost India', 'GBP management cost India', 'GMB management pricing India', 'Google Business Profile services cost'],
   },
 
@@ -181,7 +188,7 @@ const blogPosts = [
     category: 'Google Ads',
     readTime: '4 min',
     date: '2026-10-07',
-    updated: '2026-12-03',
+    updated: '2026-12-27',
     keywords: ['Google Ads for lead generation', 'Google Ads lead generation', 'lead generation PPC', 'Google Ads lead generation India'],
   },
   {
@@ -191,6 +198,7 @@ const blogPosts = [
     category: 'Google Ads',
     readTime: '3 min',
     date: '2026-10-07',
+    updated: '2026-12-27',
     keywords: ['Google Ads agency in Noida', 'Google Ads agency Noida', 'PPC agency Noida', 'Google Ads management Noida'],
   },
   {
@@ -200,7 +208,7 @@ const blogPosts = [
     category: 'Google Ads',
     readTime: '5 min',
     date: '2026-10-07',
-    updated: '2026-12-22',
+    updated: '2026-12-27',
     keywords: ['Google Ads management services', 'Google Ads management', 'PPC management services', 'Google Ads agency services'],
   },
 
@@ -211,7 +219,7 @@ const blogPosts = [
     category: 'Google Ads',
     readTime: '2 min',
     date: '2025-01-17',
-    updated: '2026-10-01',
+    updated: '2026-12-27',
     keywords: ['type of Google Ads campaigns', 'Google Ads campaign types', 'Search vs Display vs Shopping Google Ads', 'Google PMax campaign'],
   },
 ];
