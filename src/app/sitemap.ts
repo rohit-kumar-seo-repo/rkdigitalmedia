@@ -14,6 +14,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ['/services/ai-automation', 'monthly', 0.8],
     ['/services/web-development', 'monthly', 0.8],
     ['/case-studies', 'weekly', 0.9],
+    ['/case-studies/ecommerce-google-ads-performance', 'monthly', 0.7],
     ['/case-studies/local-seo-domination', 'monthly', 0.8],
     ['/case-studies/b2b-lead-gen', 'monthly', 0.8],
     ['/case-studies/healthcare-clinic', 'monthly', 0.8],
