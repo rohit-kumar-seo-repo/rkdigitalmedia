@@ -147,6 +147,13 @@ const data: ServicePillarData = {
   ],
   "relatedResources": [
     {
+      "eyebrow": "VERIFIED GOOGLE ADS DATA",
+      "title": "E-commerce Advertising: Real Campaign Performance",
+      "text": "Three months of authentic Google Ads impressions, clicks and spend, with a clear explanation of why purchase-labelled conversions are not necessarily unique orders.",
+      "href": "/case-studies/ecommerce-google-ads-performance",
+      "label": "Explore the verified data"
+    },
+    {
       "eyebrow": "FREE CALCULATOR",
       "title": "What would your budget buy?",
       "text": "Pick your type of business and a monthly budget to see the clicks and enquiries it could bring, using Google's price ranges for India.",
