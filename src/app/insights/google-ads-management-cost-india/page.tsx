@@ -5,8 +5,8 @@ import { Ranges } from '@/components/figures';
 import { clickPrices, inr, priceOf, pricesChecked } from '@/data/click-prices';
 
 export const metadata: Metadata = {
-  title: 'Google Ads Management Cost in India: Fees & Ad Spend',
-  description: 'Google Ads management cost in India, with a free calculator: see the clicks and enquiries your budget buys, how agency fees work and what to check first.',
+  title: 'Google Ads Management Fees in India | Cost Calculator',
+  description: 'Compare Google Ads management fees in India, separate ad spend from agency costs, and estimate clicks using our free budget calculator.',
   keywords: ['Google Ads management cost India','Google Ads management fees India','Google Ads agency cost','PPC management pricing India','Google Ads cost calculator India'],
   openGraph: { images: ['/images/guides/google-ads-management-cost-india.jpg'], title: 'Google Ads Management Cost in India: What You Actually Pay For', description: 'Understand Google Ads management fees, ad spend and the work behind effective PPC management.', type: 'article', locale: 'en_IN', url: 'https://rkdigitalmedia.in/insights/google-ads-management-cost-india', siteName: 'R.K Digital Media' },
   alternates: { canonical: 'https://rkdigitalmedia.in/insights/google-ads-management-cost-india' },
@@ -27,10 +27,10 @@ export default function PostPage(){
   return <><script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(articleSchema)}}/><InsightArticle
     category="GOOGLE ADS"
     title="Google Ads Management Cost in India: What You Actually Pay For"
-    intro="The cost of Google Ads has two separate parts: the money paid to Google for clicks or other advertising delivery, and the fee paid for managing the account. Understanding both helps you compare PPC proposals on scope and business value rather than a headline price."
-    review={{source:"/insights/google-ads-management-cost-india",href:"#section-2",label:"Go to the cost calculator"}}
+    intro="Planning your Google Ads budget in India? Separate what you pay Google for ads from what you pay an agency for setup, tracking and ongoing management. Use the calculator below to explore click-cost scenarios, then compare what a real management proposal includes."
+    review={{source:"/insights/google-ads-management-cost-india",href:"#section-2",label:"Jump to the free Google Ads budget calculator"}} ctaTitle="Need an account-specific Google Ads quote?" ctaText="Tell us your business type, service area, approximate ad budget and existing account status. We can review which management tasks you need before discussing a fee."
     readTime="9 min"
-    updated="December 27, 2026"
+    updated="December 31, 2026"
     toc={["Ad spend vs management fee","What clicks cost in Delhi NCR","Google Ads cost calculator","What a management fee covers","What changes the cost","How to compare proposals","A lead economics worksheet","When low-cost management becomes expensive","Next step","FAQs"]}
     sections={[
       {label:"THE BASICS",title:"Ad spend and management fee are different costs",paragraphs:[
@@ -47,7 +47,7 @@ export default function PostPage(){
       {label:"CALCULATOR",title:"Google Ads cost calculator for Indian businesses",paragraphs:[
         `Pick your type of business and a monthly budget. The calculator divides the budget by Google's low and high click prices, so you get a range. It covers ${clickPrices.length} kinds of local business.`
       ],visual:<AdsCostCalculator />,after:[
-        "Expect to land nearer one end or the other. Strong ads and a good landing page usually bring the click price down. Broad targeting, busy hours and weak ads push it up.",
+        "Expect to land nearer one end or the other. Auction prices vary with competition, user intent, quality signals and timing. Better relevance and landing-page experience can help performance, but they do not guarantee a lower CPC.",
         "The enquiry rate matters just as much as the click price. Suppose a dentist's clicks average ₹60 and 1 in 20 visitors sends an enquiry. Each enquiry costs about ₹1,200 in ad spend, so 30 enquiries a month needs roughly ₹36,000. If the page improves and 1 in 10 visitors enquires, the same 30 enquiries cost ₹18,000.",
         "The management fee sits on top of the ad spend. With a percentage model, 15% of ₹50,000 a month is ₹7,500. A fixed fee stays the same whatever you spend. Ask for the fee in writing next to the exact scope it covers."
       ]},
