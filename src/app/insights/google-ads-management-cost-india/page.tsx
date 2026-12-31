@@ -97,8 +97,6 @@ export default function PostPage(){
         {title:"What should I track besides clicks?",paragraphs:["Track meaningful conversion actions such as qualified enquiries, calls, booked appointments, purchases or other outcomes that reflect your actual business goal."]}
       ]}
     ]}
-    ctaTitle="Want a second opinion on your Google Ads costs?"
-    ctaText="Send us your monthly spend, the searches you target and what an enquiry is worth to you. We'll tell you what we would check first in the account and whether the numbers add up."
   />
     <aside className="paper border-t py-10">
       <div className="max-w-[68rem] mx-auto px-5 text-sm text-[var(--rkd-fg-muted)] leading-relaxed">
