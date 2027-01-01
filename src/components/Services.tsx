@@ -17,7 +17,7 @@ export default function Services() {
     })}</div>
     <ServiceFinder />
     <p className="mt-8 text-body-sm text-[#544e47]">
-      Still comparing your options? <Link href="/insights" className="font-medium underline underline-offset-4 hover:text-[#963123]">Read our practical guides to SEO, Google Ads and local search</Link> before deciding which service fits your business.
+      Planning to hire a Google Ads agency? Compare <Link href="/insights/google-ads-agency-noida" className="font-medium underline underline-offset-4 hover:text-[#963123]">Google Ads agencies in Noida</Link>, <Link href="/insights/google-ads-expert-delhi" className="font-medium underline underline-offset-4 hover:text-[#963123]">Google Ads services in Delhi</Link>, or <Link href="/insights/google-ads-management-cost-india" className="font-medium underline underline-offset-4 hover:text-[#963123]">management fees and advertising budgets in India</Link>. These guides help you compare options before requesting a review.
     </p>
   </div></section>;
 }
