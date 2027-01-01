@@ -189,6 +189,13 @@ const data: ServicePillarData = {
       "label": "Read the guide"
     },
     {
+      "eyebrow": "DELHI SEARCH",
+      "title": "Google Ads Agency in Delhi",
+      "text": "Compare conversion quality, account ownership, local coverage and useful reporting before hiring a Delhi Google Ads partner.",
+      "href": "/insights/google-ads-expert-delhi",
+      "label": "Compare Delhi agencies"
+    },
+    {
       "eyebrow": "SUSPENSION SUPPORT",
       "title": "Need dedicated suspension recovery?",
       "text": "Account suspension and policy-recovery intent is handled by the specialist recovery site rather than this general Google Ads service.",
