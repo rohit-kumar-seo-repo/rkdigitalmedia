@@ -9,8 +9,8 @@ export default function Hero() {
     <section className="studio-hero" aria-labelledby="home-title">
       <div className="studio-wrap hero-grid">
         <div className="hero-copy">
-          <p className="studio-kicker"><span /> Google Ads, SEO & website development · Noida</p>
-          <h1 id="home-title"><span className="hero-display">Get found.<br /><em>Get the call.</em></span></h1>
+          <p className="studio-kicker"><span /> Google Ads, SEO & website development · Gaur City 1, Greater Noida</p>
+          <h1 id="home-title"><span className="mb-3 block font-montserrat text-base font-semibold tracking-wide text-[#f7eee1]">Digital Marketing Agency in Noida &amp; Greater Noida</span><span className="hero-display">Get found.<br /><em>Get the call.</em></span></h1>
           <p className="studio-intro">Running Google Ads without qualified enquiries? Not appearing when local customers search? We help businesses across Noida, Gaur City and Greater Noida find what is blocking calls and leads, then improve Google Ads, SEO and website conversion paths.</p>
           <div className="studio-actions">
             <Link href="/contact" className="studio-primary">Request a growth review <ArrowUpRight /></Link>
