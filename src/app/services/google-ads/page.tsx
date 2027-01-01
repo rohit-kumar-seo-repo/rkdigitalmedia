@@ -2,12 +2,12 @@ import type { Metadata } from 'next';
 import { ServicePillarPage, type ServicePillarData } from '@/components/ServicePillarPage';
 
 export const metadata: Metadata = {
-  title: "Google Ads Management in Noida | R.K Digital Media",
-  description: "Google Ads management in Noida for Search, Shopping, Performance Max and YouTube, with conversion tracking, search-term clean-up and landing-page fixes.",
+  title: "Google Ads Agency in Noida | PPC Management",
+  description: "Google Ads agency in Noida for qualified lead generation, Search and Performance Max management, conversion tracking and clear campaign reporting.",
   alternates: { canonical: "https://rkdigitalmedia.in/services/google-ads" },
   openGraph: {
     images: ['/og-image.jpg'],
-    title: "Google Ads Management in Noida | R.K Digital Media",
+    title: "Google Ads Agency in Noida | PPC Management",
     description: "Google Ads management for Search, Shopping, Performance Max and YouTube campaigns with conversion tracking, optimisation and transparent reporting.",
     type: 'website',
     url: "https://rkdigitalmedia.in/services/google-ads",
@@ -21,7 +21,7 @@ const data: ServicePillarData = {
   "number": "01",
   "label": "GOOGLE ADS SERVICES",
   "title": "Google Ads management agency in Noida",
-  "intro": "R.K Digital Media manages Google Ads campaigns for companies that need qualified enquiries, clearer reporting and more accountable advertising decisions.",
+  "intro": "Looking for a Google Ads agency in Noida or Greater Noida? R.K Digital Media reviews search intent, local targeting, conversion tracking and landing pages before managing campaigns focused on qualified enquiries and accountable advertising decisions.",
   "ctaLabel": "Request a Google Ads account review",
   "ctaExplanation": "Have an existing account? Share your website, target services and the main performance problem. We'll explain the review scope before requesting any account access or proposing paid management.",
   "intent": "Google Ads services work best when account structure, search intent, offer, landing page and conversion tracking are treated as one system. We manage the paid-search journey from keyword and query selection through landing-page alignment and conversion measurement for businesses in Noida, Greater Noida, Ghaziabad, Delhi, Faridabad and Gurugram.",
@@ -139,6 +139,10 @@ const data: ServicePillarData = {
     [
       "Can you measure qualified leads instead of just form submissions?",
       "Where your CRM and consented tracking setup allow it, we can distinguish enquiries from sales-qualified leads. We first check whether the existing forms, calls and offline conversion imports are reliable. A phone-button click alone does not prove a completed call."
+    ],
+    [
+      "Do you support businesses in Gaur City, Greater Noida West and Noida?",
+      "Yes. R.K Digital Media is based in Gaur City 1, Greater Noida West. We work with businesses in Noida, Greater Noida, Ghaziabad and Delhi NCR, and can review location targeting, search demand and which leads are actually serviceable. Our location is Greater Noida; we do not claim a separate office in each city."
     ],
     [
       "Do you also work on landing pages?",
